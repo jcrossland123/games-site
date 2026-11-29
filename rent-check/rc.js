@@ -106,7 +106,7 @@
         c.disabled = true; c.classList.add(i === win ? "winner" : "loser");
         if (i === pick) c.classList.add("picked");
         const pr = c.querySelector(".price"); pr.hidden = false;
-        pr.innerHTML = `<b>${money(h.rent_usd)}</b>/mo<span>${esc(h.rent_local)}</span>`;
+        pr.innerHTML = `<b>${money(h.rent_usd)}</b>/mo${/^\$/.test(h.rent_local || "") ? "" : `<span>${esc(h.rent_local)}</span>`}`;
       });
       onAnswer(right);
       const lo = Math.min(a.rent_usd, b.rent_usd), hi = Math.max(a.rent_usd, b.rent_usd);
