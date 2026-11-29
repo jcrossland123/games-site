@@ -2,7 +2,7 @@
 # BEFORE LAUNCH: replace YOUR-GITHUB-USERNAME/YOUR-REPO-NAME below.
 backend:
   name: github
-  repo: YOUR-GITHUB-USERNAME/YOUR-REPO-NAME
+  repo: jcrossland123/games-site
   branch: main
   commit_messages:
     update: "Update Hivemind questions"
@@ -10,7 +10,7 @@ backend:
 # Uncomment the next line only if testing the admin page on your own computer.
 # local_backend: true
 
-site_url: https://example.com
+site_url: https://hivemind-games.netlify.app
 media_folder: "images/uploads"
 
 collections:
