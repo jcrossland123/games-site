@@ -4,7 +4,7 @@
 window.SITE = {
   studioName: "Studio Name",                 // your studio brand
   tagline: "Quick daily games for curious people.",
-  siteUrl: "https://example.com",            // your domain, no trailing slash
+  siteUrl: "https://hivemind-games.netlify.app",            // your domain, no trailing slash
   contactEmail: "hello@example.com",         // shown on the About / takedown page
   launchDate: "2026-11-29",                  // daily puzzle #1 (YYYY-MM-DD)
 
