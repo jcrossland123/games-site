@@ -126,7 +126,7 @@
                  <button class="btn ghost-dark slow" id="slow">🐢 Slower</button>`
               : `<div class="card empty">This device has no voice for this round's language, so we'll skip it.</div>`}
       </div>
-      <div class="choices">${choices.map(l => `<button class="choice" data-l="${l}" ${can ? "" : "disabled"}><span class="flag">${LANGS[l].flag}</span>${esc(LANGS[l].name)}</button>`).join("")}</div>
+      <div class="choices">${choices.map(l => `<button class="choice" data-l="${l}" ${can ? "" : "disabled"}>${esc(LANGS[l].name)}</button>`).join("")}</div>
       <div id="after"></div>`;
     const btns = [...app.querySelectorAll(".choice")];
     const finish = (picked) => {
@@ -137,7 +137,7 @@
       document.getElementById("after").innerHTML = `
         <div class="card reveal">
           <div class="verdict ${skip ? "" : right ? "good" : "bad"}">${skip ? "Skipped" : right ? "Correct!" : "Not quite!"}</div>
-          <p class="gap">It was <b>${L.flag} ${esc(L.name)}</b></p>
+          <p class="gap">It was <b>${esc(L.name)}</b></p>
           <div class="said" lang="${esc(item.lang)}">${esc(item.text)}</div>
           <div class="eng">“${esc(item.english || "")}”</div>
           <div class="fact">${esc(L.fact)}</div>
