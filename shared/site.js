@@ -2,7 +2,7 @@
    SITE SETTINGS: edit these values before launch.
    ============================================================ */
 window.SITE = {
-  studioName: "Studio Name",                 // your studio brand
+  studioName: "Good Guess Games",                 // your studio brand
   tagline: "Quick daily games for curious people.",
   siteUrl: "https://hivemind-games.netlify.app",            // your domain, no trailing slash
   contactEmail: "hello@example.com",         // shown on the About / takedown page
