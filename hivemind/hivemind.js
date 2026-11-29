@@ -4,18 +4,33 @@
   S.chrome("../");
 
   // Platforms. Colors are generic (no logos). "metric" is the word used in the question.
+  // "country" is the usual home of that crowd; a question can override it with its own "country".
   const PLATFORMS = [
-    { name: "Daily Mail",   color: "#0B3D91", metric: "votes" },
-    { name: "The Guardian", color: "#00897B", metric: "recommends" },
-    { name: "NY Post",      color: "#C9184A", metric: "likes" },
-    { name: "The Independent", color: "#6D597A", metric: "likes" },
-    { name: "Reddit",       color: "#FF6B1A", metric: "upvotes" },
-    { name: "Fox News",   color: "#2E86DE", metric: "likes" },
-    { name: "CNN",        color: "#9D0208", metric: "likes" },
-    { name: "Facebook",   color: "#6A4CFF", metric: "reactions" },
-    { name: "X",          color: "#1F1F1F", metric: "likes" },
-    { name: "YouTube",    color: "#E5383B", metric: "likes" }
+    { name: "Daily Mail",      color: "#0B3D91", metric: "votes",      country: "UK" },
+    { name: "The Guardian",    color: "#00897B", metric: "recommends", country: "UK" },
+    { name: "NY Post",         color: "#C9184A", metric: "likes",      country: "US" },
+    { name: "The Independent", color: "#6D597A", metric: "likes",      country: "UK" },
+    { name: "Reddit",          color: "#FF6B1A", metric: "upvotes",    country: null },
+    { name: "Fox News",        color: "#2E86DE", metric: "likes",      country: "US" },
+    { name: "CNN",             color: "#9D0208", metric: "likes",      country: "US" },
+    { name: "Facebook",        color: "#6A4CFF", metric: "reactions",  country: null },
+    { name: "X",               color: "#1F1F1F", metric: "likes",      country: null },
+    { name: "YouTube",         color: "#E5383B", metric: "likes",      country: null }
   ];
+
+  // Small hand-drawn flags (emoji flags don't show on Windows).
+  const UJ = id => `<clipPath id="${id}a"><path d="M0,0v30h60v-30z"/></clipPath><clipPath id="${id}b"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><g clip-path="url(#${id}a)"><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#${id}b)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></g>`;
+  const COUNTRIES = {
+    UK: { name: "UK", flag: `<svg viewBox="0 0 60 30">${UJ("uk")}</svg>` },
+    US: { name: "US", flag: `<svg viewBox="0 0 57 30"><rect width="57" height="30" fill="#B22234"/>${[1,3,5,7,9,11].map(i => `<rect y="${i*30/13}" width="57" height="${30/13}" fill="#fff"/>`).join("")}<rect width="23" height="${7*30/13}" fill="#3C3B6E"/></svg>` },
+    CA: { name: "Canada", flag: `<svg viewBox="0 0 60 30"><rect width="60" height="30" fill="#fff"/><rect width="15" height="30" fill="#D52B1E"/><rect x="45" width="15" height="30" fill="#D52B1E"/><path d="M30,6l2,4 3-1-1,6 3-2 1,3h-4l1,3h-4v4h-2v-4h-4l1-3h-4l1-3 3,2-1-6 3,1z" fill="#D52B1E"/></svg>` },
+    AU: { name: "Australia", flag: `<svg viewBox="0 0 60 30"><rect width="60" height="30" fill="#012169"/><svg width="30" height="15" viewBox="0 0 60 30">${UJ("au")}</svg><circle cx="15" cy="23" r="3" fill="#fff"/><circle cx="45" cy="7" r="1.6" fill="#fff"/><circle cx="40" cy="14" r="1.6" fill="#fff"/><circle cx="50" cy="13" r="1.6" fill="#fff"/><circle cx="45" cy="24" r="1.8" fill="#fff"/></svg>` },
+    NZ: { name: "New Zealand", flag: `<svg viewBox="0 0 60 30"><rect width="60" height="30" fill="#012169"/><svg width="30" height="15" viewBox="0 0 60 30">${UJ("nz")}</svg>${[[45,7],[40,14],[50,13],[45,24]].map(([x,y]) => `<circle cx="${x}" cy="${y}" r="2" fill="#C8102E" stroke="#fff" stroke-width=".8"/>`).join("")}</svg>` },
+    IE: { name: "Ireland", flag: `<svg viewBox="0 0 60 30"><rect width="20" height="30" fill="#169B62"/><rect x="20" width="20" height="30" fill="#fff"/><rect x="40" width="20" height="30" fill="#FF883E"/></svg>` },
+    IN: { name: "India", flag: `<svg viewBox="0 0 45 30"><rect width="45" height="10" fill="#FF9933"/><rect y="10" width="45" height="10" fill="#fff"/><rect y="20" width="45" height="10" fill="#138808"/><circle cx="22.5" cy="15" r="4" fill="none" stroke="#000080" stroke-width="1"/></svg>` }
+  };
+  const countryOf = (q, p) => COUNTRIES[q.country || p.country] || null;
+
   const ROUNDS = 5;
   const platformOf = name => PLATFORMS.find(p => p.name === name);
   const app = document.getElementById("app");
@@ -104,7 +119,7 @@
     const p = platformOf(q.platform);
     app.innerHTML = `
       <div class="round-head"><span>${headLeft}</span>${headRight}</div>
-      <div class="plat-reveal" style="--pc:${p.color}"><span class="from">This one's from</span><span class="pname">${esc(p.name)}</span></div>
+      <div class="plat-reveal" style="--pc:${p.color}"><span class="from">This one's from</span><span class="pname">${esc(p.name)}</span>${(c => c ? `<span class="pcountry"><span class="flag">${c.flag}</span>${esc(c.name)}</span>` : "")(countryOf(q, p))}</div>
       <div id="qArea"></div>`;
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     setTimeout(() => {
