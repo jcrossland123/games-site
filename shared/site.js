@@ -12,7 +12,7 @@ window.SITE = {
   games: [
     { slug: "hivemind", name: "Hivemind", emoji: "🐝", color: "#FFC93C", status: "live",
       blurb: "Read a real headline and guess the internet's favorite comment." },
-    { slug: "where-in-the-world", name: "Where in the World", emoji: "🌍", color: "#3DDC97", status: "soon",
+    { slug: "where-in-the-world", name: "Where in the World", emoji: "🌍", color: "#3DDC97", status: "live",
       blurb: "One photo. Somewhere on Earth. Can you place it?" }
   ]
 };
