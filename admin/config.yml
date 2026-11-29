@@ -40,7 +40,7 @@ collections:
               - label: "Platform"
                 name: "platform"
                 widget: "select"
-                options: ["Daily Mail", "The Guardian", "Fox News", "CNN", "YouTube", "Reddit", "Facebook", "X"]
+                options: ["Daily Mail", "The Guardian", "NY Post", "The Independent", "Fox News", "CNN", "YouTube", "Reddit", "Facebook", "X"]
               - { label: "Headline (copy exactly)", name: "headline", widget: "text" }
               - { label: "Link to the original post/article", name: "source_url", widget: "string", required: false, hint: "Needed for every real question" }
               - label: "Comments (exactly 4: the top comment plus 3 with fewer likes)"
