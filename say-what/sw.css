@@ -21,12 +21,12 @@
 
 .player { display: flex; flex-direction: column; align-items: center; gap: 12px; margin: 10px 0 18px; }
 .play { width: 120px; height: 120px; border-radius: 50%; border: 0; cursor: pointer; background: #4FC3F7; color: var(--ink);
-  font-size: 3rem; box-shadow: 0 8px 0 #1E88B5; display: grid; place-items: center; animation: pulse 1.6s ease-in-out infinite; }
+  font-size: 3rem; box-shadow: 0 8px 0 #1E88B5; display: grid; place-items: center; animation: sw-pulse 1.6s ease-in-out infinite; }
 .play span { margin-left: 8px; }
 .play.played { animation: none; }
 .play:active { transform: translateY(4px); box-shadow: 0 4px 0 #1E88B5; }
 .play:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
-@keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.06); } }
+@keyframes sw-pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.06); } }
 .btn.slow { padding: 8px 16px; font-size: .95rem; }
 
 .choices { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
