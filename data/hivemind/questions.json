@@ -1,13 +1,12 @@
 {
   "questions": [
     {
-      "id": "hm-0001",
+      "notes": "Daily Mail comments sorted by rating, collected 2026-11-29. Article 16324615.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.dailymail.co.uk/lifestyle/food-drink/article-16324615/The-food-you-NEVER-order-Thai-restaurant-chef-reveals-dishes-avoid-satay-Pad-Thai-red-curry.html",
       "platform": "Daily Mail",
       "headline": "The food you should NEVER order at a Thai restaurant: Top chef reveals the dishes to avoid - from satay to Pad Thai and red curry",
-      "source_url": "https://www.dailymail.co.uk/lifestyle/food-drink/article-16324615/The-food-you-NEVER-order-Thai-restaurant-chef-reveals-dishes-avoid-satay-Pad-Thai-red-curry.html",
-      "approved": true,
-      "sample": false,
       "comments": [
         {
           "text": "Surely, if you go to a bad restaurant and it does this, why would ordering something else be made either more care and skill. Go to a good rest and order what you like.",
@@ -26,16 +25,16 @@
           "likes": 90
         }
       ],
-      "notes": "Daily Mail comments sorted by rating, collected 2026-11-29. Article 16324615."
+      "approved": true,
+      "id": "hm-0001"
     },
     {
-      "id": "hm-0002",
+      "notes": "Daily Mail comments sorted by rating, collected 2026-11-29. Article 16328783.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.dailymail.co.uk/news/article-16328783/WET-Christmas-UK-rain-flood-travel-alerts-Met-Office.html",
       "platform": "Daily Mail",
       "headline": "Will it be a WET Christmas? UK faces heavy rain with flood and travel alerts next week as Met Office issues yellow weather warnings",
-      "source_url": "https://www.dailymail.co.uk/news/article-16328783/WET-Christmas-UK-rain-flood-travel-alerts-Met-Office.html",
-      "approved": true,
-      "sample": false,
       "comments": [
         {
           "text": "ALL i WANT FOR CHRISTMAS IS MY OLD COUNTRY BACK.",
@@ -54,16 +53,16 @@
           "likes": 35
         }
       ],
-      "notes": "Daily Mail comments sorted by rating, collected 2026-11-29. Article 16328783."
+      "approved": true,
+      "id": "hm-0002"
     },
     {
-      "id": "hm-0003",
+      "notes": "Daily Mail comments sorted by rating, collected 2026-11-29. Article 16328865.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.dailymail.co.uk/news/article-16328865/Rescue-dogs-dressed-Christmas-jumpers-parade-Buckingham-Palace.html",
       "platform": "Daily Mail",
       "headline": "Santa paws is coming to town! Rescue dogs get dressed up in their favourite Christmas jumpers to parade to Buckingham Palace",
-      "source_url": "https://www.dailymail.co.uk/news/article-16328865/Rescue-dogs-dressed-Christmas-jumpers-parade-Buckingham-Palace.html",
-      "approved": true,
-      "sample": false,
       "comments": [
         {
           "text": "We are dog lovers but spare a thought for the thousands of beagle puppies bred for scientific research at MBR Acres Huntingdon :(",
@@ -82,16 +81,16 @@
           "likes": 73
         }
       ],
-      "notes": "Daily Mail comments sorted by rating, collected 2026-11-29. Article 16328865."
+      "approved": true,
+      "id": "hm-0003"
     },
     {
-      "id": "hm-0004",
+      "notes": "Daily Mail comments sorted by rating, collected 2026-11-29. Article 16328781.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.dailymail.co.uk/news/article-16328781/Macys-Thanksgiving-Day-Parade-NYC.html",
       "platform": "Daily Mail",
       "headline": "The wait is finally over! Macy's Thanksgiving Day Parade finally gets underway as huge crowds pack the streets of New York City following historic postponement",
-      "source_url": "https://www.dailymail.co.uk/news/article-16328781/Macys-Thanksgiving-Day-Parade-NYC.html",
-      "approved": true,
-      "sample": false,
       "comments": [
         {
           "text": "“A-list”? More like they are on a list.",
@@ -110,16 +109,16 @@
           "likes": 192
         }
       ],
-      "notes": "Daily Mail comments sorted by rating, collected 2026-11-29. Article 16328781."
+      "approved": true,
+      "id": "hm-0004"
     },
     {
-      "id": "hm-0005",
+      "notes": "Daily Mail comments sorted by rating, collected 2026-11-29. Article 16321675.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.dailymail.co.uk/sciencetech/article-16321675/Seats-London-Underground-trains-shampooed-YEAR.html",
       "platform": "Daily Mail",
       "headline": "You may want to stand after all! Seats on the London Underground trains are only shampooed once a YEAR, report reveals",
-      "source_url": "https://www.dailymail.co.uk/sciencetech/article-16321675/Seats-London-Underground-trains-shampooed-YEAR.html",
-      "approved": true,
-      "sample": false,
       "comments": [
         {
           "text": "Why aren't they just plastic?",
@@ -138,16 +137,16 @@
           "likes": 75
         }
       ],
-      "notes": "Daily Mail comments sorted by rating, collected 2026-11-29. Article 16321675."
+      "approved": true,
+      "id": "hm-0005"
     },
     {
-      "id": "hm-0006",
+      "notes": "Daily Mail comments sorted by rating, collected 2026-11-29. Article 16328651.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.dailymail.co.uk/news/article-16328651/Canadian-billionaire-plots-takeover-TG-Jones-seven-years-saved-HMV.html",
       "platform": "Daily Mail",
       "headline": "Canadian billionaire plots takeover of high street chain TG Jones seven years after he saved HMV",
-      "source_url": "https://www.dailymail.co.uk/news/article-16328651/Canadian-billionaire-plots-takeover-TG-Jones-seven-years-saved-HMV.html",
-      "approved": true,
-      "sample": false,
       "comments": [
         {
           "text": "Start by putting some lights on and change the name back to WH Smith",
@@ -166,16 +165,16 @@
           "likes": 37
         }
       ],
-      "notes": "Daily Mail comments sorted by rating, collected 2026-11-29. Article 16328651."
+      "approved": true,
+      "id": "hm-0006"
     },
     {
-      "id": "hm-0007",
+      "notes": "Daily Mail comments sorted by rating, collected 2026-11-29. Article 16328701.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.dailymail.co.uk/news/article-16328701/Argentina-loses-block-Falklands-oil-project.html",
       "platform": "Daily Mail",
       "headline": "Hands off the Falklands, Ed Miliband tells Argentina as Buenos Aires loses bid to block oil drilling that could bring islanders £4bn - that's £1m each",
-      "source_url": "https://www.dailymail.co.uk/news/article-16328701/Argentina-loses-block-Falklands-oil-project.html",
-      "approved": true,
-      "sample": false,
       "comments": [
         {
           "text": "Great news though Argentina`s claim was ridiculous in the first place",
@@ -194,16 +193,16 @@
           "likes": 265
         }
       ],
-      "notes": "Daily Mail comments sorted by rating, collected 2026-11-29. Article 16328701."
+      "approved": true,
+      "id": "hm-0007"
     },
     {
-      "id": "hm-0008",
+      "notes": "Daily Mail comments sorted by rating, collected 2026-11-29. Article 16328963.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.dailymail.co.uk/news/royals/article-16328963/Meghan-Harry-return-California-Christmas-Family-Montecito.html",
       "platform": "Daily Mail",
       "headline": "Meghan and Harry 'WILL return to California for Christmas': Family said to be keen to return to Montecito so Archie and Lilibet can see grandmother Doria",
-      "source_url": "https://www.dailymail.co.uk/news/royals/article-16328963/Meghan-Harry-return-California-Christmas-Family-Montecito.html",
-      "approved": true,
-      "sample": false,
       "comments": [
         {
           "text": "Why are private citizens announcing their Christmas plans? Who are they announcing it to? Go away!!",
@@ -222,16 +221,16 @@
           "likes": 832
         }
       ],
-      "notes": "Daily Mail comments sorted by rating, collected 2026-11-29. Article 16328963."
+      "approved": true,
+      "id": "hm-0008"
     },
     {
-      "id": "hm-0009",
+      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.dailymail.co.uk/tvshowbiz/article-16330647/Nicole-Scherzinger-48-seen-time-Thom-Evans-41-split-jets-Nashville-spend-needed-time-family.html",
       "platform": "Daily Mail",
       "headline": "Nicole Scherzinger seen for first time since Thom split",
-      "source_url": "https://www.dailymail.co.uk/tvshowbiz/article-16330647/Nicole-Scherzinger-48-seen-time-Thom-Evans-41-split-jets-Nashville-spend-needed-time-family.html",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Thom must be petrified - he's going to have to get a job!",
@@ -250,16 +249,16 @@
           "likes": 30
         }
       ],
-      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29."
+      "approved": true,
+      "id": "hm-0009"
     },
     {
-      "id": "hm-0010",
+      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.dailymail.co.uk/tvshowbiz/article-16330463/Gary-Lineker-grandfather-Harry-baby-girl.html",
       "platform": "Daily Mail",
       "headline": "Gary Lineker becomes a grandfather for the first time",
-      "source_url": "https://www.dailymail.co.uk/tvshowbiz/article-16330463/Gary-Lineker-grandfather-Harry-baby-girl.html",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "And he is doing everything to destroy the future of the country for her.",
@@ -278,16 +277,16 @@
           "likes": 72
         }
       ],
-      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29."
+      "approved": false,
+      "id": "hm-0010"
     },
     {
-      "id": "hm-0011",
+      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.dailymail.co.uk/tvshowbiz/article-16329321/Strictly-Lacey-Turner-10s-series-Waltz-fans-fears-danceoff-placed-death-slot.html",
       "platform": "Daily Mail",
       "headline": "Strictly fans hail Instant Dance segment 'total chaos!'",
-      "source_url": "https://www.dailymail.co.uk/tvshowbiz/article-16329321/Strictly-Lacey-Turner-10s-series-Waltz-fans-fears-danceoff-placed-death-slot.html",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "I’ve loved seeing Graham but he’s now just not up to the standard of the others and time for him to go.",
@@ -306,16 +305,16 @@
           "likes": 279
         }
       ],
-      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29."
+      "approved": false,
+      "id": "hm-0011"
     },
     {
-      "id": "hm-0012",
+      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.dailymail.co.uk/tvshowbiz/article-16329423/Hot-water-bottle-Mr-Bond-Robert-Pattinson-feels-chill-filming.html",
       "platform": "Daily Mail",
       "headline": "Robert Pattinson feels the chill filming his final Batman movie",
-      "source_url": "https://www.dailymail.co.uk/tvshowbiz/article-16329423/Hot-water-bottle-Mr-Bond-Robert-Pattinson-feels-chill-filming.html",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "COLDFINGER - I can see him now in his Aston Martin DB5 doing a 20mph car chase through London with a nanny blanket over his knees.",
@@ -334,16 +333,16 @@
           "likes": 50
         }
       ],
-      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29."
+      "approved": false,
+      "id": "hm-0012"
     },
     {
-      "id": "hm-0013",
+      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.dailymail.co.uk/news/article-16329587/Kemi-Badenochs-approval-rating-jumps-37-points-David-Cameron.html",
       "platform": "Daily Mail",
       "headline": "Kemi Badenoch's approval rating jumps 37 points in just 14 months (a rate only bettered by David Cameron)",
-      "source_url": "https://www.dailymail.co.uk/news/article-16329587/Kemi-Badenochs-approval-rating-jumps-37-points-David-Cameron.html",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "I cannot possibly believe that Labour are ahead in the polls. Inconceivable.",
@@ -362,16 +361,16 @@
           "likes": 204
         }
       ],
-      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29."
+      "approved": false,
+      "id": "hm-0013"
     },
     {
-      "id": "hm-0014",
+      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.dailymail.co.uk/tvshowbiz/article-16306365/Robert-Pattison-Bond-you-vote.html",
       "platform": "Daily Mail",
       "headline": "Robert Pattinson is not the people's Bond! Here's who YOU wanted to take on 007 role - with Amazon's pick barely making the top 10",
-      "source_url": "https://www.dailymail.co.uk/tvshowbiz/article-16306365/Robert-Pattison-Bond-you-vote.html",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "So to all intents and purposes Jeff Bezos has bought his wife a James Bond for Christmas. Not my choice I must say!",
@@ -390,16 +389,16 @@
           "likes": 154
         }
       ],
-      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29."
+      "approved": false,
+      "id": "hm-0014"
     },
     {
-      "id": "hm-0015",
+      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.dailymail.co.uk/news/royals/article-16329719/Prince-Harry-holds-secret-reunion-King-Charles-Balmoral.html",
       "platform": "Daily Mail",
       "headline": "Prince Harry holds 'secret reunion with King Charles at Balmoral': Duke visits his father alone for first time since return to UK",
-      "source_url": "https://www.dailymail.co.uk/news/royals/article-16329719/Prince-Harry-holds-secret-reunion-King-Charles-Balmoral.html",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Harry needs money",
@@ -418,16 +417,16 @@
           "likes": 2122
         }
       ],
-      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29."
+      "approved": false,
+      "id": "hm-0015"
     },
     {
-      "id": "hm-0016",
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/sport/2026/nov/28/england-new-zealand-nations-championship-rugby-union-match-report",
       "platform": "The Guardian",
       "headline": "Sititi and Roigard ensure All Blacks stop rot against England in Nations Championship",
-      "source_url": "https://www.theguardian.com/sport/2026/nov/28/england-new-zealand-nations-championship-rugby-union-match-report",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Oh. I thought this was the worst NZ side ever, England were back, and NH dominance absolute and assured?",
@@ -446,16 +445,16 @@
           "likes": 18
         }
       ],
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29."
+      "approved": false,
+      "id": "hm-0016"
     },
     {
-      "id": "hm-0017",
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
       "platform": "The Guardian",
       "headline": "I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell",
-      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Absolutely nothing about this article persuades me that it is anything other than complete madness to let agentic AI anywhere near your life (which may have been the point I guess)",
@@ -474,16 +473,16 @@
           "likes": 28
         }
       ],
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29."
+      "approved": false,
+      "id": "hm-0017"
     },
     {
-      "id": "hm-0018",
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/29/jd-vance-marco-rubio-battle-lead-maga-world-isolationism-imperialism",
       "platform": "The Guardian",
       "headline": "The Vance v Rubio battle to lead Maga 2.0 is hotting up. One will be bad for the world: the other may be worse | Steve Bloomfield",
-      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/29/jd-vance-marco-rubio-battle-lead-maga-world-isolationism-imperialism",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Surely Americans can’t fall for more Maga nonsense again. Have they not seen enough of their country & livelihoods ruined by Trump and his cronies ?",
@@ -502,16 +501,16 @@
           "likes": 19
         }
       ],
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29."
+      "approved": false,
+      "id": "hm-0018"
     },
     {
-      "id": "hm-0019",
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/commentisfree/picture/2026/nov/28/simone-lia-prepping-post-apocalyptic-analogue-world-cartoon",
       "platform": "The Guardian",
       "headline": "Simone Lia on prepping for a post-apocalyptic analogue world – cartoon",
-      "source_url": "https://www.theguardian.com/commentisfree/picture/2026/nov/28/simone-lia-prepping-post-apocalyptic-analogue-world-cartoon",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "It's one thing to perish during the apocalypse, but could we at least be informed about the date? I'd rather not clean the house in vain or pay taxes.",
@@ -530,16 +529,16 @@
           "likes": 28
         }
       ],
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29."
+      "approved": false,
+      "id": "hm-0019"
     },
     {
-      "id": "hm-0020",
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/lifeandstyle/2026/nov/28/tim-dowling-my-wife-thinks-im-having-an-affair",
       "platform": "The Guardian",
       "headline": "Tim Dowling: my wife thinks I’m having an affair",
-      "source_url": "https://www.theguardian.com/lifeandstyle/2026/nov/28/tim-dowling-my-wife-thinks-im-having-an-affair",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "I quite like those Hi Dad scams, on the basis the scammers usually ask for less money than the actual children.",
@@ -558,16 +557,16 @@
           "likes": 28
         }
       ],
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29."
+      "approved": false,
+      "id": "hm-0020"
     },
     {
-      "id": "hm-0021",
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time",
       "platform": "The Guardian",
       "headline": "The explosion of extreme wealth is the major problem of our time | Bernie Sanders",
-      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Bernie Sanders writes and speaks a lot of sense. Greed must surely rank as amongst the worst of human traits.",
@@ -586,16 +585,16 @@
           "likes": 26
         }
       ],
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29."
+      "approved": false,
+      "id": "hm-0021"
     },
     {
-      "id": "hm-0022",
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/27/black-friday-in-real-life",
       "platform": "The Guardian",
       "headline": "IRL Black Friday was a horrifying spectacle. I miss it so much | Dave Schilling",
-      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/27/black-friday-in-real-life",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "It has been years since I found out that the best deal to be had is to save a whopping 100% by not buying anything at all.",
@@ -614,16 +613,16 @@
           "likes": 9
         }
       ],
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29."
+      "approved": false,
+      "id": "hm-0022"
     },
     {
-      "id": "hm-0023",
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/29/labors-wipeout-in-victoria-is-diabolical-for-anthony-albanese-his-job-to-turn-around-voters-begins-today",
       "platform": "The Guardian",
       "headline": "Labor’s wipeout in Victoria is diabolical for Anthony Albanese. His job to turn around voters begins today | Michael Rowland",
-      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/29/labors-wipeout-in-victoria-is-diabolical-for-anthony-albanese-his-job-to-turn-around-voters-begins-today",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "When Watt approves Woodside's environmental disaster, that will be it. Bye Bye.",
@@ -642,16 +641,16 @@
           "likes": 22
         }
       ],
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29."
+      "approved": false,
+      "id": "hm-0023"
     },
     {
-      "id": "hm-0024",
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/19/trump-tech-outages",
       "platform": "The Guardian",
       "headline": "Trump says the tech outages are ‘fine’. Who believes him? | Margaret Sullivan",
-      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/19/trump-tech-outages",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "The USA is paying an increasingly heavy price for again electing a government of idiots, zealots and grifters led by a corrupt criminal.",
@@ -670,16 +669,16 @@
           "likes": 13
         }
       ],
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29."
+      "approved": false,
+      "id": "hm-0024"
     },
     {
-      "id": "hm-0025",
+      "notes": "Draft from YouTube (Fox News channel), top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=bGuWz4X6R_k",
       "platform": "Fox News",
       "headline": "Pentagon’s SECRET UFO BUNKER plans unearthed",
-      "source_url": "https://www.youtube.com/watch?v=bGuWz4X6R_k",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Distraction from an unpopular war and the lack of transparency with the E files.",
@@ -698,16 +697,16 @@
           "likes": 7
         }
       ],
-      "notes": "Draft from YouTube (Fox News channel), top-rated comments collected 2026-11-29."
+      "approved": false,
+      "id": "hm-0025"
     },
     {
-      "id": "hm-0026",
+      "notes": "Draft from YouTube (Fox News channel), top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=KBN3_li-V_A",
       "platform": "Fox News",
       "headline": "Lawmakers push for Social Security REFORM as costs continue to rise",
-      "source_url": "https://www.youtube.com/watch?v=KBN3_li-V_A",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Funny how there’s always billions to send overseas, yet suddenly we're 'broke' when it’s time to pay our own seniors. Make it make sense.",
@@ -726,16 +725,16 @@
           "likes": 17
         }
       ],
-      "notes": "Draft from YouTube (Fox News channel), top-rated comments collected 2026-11-29."
+      "approved": false,
+      "id": "hm-0026"
     },
     {
-      "id": "hm-0027",
+      "notes": "Draft from YouTube (CNN channel), top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=g4QMimbPVWY",
       "platform": "CNN",
       "headline": "Republicans brace for investigations by new Dem-led Congress",
-      "source_url": "https://www.youtube.com/watch?v=g4QMimbPVWY",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Love how a Republican cautions Democrats to be careful with their power.",
@@ -754,16 +753,16 @@
           "likes": 44
         }
       ],
-      "notes": "Draft from YouTube (CNN channel), top-rated comments collected 2026-11-29."
+      "approved": false,
+      "id": "hm-0027"
     },
     {
-      "id": "hm-0028",
+      "notes": "Draft from YouTube (CNN channel), top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=D5U2rgewFng",
       "platform": "CNN",
       "headline": "Why Asia treats pageants like the Super Bowl | Meanwhile in Asia",
-      "source_url": "https://www.youtube.com/watch?v=D5U2rgewFng",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Incorrect statement: in the US, we watched it on English language REELZ which is available on all cable network.",
@@ -782,7 +781,8 @@
           "likes": 2
         }
       ],
-      "notes": "Draft from YouTube (CNN channel), top-rated comments collected 2026-11-29."
+      "approved": false,
+      "id": "hm-0028"
     },
     {
       "id": "sample-01",
