@@ -13,7 +13,9 @@ window.SITE = {
     { slug: "hivemind", name: "Hivemind", emoji: "🐝", color: "#FFC93C", status: "live",
       blurb: "Read a real headline and guess the internet's favorite comment." },
     { slug: "where-in-the-world", name: "Where in the World", emoji: "🌍", color: "#3DDC97", status: "live",
-      blurb: "One photo. Somewhere on Earth. Can you place it?" }
+      blurb: "One photo. Somewhere on Earth. Can you place it?" },
+    { slug: "rent-check", name: "Rent Check", emoji: "🏠", color: "#FF8A65", status: "live",
+      blurb: "Two homes from around the world. Which costs more to rent?" }
   ]
 };
 
