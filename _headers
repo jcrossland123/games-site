@@ -1,0 +1,7 @@
+# Cloudflare Pages settings (same as the ones in netlify.toml).
+# Always fetch the newest questions so updates show up right away.
+/data/*
+  Cache-Control: no-cache
+
+/admin/*
+  X-Robots-Tag: noindex
