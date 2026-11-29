@@ -7,6 +7,8 @@
   const PLATFORMS = [
     { name: "Daily Mail",   color: "#0B3D91", metric: "votes" },
     { name: "The Guardian", color: "#00897B", metric: "recommends" },
+    { name: "NY Post",      color: "#C9184A", metric: "likes" },
+    { name: "The Independent", color: "#6D597A", metric: "likes" },
     { name: "Reddit",       color: "#FF6B1A", metric: "upvotes" },
     { name: "Fox News",   color: "#2E86DE", metric: "likes" },
     { name: "CNN",        color: "#9D0208", metric: "likes" },
