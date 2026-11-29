@@ -1,0 +1,887 @@
+{
+  "note": "Each sentence is read aloud by the player's own device (text-to-speech). 'lang' must be one of: es, pt, fr, it, de, nl, pl, ru, ja, ko, zh, yue, hi, id. Sentences with the same 'key' mean the same thing, so the game avoids repeating a meaning within one day.",
+  "sentences": [
+    {
+      "id": "sw-0001",
+      "lang": "es",
+      "key": "s1",
+      "text": "¿Sabes dónde está la estación de tren?",
+      "english": "Do you know where the train station is?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0002",
+      "lang": "es",
+      "key": "s2",
+      "text": "Mi abuela hace el mejor pan del barrio.",
+      "english": "My grandmother makes the best bread in the neighborhood.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0003",
+      "lang": "es",
+      "key": "s3",
+      "text": "Ayer llovió tanto que nos quedamos en casa.",
+      "english": "It rained so much yesterday that we stayed home.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0004",
+      "lang": "es",
+      "key": "s4",
+      "text": "No encuentro las llaves de mi coche.",
+      "english": "I can't find my car keys.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0005",
+      "lang": "es",
+      "key": "s5",
+      "text": "Este fin de semana vamos a la playa.",
+      "english": "We're going to the beach this weekend.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0006",
+      "lang": "es",
+      "key": "s6",
+      "text": "El perro del vecino ladra toda la noche.",
+      "english": "The neighbor's dog barks all night.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0007",
+      "lang": "es",
+      "key": "s7",
+      "text": "¿Podrías hablar un poco más despacio, por favor?",
+      "english": "Could you speak a little more slowly, please?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0008",
+      "lang": "pt",
+      "key": "s1",
+      "text": "Você sabe onde fica a estação de trem?",
+      "english": "Do you know where the train station is?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0009",
+      "lang": "pt",
+      "key": "s2",
+      "text": "Minha avó faz o melhor pão do bairro.",
+      "english": "My grandmother makes the best bread in the neighborhood.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0010",
+      "lang": "pt",
+      "key": "s3",
+      "text": "Ontem choveu tanto que ficamos em casa.",
+      "english": "It rained so much yesterday that we stayed home.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0011",
+      "lang": "pt",
+      "key": "s4",
+      "text": "Não consigo encontrar as chaves do meu carro.",
+      "english": "I can't find my car keys.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0012",
+      "lang": "pt",
+      "key": "s5",
+      "text": "Neste fim de semana a gente vai à praia.",
+      "english": "We're going to the beach this weekend.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0013",
+      "lang": "pt",
+      "key": "s6",
+      "text": "O cachorro do vizinho late a noite toda.",
+      "english": "The neighbor's dog barks all night.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0014",
+      "lang": "pt",
+      "key": "s7",
+      "text": "Você poderia falar um pouco mais devagar, por favor?",
+      "english": "Could you speak a little more slowly, please?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0015",
+      "lang": "fr",
+      "key": "s1",
+      "text": "Tu sais où se trouve la gare ?",
+      "english": "Do you know where the train station is?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0016",
+      "lang": "fr",
+      "key": "s2",
+      "text": "Ma grand-mère fait le meilleur pain du quartier.",
+      "english": "My grandmother makes the best bread in the neighborhood.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0017",
+      "lang": "fr",
+      "key": "s3",
+      "text": "Hier, il a tellement plu que nous sommes restés à la maison.",
+      "english": "It rained so much yesterday that we stayed home.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0018",
+      "lang": "fr",
+      "key": "s4",
+      "text": "Je ne trouve pas les clés de ma voiture.",
+      "english": "I can't find my car keys.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0019",
+      "lang": "fr",
+      "key": "s5",
+      "text": "Ce week-end, nous allons à la plage.",
+      "english": "We're going to the beach this weekend.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0020",
+      "lang": "fr",
+      "key": "s6",
+      "text": "Le chien du voisin aboie toute la nuit.",
+      "english": "The neighbor's dog barks all night.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0021",
+      "lang": "fr",
+      "key": "s7",
+      "text": "Pourriez-vous parler un peu plus lentement, s'il vous plaît ?",
+      "english": "Could you speak a little more slowly, please?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0022",
+      "lang": "it",
+      "key": "s1",
+      "text": "Sai dov'è la stazione dei treni?",
+      "english": "Do you know where the train station is?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0023",
+      "lang": "it",
+      "key": "s2",
+      "text": "Mia nonna fa il pane più buono del quartiere.",
+      "english": "My grandmother makes the best bread in the neighborhood.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0024",
+      "lang": "it",
+      "key": "s3",
+      "text": "Ieri ha piovuto così tanto che siamo rimasti a casa.",
+      "english": "It rained so much yesterday that we stayed home.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0025",
+      "lang": "it",
+      "key": "s4",
+      "text": "Non trovo le chiavi della mia macchina.",
+      "english": "I can't find my car keys.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0026",
+      "lang": "it",
+      "key": "s5",
+      "text": "Questo fine settimana andiamo al mare.",
+      "english": "We're going to the beach this weekend.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0027",
+      "lang": "it",
+      "key": "s6",
+      "text": "Il cane del vicino abbaia tutta la notte.",
+      "english": "The neighbor's dog barks all night.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0028",
+      "lang": "it",
+      "key": "s7",
+      "text": "Potresti parlare un po' più lentamente, per favore?",
+      "english": "Could you speak a little more slowly, please?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0029",
+      "lang": "de",
+      "key": "s1",
+      "text": "Weißt du, wo der Bahnhof ist?",
+      "english": "Do you know where the train station is?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0030",
+      "lang": "de",
+      "key": "s2",
+      "text": "Meine Oma backt das beste Brot im ganzen Viertel.",
+      "english": "My grandmother makes the best bread in the neighborhood.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0031",
+      "lang": "de",
+      "key": "s3",
+      "text": "Gestern hat es so viel geregnet, dass wir zu Hause geblieben sind.",
+      "english": "It rained so much yesterday that we stayed home.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0032",
+      "lang": "de",
+      "key": "s4",
+      "text": "Ich finde meine Autoschlüssel nicht.",
+      "english": "I can't find my car keys.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0033",
+      "lang": "de",
+      "key": "s5",
+      "text": "Dieses Wochenende fahren wir an den Strand.",
+      "english": "We're going to the beach this weekend.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0034",
+      "lang": "de",
+      "key": "s6",
+      "text": "Der Hund vom Nachbarn bellt die ganze Nacht.",
+      "english": "The neighbor's dog barks all night.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0035",
+      "lang": "de",
+      "key": "s7",
+      "text": "Könnten Sie bitte etwas langsamer sprechen?",
+      "english": "Could you speak a little more slowly, please?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0036",
+      "lang": "nl",
+      "key": "s1",
+      "text": "Weet jij waar het station is?",
+      "english": "Do you know where the train station is?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0037",
+      "lang": "nl",
+      "key": "s2",
+      "text": "Mijn oma bakt het lekkerste brood van de buurt.",
+      "english": "My grandmother makes the best bread in the neighborhood.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0038",
+      "lang": "nl",
+      "key": "s3",
+      "text": "Gisteren regende het zo hard dat we thuis zijn gebleven.",
+      "english": "It rained so much yesterday that we stayed home.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0039",
+      "lang": "nl",
+      "key": "s4",
+      "text": "Ik kan mijn autosleutels niet vinden.",
+      "english": "I can't find my car keys.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0040",
+      "lang": "nl",
+      "key": "s5",
+      "text": "Dit weekend gaan we naar het strand.",
+      "english": "We're going to the beach this weekend.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0041",
+      "lang": "nl",
+      "key": "s6",
+      "text": "De hond van de buren blaft de hele nacht.",
+      "english": "The neighbor's dog barks all night.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0042",
+      "lang": "nl",
+      "key": "s7",
+      "text": "Kunt u alstublieft wat langzamer praten?",
+      "english": "Could you speak a little more slowly, please?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0043",
+      "lang": "pl",
+      "key": "s1",
+      "text": "Wiesz, gdzie jest dworzec kolejowy?",
+      "english": "Do you know where the train station is?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0044",
+      "lang": "pl",
+      "key": "s2",
+      "text": "Moja babcia piecze najlepszy chleb w okolicy.",
+      "english": "My grandmother makes the best bread in the neighborhood.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0045",
+      "lang": "pl",
+      "key": "s3",
+      "text": "Wczoraj tak padało, że zostaliśmy w domu.",
+      "english": "It rained so much yesterday that we stayed home.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0046",
+      "lang": "pl",
+      "key": "s4",
+      "text": "Nie mogę znaleźć kluczyków do samochodu.",
+      "english": "I can't find my car keys.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0047",
+      "lang": "pl",
+      "key": "s5",
+      "text": "W ten weekend jedziemy na plażę.",
+      "english": "We're going to the beach this weekend.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0048",
+      "lang": "pl",
+      "key": "s6",
+      "text": "Pies sąsiada szczeka całą noc.",
+      "english": "The neighbor's dog barks all night.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0049",
+      "lang": "pl",
+      "key": "s7",
+      "text": "Czy możesz mówić trochę wolniej, proszę?",
+      "english": "Could you speak a little more slowly, please?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0050",
+      "lang": "ru",
+      "key": "s1",
+      "text": "Ты знаешь, где находится вокзал?",
+      "english": "Do you know where the train station is?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0051",
+      "lang": "ru",
+      "key": "s2",
+      "text": "Моя бабушка печёт самый вкусный хлеб в районе.",
+      "english": "My grandmother makes the best bread in the neighborhood.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0052",
+      "lang": "ru",
+      "key": "s3",
+      "text": "Вчера шёл такой сильный дождь, что мы остались дома.",
+      "english": "It rained so much yesterday that we stayed home.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0053",
+      "lang": "ru",
+      "key": "s4",
+      "text": "Я не могу найти ключи от машины.",
+      "english": "I can't find my car keys.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0054",
+      "lang": "ru",
+      "key": "s5",
+      "text": "В эти выходные мы едем на пляж.",
+      "english": "We're going to the beach this weekend.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0055",
+      "lang": "ru",
+      "key": "s6",
+      "text": "Соседская собака лает всю ночь.",
+      "english": "The neighbor's dog barks all night.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0056",
+      "lang": "ru",
+      "key": "s7",
+      "text": "Не могли бы вы говорить чуть помедленнее?",
+      "english": "Could you speak a little more slowly, please?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0057",
+      "lang": "ja",
+      "key": "s1",
+      "text": "駅がどこにあるか知っていますか？",
+      "english": "Do you know where the train station is?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0058",
+      "lang": "ja",
+      "key": "s2",
+      "text": "祖母は近所でいちばんおいしいパンを焼きます。",
+      "english": "My grandmother makes the best bread in the neighborhood.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0059",
+      "lang": "ja",
+      "key": "s3",
+      "text": "昨日は雨がすごく降ったので、家にいました。",
+      "english": "It rained so much yesterday that we stayed home.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0060",
+      "lang": "ja",
+      "key": "s4",
+      "text": "車の鍵が見つかりません。",
+      "english": "I can't find my car keys.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0061",
+      "lang": "ja",
+      "key": "s5",
+      "text": "今週末、海に行きます。",
+      "english": "We're going to the beach this weekend.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0062",
+      "lang": "ja",
+      "key": "s6",
+      "text": "隣の犬が一晩中吠えています。",
+      "english": "The neighbor's dog barks all night.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0063",
+      "lang": "ja",
+      "key": "s7",
+      "text": "もう少しゆっくり話していただけますか？",
+      "english": "Could you speak a little more slowly, please?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0064",
+      "lang": "ko",
+      "key": "s1",
+      "text": "기차역이 어디에 있는지 알아요?",
+      "english": "Do you know where the train station is?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0065",
+      "lang": "ko",
+      "key": "s2",
+      "text": "우리 할머니는 동네에서 제일 맛있는 빵을 만드세요.",
+      "english": "My grandmother makes the best bread in the neighborhood.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0066",
+      "lang": "ko",
+      "key": "s3",
+      "text": "어제 비가 너무 많이 와서 집에 있었어요.",
+      "english": "It rained so much yesterday that we stayed home.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0067",
+      "lang": "ko",
+      "key": "s4",
+      "text": "차 열쇠를 못 찾겠어요.",
+      "english": "I can't find my car keys.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0068",
+      "lang": "ko",
+      "key": "s5",
+      "text": "이번 주말에 바다에 가요.",
+      "english": "We're going to the beach this weekend.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0069",
+      "lang": "ko",
+      "key": "s6",
+      "text": "옆집 개가 밤새 짖어요.",
+      "english": "The neighbor's dog barks all night.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0070",
+      "lang": "ko",
+      "key": "s7",
+      "text": "조금만 천천히 말씀해 주시겠어요?",
+      "english": "Could you speak a little more slowly, please?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0071",
+      "lang": "zh",
+      "key": "s1",
+      "text": "你知道火车站在哪儿吗？",
+      "english": "Do you know where the train station is?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0072",
+      "lang": "zh",
+      "key": "s2",
+      "text": "我奶奶做的面包是我们这一带最好吃的。",
+      "english": "My grandmother makes the best bread in the neighborhood.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0073",
+      "lang": "zh",
+      "key": "s3",
+      "text": "昨天雨下得太大了，我们就待在家里。",
+      "english": "It rained so much yesterday that we stayed home.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0074",
+      "lang": "zh",
+      "key": "s4",
+      "text": "我找不到我的车钥匙了。",
+      "english": "I can't find my car keys.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0075",
+      "lang": "zh",
+      "key": "s5",
+      "text": "这个周末我们去海边。",
+      "english": "We're going to the beach this weekend.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0076",
+      "lang": "zh",
+      "key": "s6",
+      "text": "邻居家的狗整晚都在叫。",
+      "english": "The neighbor's dog barks all night.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0077",
+      "lang": "zh",
+      "key": "s7",
+      "text": "您能说得慢一点吗？",
+      "english": "Could you speak a little more slowly, please?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0078",
+      "lang": "yue",
+      "key": "s1",
+      "text": "你知唔知火車站喺邊度呀？",
+      "english": "Do you know where the train station is?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0079",
+      "lang": "yue",
+      "key": "s2",
+      "text": "我嫲嫲整嘅麵包係成區最好食嘅。",
+      "english": "My grandmother makes the best bread in the neighborhood.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0080",
+      "lang": "yue",
+      "key": "s3",
+      "text": "琴日落雨落得好大，所以我哋留喺屋企。",
+      "english": "It rained so much yesterday that we stayed home.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0081",
+      "lang": "yue",
+      "key": "s4",
+      "text": "我搵唔到我架車嘅鎖匙。",
+      "english": "I can't find my car keys.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0082",
+      "lang": "yue",
+      "key": "s5",
+      "text": "呢個週末我哋去海灘。",
+      "english": "We're going to the beach this weekend.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0083",
+      "lang": "yue",
+      "key": "s6",
+      "text": "隔籬屋隻狗成晚吠。",
+      "english": "The neighbor's dog barks all night.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0084",
+      "lang": "yue",
+      "key": "s7",
+      "text": "你可唔可以講慢少少呀？",
+      "english": "Could you speak a little more slowly, please?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0085",
+      "lang": "hi",
+      "key": "s1",
+      "text": "क्या आप जानते हैं कि रेलवे स्टेशन कहाँ है?",
+      "english": "Do you know where the train station is?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0086",
+      "lang": "hi",
+      "key": "s2",
+      "text": "मेरी दादी मोहल्ले की सबसे अच्छी रोटी बनाती हैं।",
+      "english": "My grandmother makes the best bread in the neighborhood.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0087",
+      "lang": "hi",
+      "key": "s3",
+      "text": "कल इतनी बारिश हुई कि हम घर पर ही रहे।",
+      "english": "It rained so much yesterday that we stayed home.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0088",
+      "lang": "hi",
+      "key": "s4",
+      "text": "मुझे अपनी गाड़ी की चाबियाँ नहीं मिल रही हैं।",
+      "english": "I can't find my car keys.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0089",
+      "lang": "hi",
+      "key": "s5",
+      "text": "इस हफ़्ते के आख़िर में हम समुद्र तट पर जा रहे हैं।",
+      "english": "We're going to the beach this weekend.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0090",
+      "lang": "hi",
+      "key": "s6",
+      "text": "पड़ोसी का कुत्ता पूरी रात भौंकता है।",
+      "english": "The neighbor's dog barks all night.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0091",
+      "lang": "hi",
+      "key": "s7",
+      "text": "क्या आप थोड़ा धीरे बोल सकते हैं?",
+      "english": "Could you speak a little more slowly, please?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0092",
+      "lang": "id",
+      "key": "s1",
+      "text": "Kamu tahu di mana stasiun kereta?",
+      "english": "Do you know where the train station is?",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0093",
+      "lang": "id",
+      "key": "s2",
+      "text": "Nenek saya membuat roti paling enak di lingkungan ini.",
+      "english": "My grandmother makes the best bread in the neighborhood.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0094",
+      "lang": "id",
+      "key": "s3",
+      "text": "Kemarin hujan deras sekali, jadi kami tinggal di rumah.",
+      "english": "It rained so much yesterday that we stayed home.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0095",
+      "lang": "id",
+      "key": "s4",
+      "text": "Saya tidak bisa menemukan kunci mobil saya.",
+      "english": "I can't find my car keys.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0096",
+      "lang": "id",
+      "key": "s5",
+      "text": "Akhir pekan ini kami pergi ke pantai.",
+      "english": "We're going to the beach this weekend.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0097",
+      "lang": "id",
+      "key": "s6",
+      "text": "Anjing tetangga menggonggong sepanjang malam.",
+      "english": "The neighbor's dog barks all night.",
+      "approved": true,
+      "sample": false
+    },
+    {
+      "id": "sw-0098",
+      "lang": "id",
+      "key": "s7",
+      "text": "Bisakah Anda berbicara sedikit lebih pelan?",
+      "english": "Could you speak a little more slowly, please?",
+      "approved": true,
+      "sample": false
+    }
+  ]
+}
