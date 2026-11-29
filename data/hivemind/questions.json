@@ -785,13 +785,12 @@
       "id": "hm-0028"
     },
     {
-      "id": "hm-0029",
+      "notes": "Draft from NY Post, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://nypost.com/2026/11/29/sports/crying-alabama-fan-goes-viral-during-gut-wrenching-loss-to-auburn/",
       "platform": "NY Post",
       "headline": "Crying Alabama fan goes viral during gut-wrenching loss to Auburn",
-      "source_url": "https://nypost.com/2026/11/29/sports/crying-alabama-fan-goes-viral-during-gut-wrenching-loss-to-auburn/",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Oh, please. Another self-absorbed TikToker probably showing her followers how sad she is about her team losing.",
@@ -810,16 +809,16 @@
           "likes": 4
         }
       ],
-      "notes": "Draft from NY Post, top-rated comments collected 2026-11-29."
+      "approved": true,
+      "id": "hm-0029"
     },
     {
-      "id": "hm-0030",
+      "notes": "Draft from NY Post, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://nypost.com/2026/11/29/sports/aaron-rodgers-made-expose-everything-threat-to-mike-mccarthy/",
       "platform": "NY Post",
       "headline": "The Aaron Rodgers ‘expose everything’ threat that was the last straw for Mike McCarthy: ‘Tired of your bulls–t’",
-      "source_url": "https://nypost.com/2026/11/29/sports/aaron-rodgers-made-expose-everything-threat-to-mike-mccarthy/",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "First this, then three great games on Thanksgiving - all ending in the last five seconds or less - and then the Steelers win 27-5. Best 72 hours in football.",
@@ -838,16 +837,16 @@
           "likes": 12
         }
       ],
-      "notes": "Draft from NY Post, top-rated comments collected 2026-11-29."
+      "approved": true,
+      "id": "hm-0030"
     },
     {
-      "id": "hm-0031",
+      "notes": "Draft from NY Post, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://nypost.com/2026/11/29/us-news/rep-ro-khanna-posts-bizarre-ai-pic-of-michigan-osu-game-including-a-horrifically-distorted-family-photo/",
       "platform": "NY Post",
       "headline": "Rep. Ro Khanna posts bizarre AI pic of Michigan-OSU game — including a horrifically distorted family photo",
-      "source_url": "https://nypost.com/2026/11/29/us-news/rep-ro-khanna-posts-bizarre-ai-pic-of-michigan-osu-game-including-a-horrifically-distorted-family-photo/",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "They can’t even be honest when posting a photo about watching a football game. I doubt he even watched it. Just another photo-op to make himself look human.",
@@ -866,16 +865,16 @@
           "likes": 28
         }
       ],
-      "notes": "Draft from NY Post, top-rated comments collected 2026-11-29."
+      "approved": true,
+      "id": "hm-0031"
     },
     {
-      "id": "hm-0032",
+      "notes": "Draft from The Independent, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-mar-a-lago-thanksgiving-b3093301.html",
       "platform": "The Independent",
       "headline": "Trump shredded for lavish Thanksgiving at Mar-a-Lago as Americans struggle with everyday costs",
-      "source_url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-mar-a-lago-thanksgiving-b3093301.html",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "At this stage I think he's really enjoying showing all his supporters over the years how easily he conned them all.",
@@ -894,16 +893,16 @@
           "likes": 4
         }
       ],
-      "notes": "Draft from The Independent, top-rated comments collected 2026-11-29."
+      "approved": true,
+      "id": "hm-0032"
     },
     {
-      "id": "hm-0033",
+      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.dailymail.co.uk/tvshowbiz/article-16329851/ashton-kutcher-michael-twin-brother-joint-memoir.html",
       "platform": "Daily Mail",
       "headline": "Ashton's new memoir with previously estranged twin",
-      "source_url": "https://www.dailymail.co.uk/tvshowbiz/article-16329851/ashton-kutcher-michael-twin-brother-joint-memoir.html",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Sorry, can't stand him, nor her since the Danny Masterson trial.",
@@ -922,16 +921,16 @@
           "likes": 18
         }
       ],
-      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29."
+      "approved": true,
+      "id": "hm-0033"
     },
     {
-      "id": "hm-0034",
+      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.dailymail.co.uk/lifestyle/article-16329275/Whispers-swirling-showbiz-world-Kate-Moss-Kelly-Osbourne-feud-family-unfriendly-behaviour-reveals-ALISON-BOSHOFF-night-Kelly-called-read-say.html",
       "platform": "Daily Mail",
       "headline": "Sources said Kate Moss fell out with Kelly after a 20-year friendship. The flashpoint was apparently her behaviour at Kelly's birthday party in a hotel, which was 'not family-friendly'.",
-      "source_url": "https://www.dailymail.co.uk/lifestyle/article-16329275/Whispers-swirling-showbiz-world-Kate-Moss-Kelly-Osbourne-feud-family-unfriendly-behaviour-reveals-ALISON-BOSHOFF-night-Kelly-called-read-say.html",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Kelly is the original nepobaby.",
@@ -950,16 +949,16 @@
           "likes": 58
         }
       ],
-      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29."
+      "approved": true,
+      "id": "hm-0034"
     },
     {
-      "id": "hm-0035",
+      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.dailymail.co.uk/tvshowbiz/article-16316121/justin-timberlake-jessica-biel-marriage-struggles.html",
       "platform": "Daily Mail",
       "headline": "Cheating fears, DWI arrest and a brutal ultimatum: Justin Timberlake and Jessica Biel lay bare their marital struggles in explosive new documentary... and insiders fear it could badly backfire",
-      "source_url": "https://www.dailymail.co.uk/tvshowbiz/article-16316121/justin-timberlake-jessica-biel-marriage-struggles.html",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "What goes on in a marriage should stay private. Are they that desperate for publicity?",
@@ -978,16 +977,16 @@
           "likes": 94
         }
       ],
-      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29."
+      "approved": true,
+      "id": "hm-0035"
     },
     {
-      "id": "hm-0036",
+      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.dailymail.co.uk/sciencetech/article-16321983/AI-apocalypse-minute-reconstruction.html",
       "platform": "Daily Mail",
       "headline": "The risk of an AI apocalypse is 'exceptionally high' amid fears that computers will soon see human beings as an enemy they need to destroy.",
-      "source_url": "https://www.dailymail.co.uk/sciencetech/article-16321983/AI-apocalypse-minute-reconstruction.html",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "And some Humans thinks we can control AI??? Stupid, the speed of which they learn will out smart all human brains. There is no stop button.",
@@ -1006,16 +1005,16 @@
           "likes": 67
         }
       ],
-      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29."
+      "approved": true,
+      "id": "hm-0036"
     },
     {
-      "id": "hm-0037",
+      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.dailymail.co.uk/news/article-16330429/China-issues-warning-Taiwan-claiming-unification-inevitable.html",
       "platform": "Daily Mail",
       "headline": "China issues chilling warning to Taiwan claiming unification is 'inevitable' after island nation's ruling party makes gains in elections",
-      "source_url": "https://www.dailymail.co.uk/news/article-16330429/China-issues-warning-Taiwan-claiming-unification-inevitable.html",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Taiwan like Ukraine needs to be very careful and never trust the Americans.",
@@ -1034,16 +1033,16 @@
           "likes": 37
         }
       ],
-      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29."
+      "approved": true,
+      "id": "hm-0037"
     },
     {
-      "id": "hm-0038",
+      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.dailymail.co.uk/media/article-16330043/Trumps-FCC-boss-Brendan-Carr-crackdown-press-ABC-stations.html",
       "platform": "Daily Mail",
       "headline": "Trump's FCC boss defends president's TV crackdown with 'gas station sushi' jibe as he denies weaponizing agency",
-      "source_url": "https://www.dailymail.co.uk/media/article-16330043/Trumps-FCC-boss-Brendan-Carr-crackdown-press-ABC-stations.html",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "A far right Trump sycophant appearing on a far right media outlet to lambast far left media outlets .... what a shocker.",
@@ -1062,16 +1061,16 @@
           "likes": 41
         }
       ],
-      "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29."
+      "approved": true,
+      "id": "hm-0038"
     },
     {
-      "id": "hm-0039",
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/lifeandstyle/2026/nov/29/i-watch-youtube-for-six-hours-then-go-home-the-quiet-quitters-skiving-off-work-but-still-getting-paid",
       "platform": "The Guardian",
       "headline": "‘I watch YouTube for six hours then go home’: the ‘quiet quitters’ skiving off work – but still getting paid",
-      "source_url": "https://www.theguardian.com/lifeandstyle/2026/nov/29/i-watch-youtube-for-six-hours-then-go-home-the-quiet-quitters-skiving-off-work-but-still-getting-paid",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "But what should we do if we are unfairly saddled with someone else’s workload?Take it up with the union. You did join one, didn't you?",
@@ -1090,16 +1089,16 @@
           "likes": 4
         }
       ],
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29."
+      "approved": true,
+      "id": "hm-0039"
     },
     {
-      "id": "hm-0040",
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/food/2026/nov/26/best-red-white-california-wine",
       "platform": "The Guardian",
       "headline": "The best reds and whites from the golden state: our pick of Californian wines",
-      "source_url": "https://www.theguardian.com/food/2026/nov/26/best-red-white-california-wine",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Nope. Never again says this Canadian",
@@ -1118,16 +1117,16 @@
           "likes": 1
         }
       ],
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29."
+      "approved": true,
+      "id": "hm-0040"
     },
     {
-      "id": "hm-0041",
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/tv-and-radio/2026/nov/27/tighten-your-corsets-pass-the-smelling-salts-its-the-greatest-period-dramas-ever-made",
       "platform": "The Guardian",
       "headline": "Tighten your corsets! Pass the smelling salts! It’s the greatest period dramas ever made",
-      "source_url": "https://www.theguardian.com/tv-and-radio/2026/nov/27/tighten-your-corsets-pass-the-smelling-salts-its-the-greatest-period-dramas-ever-made",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Oh cmon! To mention I Claudius but then not include it -really? Amazing series with a fabulous cast, superb acting, epic storylines and Patrick Stewart with hair!",
@@ -1146,16 +1145,16 @@
           "likes": 70
         }
       ],
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29."
+      "approved": true,
+      "id": "hm-0041"
     },
     {
-      "id": "hm-0042",
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-brentford-premier-league-match-report",
       "platform": "The Guardian",
       "headline": "Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut",
-      "source_url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-brentford-premier-league-match-report",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "At least when we play City in the Championship next season we will have got there on merit. Whilst they had to cheat.",
@@ -1174,16 +1173,16 @@
           "likes": 224
         }
       ],
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29."
+      "approved": true,
+      "id": "hm-0042"
     },
     {
-      "id": "hm-0043",
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/26/ai-leader-tech-giant-trust-safeguarding-privacy-profit",
       "platform": "The Guardian",
       "headline": "I’m an AI leader at a tech giant. Our industry has stopped taking safety seriously | Anonymous",
-      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/26/ai-leader-tech-giant-trust-safeguarding-privacy-profit",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "You can tell a society is sick when billions are poured into something no one needs, while others sleep on the streets or freeze in their homes",
@@ -1202,7 +1201,8 @@
           "likes": 30
         }
       ],
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29."
+      "approved": true,
+      "id": "hm-0043"
     },
     {
       "id": "sample-01",
