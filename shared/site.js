@@ -15,7 +15,9 @@ window.SITE = {
     { slug: "where-in-the-world", name: "Where in the World", emoji: "🌍", color: "#3DDC97", status: "live",
       blurb: "One photo. Somewhere on Earth. Can you place it?" },
     { slug: "rent-check", name: "Rent Check", emoji: "🏠", color: "#FF8A65", status: "live",
-      blurb: "Two homes from around the world. Which costs more to rent?" }
+      blurb: "Two homes from around the world. Which costs more to rent?" },
+    { slug: "say-what", name: "Say What?", emoji: "🗣️", color: "#4FC3F7", status: "live",
+      blurb: "Hear a sentence. Can you name the language?" }
   ]
 };
 
