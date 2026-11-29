@@ -140,7 +140,7 @@
         const i = Number(b.dataset.i), tag = b.querySelector("[data-tag]");
         b.disabled = true;
         b.querySelector(".bar").style.width = (Number(q.comments[i].likes) / max * 100) + "%";
-        if (i === topIdx) { b.classList.add("top"); tag.className = "tag good"; tag.textContent = "👑 Top comment"; }
+        if (i === topIdx) { b.classList.add("top"); tag.className = "tag good"; tag.textContent = "👑 Most liked"; }
         if (i === pick) { b.classList.add("picked"); if (!correct) { b.classList.add("wrong"); tag.className = "tag bad"; tag.textContent = "Your pick"; } }
       });
       onAnswer(correct, pick);
