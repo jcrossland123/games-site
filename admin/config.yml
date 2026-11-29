@@ -117,3 +117,43 @@ collections:
                   - { label: "Endless mode only", value: "practice" }
               - { label: "Approved (live in the game)", name: "approved", widget: "boolean", default: false }
               - { label: "Sample (delete before launch)", name: "sample", widget: "boolean", default: false, required: false }
+
+  - name: rent-check
+    label: "Rent Check"
+    editor:
+      preview: false
+    files:
+      - name: homes
+        label: "Rent Check homes"
+        file: "data/rent-check/homes.json"
+        description: >
+          Each home is one kind of home in one city (e.g. "1-bedroom apartment, Manhattan").
+          The game pairs homes up automatically each day. Rents should be typical monthly
+          rents from a public source, converted to US$ (keep the local price too).
+        fields:
+          - { label: "Note about sources and exchange rates", name: "note", widget: "text", required: false }
+          - label: "Homes"
+            name: "homes"
+            widget: "list"
+            add_to_top: false
+            collapsed: true
+            label_singular: "home"
+            summary: "{{fields.approved | ternary('✅ LIVE', '⏳ NEEDS REVIEW')}} · {{fields.city}}: {{fields.type}} · ${{fields.rent_usd}}"
+            fields:
+              - { label: "ID (any unique code, e.g. rc-0042)", name: "id", widget: "string" }
+              - { label: "City (and neighborhood if useful)", name: "city", widget: "string" }
+              - { label: "Country", name: "country", widget: "string" }
+              - { label: "Type of home (e.g. 1-bedroom apartment)", name: "type", widget: "string" }
+              - { label: "Bedrooms (leave blank if unknown)", name: "beds", widget: "number", value_type: "int", required: false }
+              - { label: "Size in sq ft (optional)", name: "size_sqft", widget: "number", value_type: "int", required: false }
+              - { label: "Size in m² (optional)", name: "size_m2", widget: "number", value_type: "int", required: false }
+              - { label: "Monthly rent in US$", name: "rent_usd", widget: "number", value_type: "int" }
+              - { label: "Rent in local money as shown (e.g. £1,620 or A$850/week)", name: "rent_local", widget: "string" }
+              - { label: "Fun fact shown after guessing", name: "fact", widget: "text", required: false }
+              - { label: "Rent source (name and date)", name: "source", widget: "string" }
+              - { label: "Link to rent source", name: "source_url", widget: "string", required: false }
+              - { label: "Photo address (direct image link)", name: "image_url", widget: "string" }
+              - { label: "Photo credit (e.g. Photo: Jane Doe, CC BY-SA 4.0)", name: "credit", widget: "string" }
+              - { label: "Link to the photo's page", name: "credit_url", widget: "string", required: false }
+              - { label: "Approved (live in the game)", name: "approved", widget: "boolean", default: false }
+              - { label: "Sample (delete before launch)", name: "sample", widget: "boolean", default: false, required: false }
