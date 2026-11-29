@@ -4,6 +4,8 @@ backend:
   name: github
   repo: jcrossland123/games-site
   branch: main
+  # Login still goes through Netlify (free), even though the site is hosted on Cloudflare.
+  site_domain: hivemind-games.netlify.app
   commit_messages:
     update: "Update Hivemind questions"
 
