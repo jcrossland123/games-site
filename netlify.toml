@@ -1,0 +1,14 @@
+# Netlify settings. No build step: the site is plain HTML/CSS/JS.
+[build]
+  publish = "."
+
+# Always fetch the newest questions so updates show up right away.
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"

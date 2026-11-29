@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Games</title>
+  <meta name="description" content="Quick daily games.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎲</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shared/site.css">
+</head>
+<body>
+  <header class="site"></header>
+  <main>
+    <section class="hero">
+      <h1 id="studio"></h1>
+      <p id="tagline"></p>
+    </section>
+    <section class="games" id="games"></section>
+  </main>
+  <footer class="site"></footer>
+
+  <script src="shared/site.js"></script>
+  <script>
+    const { esc } = Shared;
+    Shared.chrome("");
+    document.title = SITE.studioName + " · Daily games";
+    document.getElementById("studio").textContent = SITE.studioName;
+    document.getElementById("tagline").textContent = SITE.tagline;
+    document.querySelector("header.site").innerHTML = ""; // hero already shows the name
+    document.getElementById("games").innerHTML = SITE.games.map(g => {
+      const inner = `<div class="icon">${g.emoji}</div>
+        <div><h2>${esc(g.name)}${g.status === "soon" ? '<span class="pill">Coming soon</span>' : ""}</h2>
+        <p>${esc(g.blurb)}</p></div>`;
+      return g.status === "live"
+        ? `<a class="game-card" style="--c:${g.color}" href="${g.slug}/index.html">${inner}</a>`
+        : `<div class="game-card soon" style="--c:${g.color}">${inner}</div>`;
+    }).join("");
+  </script>
+</body>
+</html>

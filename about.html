@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About &amp; contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shared/site.css">
+</head>
+<body>
+  <header class="site"></header>
+  <main>
+    <article class="prose">
+      <h1>About <span class="studio"></span></h1>
+      <p><span class="studio"></span> makes quick, free daily games. No sign-up, no downloads.</p>
+
+      <h2>Your privacy</h2>
+      <p>There are no accounts. Your scores and streaks are saved only in your own browser on your own device. We don't sell or share personal data.</p>
+
+      <h2>About the content in Hivemind</h2>
+      <p>Hivemind uses short excerpts of publicly posted headlines and comments, with every question linking back to the original source. We remove commenters' usernames, and we skip content that is hateful, graphic, or targets private individuals. Like counts reflect the source at the time the question was made.</p>
+      <p>Hivemind isn't affiliated with or endorsed by any of the platforms or publications it features. Their names are used only to say where content came from.</p>
+
+      <h2>Removal requests</h2>
+      <p>If you wrote a comment that appears here, or you own content featured in a question, and you'd like it removed, email <a class="email" href="#"></a> with a link or description of the question. We'll remove it promptly.</p>
+
+      <h2>Contact</h2>
+      <p>Ideas, bugs, or feedback: <a class="email" href="#"></a></p>
+    </article>
+  </main>
+  <footer class="site"></footer>
+  <script src="shared/site.js"></script>
+  <script>
+    Shared.chrome("");
+    document.title = "About · " + SITE.studioName;
+    document.querySelectorAll(".studio").forEach(e => e.textContent = SITE.studioName);
+    document.querySelectorAll(".email").forEach(e => { e.textContent = SITE.contactEmail; e.href = "mailto:" + SITE.contactEmail; });
+  </script>
+</body>
+</html>
