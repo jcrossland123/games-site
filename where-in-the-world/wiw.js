@@ -3,7 +3,7 @@
   const S = window.Shared, SITE = window.SITE, esc = S.esc;
   S.chrome("../");
 
-  const ROUNDS = 5, ZOOMS = [3.2, 1.8, 1];   // zoom level for each hint step
+  const ROUNDS = 5, ZOOMS = [5, 2.5, 1];   // zoom level for each hint step
   // Countries used for the wrong answers. Add more any time.
   const COUNTRIES = ["Argentina","Australia","Austria","Belgium","Brazil","Canada","Chile","China","Colombia","Croatia","Cuba","Czechia","Denmark","Egypt","Estonia","Ethiopia","Finland","France","Germany","Ghana","Greece","Hungary","Iceland","India","Indonesia","Ireland","Israel","Italy","Japan","Jordan","Kenya","Malaysia","Mexico","Morocco","Nepal","Netherlands","New Zealand","Nigeria","Norway","Peru","Philippines","Poland","Portugal","Romania","Russia","Scotland","Senegal","Singapore","South Africa","South Korea","Spain","Sri Lanka","Sweden","Switzerland","Taiwan","Tanzania","Thailand","Turkey","Uganda","Ukraine","United Kingdom","United States","Uruguay","Vietnam"];
 
