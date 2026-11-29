@@ -641,9 +641,9 @@
           "likes": 22
         }
       ],
+      "country": "AU",
       "approved": true,
-      "id": "hm-0023",
-      "country": "AU"
+      "id": "hm-0023"
     },
     {
       "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
@@ -1590,7 +1590,7 @@
       "headline": "Putin's space nuke that could destroy the world: Day by day, radiation would disable nearly every satellite, cause electricity blackouts on Earth... and spark nuclear war",
       "source_url": "https://www.dailymail.com/news/article-16323869/vladimir-putin-nuclear-space-satellite-armageddon.html",
       "sample": false,
-      "approved": false,
+      "approved": true,
       "comments": [
         {
           "text": "Well isn't the Daily Mail a ray of sunshine today.",
@@ -1617,7 +1617,7 @@
       "headline": "Furious backlash over Labour's plan to force Netflix viewers to pay £180-a-year BBC licence fee - regardless of whether they watch its programmes",
       "source_url": "https://www.dailymail.com/news/article-16330851/Labour-Netflix-viewers-pay-licence-fee-backlash.html",
       "sample": false,
-      "approved": false,
+      "approved": true,
       "comments": [
         {
           "text": "Is there nothing this pathetic excuse for a Government won’t do to rob its public.",
@@ -1644,7 +1644,7 @@
       "headline": "DWP confirms it has been victim of cyber attack as millions lose access to online benefits and pensions services",
       "source_url": "https://www.dailymail.co.uk/news/article-16329041/DWP-confirms-victim-cyber-attack-millions-lose-access-online-benefits-pensions-services.html",
       "sample": false,
-      "approved": false,
+      "approved": true,
       "comments": [
         {
           "text": "So our own government can’t keep their websites safe, what hope for us.",
@@ -1671,7 +1671,7 @@
       "headline": "Apple goes down: iPhone users locked out of accounts as tech giant becomes latest victim of cyber chaos sweeping the world after 178 companies were hit and NSA's secret network crashed",
       "source_url": "https://www.dailymail.co.uk/sciencetech/article-16300473/apple-icloud-sign-disruption.html",
       "sample": false,
-      "approved": false,
+      "approved": true,
       "comments": [
         {
           "text": "Somebody pull the plug on ai. It’s gone rogue",
@@ -1698,7 +1698,7 @@
       "headline": "Giant UFO with dangling tentacles hovers near US military base before vanishing: 'Only God and the government know what it is'",
       "source_url": "https://www.dailymail.co.uk/sciencetech/article-16278729/ufo-hovers-alaska-military-base.html",
       "sample": false,
-      "approved": false,
+      "approved": true,
       "comments": [
         {
           "text": "Imperial Probe Droid. It's a good bet the Empire knows they're there.",
@@ -1725,7 +1725,7 @@
       "headline": "Mysterious structure spotted in NASA Mars photo hailed as 'proof' of long-lost civilization on Red Planet",
       "source_url": "https://www.dailymail.co.uk/sciencetech/article-16322191/nasa-mars-photo-structure-civilization.html",
       "sample": false,
-      "approved": false,
+      "approved": true,
       "comments": [
         {
           "text": "These articles are too stupid to even make fun of.",
@@ -1752,7 +1752,7 @@
       "headline": "Scientists make astonishing discovery in the deepest place on Earth - and it could explain why the Mariana Trench plunges almost 7 miles beneath the waves",
       "source_url": "https://www.dailymail.co.uk/sciencetech/article-16314551/Mariana-Trench-scientists-astonishing-discovery.html",
       "sample": false,
-      "approved": false,
+      "approved": true,
       "comments": [
         {
           "text": "Burnham is so far out of his depth that I thought they may have found him down there!",
@@ -1779,7 +1779,7 @@
       "headline": "Nicole Scherzinger, 48, and fiancé Thom Evans, 41, split after seven years together as he reveals she was the one who ended romance",
       "source_url": "https://www.dailymail.co.uk/tvshowbiz/article-16326891/Nicole-Scherzinger-48-fianc-Thom-Evans-41-split-seven-years-reveals-one-ended-romance.html",
       "sample": false,
-      "approved": false,
+      "approved": true,
       "comments": [
         {
           "text": "No one can ever love her as much as she loves herself. I wonder who the next contestant will be?",
@@ -1806,7 +1806,7 @@
       "headline": "JoJo Siwa, 23, dumps Chris Hughes, 33, after controversial 18-month relationship: report",
       "source_url": "https://www.dailymail.co.uk/tvshowbiz/article-16327499/JoJo-Siwa-23-dumps-Chris-Hughes-33-controversial-18-month-relationship-report.html",
       "sample": false,
-      "approved": false,
+      "approved": true,
       "comments": [
         {
           "text": "That lasted a lot longer than I thought it would.",
@@ -1833,7 +1833,7 @@
       "headline": "Katy Perry and Justin Trudeau take their romance to outrageous new heights",
       "source_url": "https://www.dailymail.co.uk/tvshowbiz/article-16326231/Katy-Perry-Justin-Trudeau-enjoy-ultra-luxe-80-000-overnight-Orient-Express-train-Paris-Venice-book-carriage-themselves.html",
       "sample": false,
-      "approved": false,
+      "approved": true,
       "comments": [
         {
           "text": "Two liberal left leaning individuals once again living the opposite of how they preach others should live.",
@@ -1860,7 +1860,7 @@
       "headline": "The mean girl allegations in Vanity Fair's Taylor Swift hit piece are TRUE, claims industry insider... who spills on 'scared' pop stars and says: 'You have to kiss the ring'",
       "source_url": "https://www.dailymail.co.uk/tvshowbiz/article-16324381/taylor-swift-vanity-fair-mean-girl-allegations.html",
       "sample": false,
-      "approved": false,
+      "approved": true,
       "comments": [
         {
           "text": "Bottom line, mean girl or not, she can't sing. I heard her live once and was shocked. Autotune is her best friend. Many of the songs she writes sound the same. In short, there are more talented singers out there.",
@@ -1887,7 +1887,7 @@
       "headline": "William Shatner and John Carpenter’s foul-mouthed public feud is absolutely hilarious",
       "source_url": "https://nypost.com/2026/11/28/entertainment/william-shatner-and-john-carpenters-foul-mouthed-public-feud-is-absolutely-hilarious/",
       "sample": false,
-      "approved": false,
+      "approved": true,
       "comments": [
         {
           "text": "I'm on team shatner, one of my all-time favorite people",
@@ -1914,7 +1914,7 @@
       "headline": "Do you want to waste 15 minutes of your life reading the Reformer by Nigel Farage?",
       "source_url": "https://www.theguardian.com/politics/2026/nov/26/reformer-nigel-farage-burnham-eu",
       "sample": false,
-      "approved": false,
+      "approved": true,
       "comments": [
         {
           "text": "I hate what this man has done to this country, and its political and social fabric.",
