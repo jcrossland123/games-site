@@ -5,7 +5,7 @@ window.SITE = {
   studioName: "Good Guess Games",                 // your studio brand
   tagline: "Quick daily games for curious people.",
   siteUrl: "https://goodguessgames.com",            // your domain, no trailing slash
-  contactEmail: "hello@example.com",         // shown on the About / takedown page
+  contactEmail: "hello@goodguessgames.com",         // shown on the About / takedown page
   launchDate: "2026-11-29",                  // daily puzzle #1 (YYYY-MM-DD)
 
   // Games shown on the homepage. Add new games here.
