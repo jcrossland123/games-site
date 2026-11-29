@@ -159,3 +159,37 @@ collections:
               - { label: "Link to the photo's page", name: "credit_url", widget: "string", required: false }
               - { label: "Approved (live in the game)", name: "approved", widget: "boolean", default: false }
               - { label: "Sample (delete before launch)", name: "sample", widget: "boolean", default: false, required: false }
+
+  - name: say-what
+    label: "Say What?"
+    editor:
+      preview: false
+    files:
+      - name: sentences
+        label: "Say What? sentences"
+        file: "data/say-what/sentences.json"
+        description: >
+          Each sentence is read aloud by the player's device. Language codes:
+          es Spanish, pt Portuguese, fr French, it Italian, de German, nl Dutch, pl Polish,
+          ru Russian, ja Japanese, ko Korean, zh Mandarin, yue Cantonese, hi Hindi, id Indonesian.
+          Sentences that share a "meaning group" mean the same thing (the game won't repeat one within a day).
+        fields:
+          - { label: "Note", name: "note", widget: "text", required: false }
+          - label: "Sentences"
+            name: "sentences"
+            widget: "list"
+            add_to_top: false
+            collapsed: true
+            label_singular: "sentence"
+            summary: "{{fields.approved | ternary('✅ LIVE', '⏳ NEEDS REVIEW')}} · {{fields.lang}} · {{fields.english}}"
+            fields:
+              - { label: "ID (any unique code, e.g. sw-0099)", name: "id", widget: "string" }
+              - label: "Language"
+                name: "lang"
+                widget: "select"
+                options: ["es", "pt", "fr", "it", "de", "nl", "pl", "ru", "ja", "ko", "zh", "yue", "hi", "id"]
+              - { label: "Meaning group (e.g. s1)", name: "key", widget: "string" }
+              - { label: "Sentence (in that language)", name: "text", widget: "string" }
+              - { label: "English translation", name: "english", widget: "string" }
+              - { label: "Approved (live in the game)", name: "approved", widget: "boolean", default: false }
+              - { label: "Sample (delete before launch)", name: "sample", widget: "boolean", default: false, required: false }
