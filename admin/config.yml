@@ -74,3 +74,46 @@ collections:
               - { label: "Approved (live in the game)", name: "approved", widget: "boolean", default: false }
               - { label: "Sample question (delete before launch)", name: "sample", widget: "boolean", default: false, required: false }
               - { label: "Notes (private, not shown)", name: "notes", widget: "text", required: false }
+
+
+  - name: where-in-the-world
+    label: "Where in the World"
+    editor:
+      preview: false
+    files:
+      - name: photos
+        label: "Where in the World photos"
+        file: "data/where-in-the-world/photos.json"
+        description: >
+          Add new photos at the BOTTOM (the daily schedule runs top to bottom).
+          Use everyday scenes (streets, markets, roads), not famous landmarks.
+          Only use photos you're allowed to (e.g. Wikimedia Commons with credit).
+        fields:
+          - label: "Photos"
+            name: "photos"
+            widget: "list"
+            add_to_top: false
+            collapsed: true
+            label_singular: "photo"
+            summary: "{{fields.approved | ternary('✅ LIVE', '⏳ NEEDS REVIEW')}} · {{fields.country}}: {{fields.place}}"
+            fields:
+              - { label: "ID (any unique code, e.g. wiw-0042)", name: "id", widget: "string" }
+              - { label: "Country (the right answer)", name: "country", widget: "string" }
+              - { label: "Place (city or region)", name: "place", widget: "string", required: false }
+              - { label: "Latitude", name: "lat", widget: "number", value_type: "float" }
+              - { label: "Longitude", name: "lon", widget: "number", value_type: "float" }
+              - { label: "Photo address (direct image link)", name: "image_url", widget: "string" }
+              - { label: "Zoom focus across (0 = left, 100 = right)", name: "focus_x", widget: "number", value_type: "int", default: 50, min: 0, max: 100 }
+              - { label: "Zoom focus down (0 = top, 100 = bottom)", name: "focus_y", widget: "number", value_type: "int", default: 50, min: 0, max: 100 }
+              - { label: "Clue shown after guessing", name: "clue", widget: "text", required: false }
+              - { label: "Photo credit (e.g. Photo: Jane Doe, CC BY-SA 4.0)", name: "credit", widget: "string" }
+              - { label: "Link to the photo's page", name: "credit_url", widget: "string", required: false }
+              - label: "Use in"
+                name: "mode"
+                widget: "select"
+                default: "daily"
+                options:
+                  - { label: "Daily challenge", value: "daily" }
+                  - { label: "Endless mode only", value: "practice" }
+              - { label: "Approved (live in the game)", name: "approved", widget: "boolean", default: false }
+              - { label: "Sample (delete before launch)", name: "sample", widget: "boolean", default: false, required: false }
