@@ -1,0 +1,64 @@
+# Admin page settings (Decap CMS).
+# BEFORE LAUNCH: replace YOUR-GITHUB-USERNAME/YOUR-REPO-NAME below.
+backend:
+  name: github
+  repo: YOUR-GITHUB-USERNAME/YOUR-REPO-NAME
+  branch: main
+  commit_messages:
+    update: "Update Hivemind questions"
+
+# Uncomment the next line only if testing the admin page on your own computer.
+# local_backend: true
+
+site_url: https://example.com
+media_folder: "images/uploads"
+
+collections:
+  - name: hivemind
+    label: "Hivemind"
+    editor:
+      preview: false
+    files:
+      - name: questions
+        label: "Hivemind questions"
+        file: "data/hivemind/questions.json"
+        description: >
+          Add new questions at the BOTTOM of the list (the daily schedule runs top to bottom).
+          Each question needs 4 real comments from the same thread with their like counts.
+          The comment with the most likes is automatically the right answer.
+          Content rules: PG-13, no usernames, no slurs, hate, graphic content or attacks on private people.
+        fields:
+          - label: "Questions"
+            name: "questions"
+            widget: "list"
+            add_to_top: false
+            collapsed: true
+            label_singular: "question"
+            summary: "{{fields.approved | ternary('✅ LIVE', '⏳ NEEDS REVIEW')}} · {{fields.platform}}: {{fields.headline}}"
+            fields:
+              - { label: "ID (any unique code, e.g. hm-0042)", name: "id", widget: "string" }
+              - label: "Platform"
+                name: "platform"
+                widget: "select"
+                options: ["Daily Mail", "The Guardian", "Fox News", "CNN", "YouTube", "Reddit", "Facebook", "X"]
+              - { label: "Headline (copy exactly)", name: "headline", widget: "text" }
+              - { label: "Link to the original post/article", name: "source_url", widget: "string", required: false, hint: "Needed for every real question" }
+              - label: "Comments (exactly 4: the top comment plus 3 with fewer likes)"
+                name: "comments"
+                widget: "list"
+                min: 4
+                max: 4
+                summary: "{{fields.likes}}: {{fields.text}}"
+                fields:
+                  - { label: "Comment text (no username)", name: "text", widget: "text" }
+                  - { label: "Likes / upvotes", name: "likes", widget: "number", value_type: "int", min: 0 }
+              - label: "Use in"
+                name: "mode"
+                widget: "select"
+                default: "daily"
+                options:
+                  - { label: "Daily challenge", value: "daily" }
+                  - { label: "Endless mode only", value: "practice" }
+              - { label: "Approved (live in the game)", name: "approved", widget: "boolean", default: false }
+              - { label: "Sample question (delete before launch)", name: "sample", widget: "boolean", default: false, required: false }
+              - { label: "Notes (private, not shown)", name: "notes", widget: "text", required: false }
