@@ -193,3 +193,41 @@ collections:
               - { label: "English translation", name: "english", widget: "string" }
               - { label: "Approved (live in the game)", name: "approved", widget: "boolean", default: false }
               - { label: "Sample (delete before launch)", name: "sample", widget: "boolean", default: false, required: false }
+
+  - name: daily-dash
+    label: "Daily Dash"
+    editor:
+      preview: false
+    files:
+      - name: questions
+        label: "Daily Dash questions"
+        file: "data/daily-dash/questions.json"
+        description: >
+          Each day uses the next 30 approved questions, top to bottom, so add new ones at the BOTTOM.
+          Put the right answer in "Right answer" and exactly 3 wrong answers below it. The game shuffles them.
+          Only change questions for days that haven't happened yet, or the leaderboard for that day could be wrong.
+        fields:
+          - { label: "Note", name: "note", widget: "hidden" }
+          - { label: "Questions per day", name: "per_day", widget: "hidden", default: 30 }
+          - label: "Questions"
+            name: "questions"
+            widget: "list"
+            add_to_top: false
+            collapsed: true
+            label_singular: "question"
+            summary: "{{fields.approved | ternary('✅', '⏳')}} {{fields.category}}: {{fields.question}}"
+            fields:
+              - { label: "ID (any unique code, e.g. dd-0301)", name: "id", widget: "string" }
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                options: ["Geography", "Science", "History", "Nature", "Arts", "Sports", "Food", "Space", "Words", "Music"]
+              - { label: "Question", name: "question", widget: "string" }
+              - { label: "Right answer", name: "answer", widget: "string" }
+              - label: "Wrong answers (exactly 3)"
+                name: "wrong"
+                widget: "list"
+                min: 3
+                max: 3
+                field: { label: "Wrong answer", name: "text", widget: "string" }
+              - { label: "Approved (live in the game)", name: "approved", widget: "boolean", default: true }
