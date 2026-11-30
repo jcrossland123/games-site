@@ -337,13 +337,12 @@
       "id": "hm-0016"
     },
     {
-      "id": "hm-0057",
+      "notes": "Draft from YouTube (Sky News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500).",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=Bk1_7z20vnA",
       "platform": "YouTube",
       "headline": "AI just broke maths. Here’s why you should care",
-      "source_url": "https://www.youtube.com/watch?v=Bk1_7z20vnA",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Get AI to sort out the audio",
@@ -362,7 +361,8 @@
           "likes": 51
         }
       ],
-      "notes": "Draft from YouTube (Sky News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
+      "approved": true,
+      "id": "hm-0057"
     },
     {
       "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
@@ -449,13 +449,12 @@
       "id": "hm-0013"
     },
     {
-      "id": "hm-0058",
+      "notes": "Draft from YouTube (BBC News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500).",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=5UOrZM8FXXI",
       "platform": "YouTube",
       "headline": "Argentina's bid to stop Falkland Islands oil drilling rejected | BBC News",
-      "source_url": "https://www.youtube.com/watch?v=5UOrZM8FXXI",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "As a disinterested outsider, I feel that Argentina has lost all claims on the Falklands in perpetuity at the moment it attacked militarily.",
@@ -474,7 +473,8 @@
           "likes": 63
         }
       ],
-      "notes": "Draft from YouTube (BBC News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
+      "approved": true,
+      "id": "hm-0058"
     },
     {
       "notes": "Draft from NY Post, top-rated comments collected 2026-11-29.",
@@ -561,13 +561,12 @@
       "id": "hm-0018"
     },
     {
-      "id": "hm-0059",
+      "notes": "Draft from YouTube (BBC News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500).",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=isqKv2r2LHQ",
       "platform": "YouTube",
       "headline": "Comedian Bob Mortimer doesn't think he is a national treasure | BBC News",
-      "source_url": "https://www.youtube.com/watch?v=isqKv2r2LHQ",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Bob is an international treasure.",
@@ -586,7 +585,8 @@
           "likes": 35
         }
       ],
-      "notes": "Draft from YouTube (BBC News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
+      "approved": true,
+      "id": "hm-0059"
     },
     {
       "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
@@ -673,13 +673,12 @@
       "id": "hm-0027"
     },
     {
-      "id": "hm-0060",
+      "notes": "Draft from YouTube (Sky Sports News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500).",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=LOZETO1lWDA",
       "platform": "YouTube",
       "headline": "“Mind-blowing” | Man Utd relegation crisis dissected after 4-0 defeat to Brentford as Leeds win",
-      "source_url": "https://www.youtube.com/watch?v=LOZETO1lWDA",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "If Leicester can win a prem. United can finish in one of the 3 relegational places",
@@ -698,7 +697,8 @@
           "likes": 527
         }
       ],
-      "notes": "Draft from YouTube (Sky Sports News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
+      "approved": true,
+      "id": "hm-0060"
     },
     {
       "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
@@ -813,13 +813,12 @@
       "id": "hm-0020"
     },
     {
-      "id": "hm-0061",
+      "notes": "Draft from YouTube (Mrwhosetheboss channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500).",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=NrF4mkTmuTU",
       "platform": "YouTube",
       "headline": "Why GTA 6 Broke the Internet.",
-      "source_url": "https://www.youtube.com/watch?v=NrF4mkTmuTU",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Bro had this ready in the vault",
@@ -838,7 +837,8 @@
           "likes": 2800
         }
       ],
-      "notes": "Draft from YouTube (Mrwhosetheboss channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
+      "approved": true,
+      "id": "hm-0061"
     },
     {
       "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
@@ -925,13 +925,12 @@
       "id": "hm-0030"
     },
     {
-      "id": "hm-0062",
+      "notes": "Draft from YouTube (Mrwhosetheboss channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500).",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=awjlMCCdqXw",
       "platform": "YouTube",
       "headline": "The Dark Side of China’s Perfect Cars",
-      "source_url": "https://www.youtube.com/watch?v=awjlMCCdqXw",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "A car that doubles as a smart home, a spa, and a fridge - only to be blocked at the border by 100% tariffs.",
@@ -950,7 +949,8 @@
           "likes": 13000
         }
       ],
-      "notes": "Draft from YouTube (Mrwhosetheboss channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
+      "approved": true,
+      "id": "hm-0062"
     },
     {
       "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
@@ -1037,13 +1037,12 @@
       "id": "hm-0022"
     },
     {
-      "id": "hm-0063",
+      "notes": "Draft from YouTube (Mrwhosetheboss channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500).",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=HVLUtJWlcJY",
       "platform": "YouTube",
       "headline": "I Tested 42 Years of Phones. Everyone Was Wrong.",
-      "source_url": "https://www.youtube.com/watch?v=HVLUtJWlcJY",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Its CRAZY how everytime we think we are at the limit of technology but it just keeps improving",
@@ -1062,7 +1061,8 @@
           "likes": 2600
         }
       ],
-      "notes": "Draft from YouTube (Mrwhosetheboss channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
+      "approved": true,
+      "id": "hm-0063"
     },
     {
       "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
@@ -1150,13 +1150,12 @@
       "id": "hm-0032"
     },
     {
-      "id": "hm-0064",
+      "notes": "Draft from YouTube (Bloomberg Originals channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500).",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=zIxTKc67tHU",
       "platform": "YouTube",
       "headline": "Why Is Everyone Leaving New Zealand?",
-      "source_url": "https://www.youtube.com/watch?v=zIxTKc67tHU",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Don’t bother watching, I’ll save your time. A. Low wages.",
@@ -1175,7 +1174,8 @@
           "likes": 2200
         }
       ],
-      "notes": "Draft from YouTube (Bloomberg Originals channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
+      "approved": true,
+      "id": "hm-0064"
     },
     {
       "id": "hm-0044",
@@ -1260,13 +1260,12 @@
       "id": "hm-0024"
     },
     {
-      "id": "hm-0065",
+      "notes": "Draft from YouTube (CNN channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500).",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=vM_tz35WUCM",
       "platform": "YouTube",
       "headline": "What North Korean life is actually like beyond Pyongyang",
-      "source_url": "https://www.youtube.com/watch?v=vM_tz35WUCM",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "This is what journalism was meant for, well done.",
@@ -1285,7 +1284,8 @@
           "likes": 8500
         }
       ],
-      "notes": "Draft from YouTube (CNN channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
+      "approved": true,
+      "id": "hm-0065"
     },
     {
       "id": "hm-0046",
@@ -1371,13 +1371,12 @@
       "id": "hm-0039"
     },
     {
-      "id": "hm-0066",
+      "notes": "Draft from YouTube (StarTalk channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500).",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=Xom0I1iQXHM",
       "platform": "YouTube",
       "headline": "It’s Not As Simple As Putting Data Centers in Space",
-      "source_url": "https://www.youtube.com/watch?v=Xom0I1iQXHM",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "\"If you are less dense, you ascend\", wow. This quote has alot of potential!",
@@ -1396,7 +1395,8 @@
           "likes": 478
         }
       ],
-      "notes": "Draft from YouTube (StarTalk channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
+      "approved": true,
+      "id": "hm-0066"
     },
     {
       "id": "hm-0047",
@@ -1481,13 +1481,12 @@
       "id": "hm-0040"
     },
     {
-      "id": "hm-0067",
+      "notes": "Draft from YouTube (Fox News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500).",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=5xweQhqOb5c",
       "platform": "YouTube",
       "headline": "7.4 magnitude earthquake ROCKS Alaska coast",
-      "source_url": "https://www.youtube.com/watch?v=5xweQhqOb5c",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "I came to hear from the Alaska quake, because that was the headline and they only speak of CA quake.",
@@ -1506,7 +1505,8 @@
           "likes": 29
         }
       ],
-      "notes": "Draft from YouTube (Fox News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
+      "approved": true,
+      "id": "hm-0067"
     },
     {
       "notes": "Draft from YouTube (CNN channel), top-rated comments collected 2026-11-29.",
@@ -1620,13 +1620,12 @@
       "id": "hm-0041"
     },
     {
-      "id": "hm-0068",
+      "notes": "Draft from YouTube (Late Night with Seth Meyers channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500).",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=29n12lidtSo",
       "platform": "YouTube",
       "headline": "James Acaster Tribute Act Craig Simons Talks Being Mistaken for the Real James Acaster (Extended)",
-      "source_url": "https://www.youtube.com/watch?v=29n12lidtSo",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "I love that the clip makes absolutely no sense if you don't know who James Acaster is",
@@ -1645,7 +1644,8 @@
           "likes": 763
         }
       ],
-      "notes": "Draft from YouTube (Late Night with Seth Meyers channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
+      "approved": true,
+      "id": "hm-0068"
     },
     {
       "id": "hm-0050",
@@ -1730,13 +1730,12 @@
       "id": "hm-0042"
     },
     {
-      "id": "hm-0069",
+      "notes": "Draft from YouTube (BBC News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500).",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=bgONnPA8QU8",
       "platform": "YouTube",
       "headline": "How AI could be coming for your bank account | BBC News",
-      "source_url": "https://www.youtube.com/watch?v=bgONnPA8QU8",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Everything gets hacked, except for, student loans, debt, mortages and taxes.",
@@ -1755,7 +1754,8 @@
           "likes": 209
         }
       ],
-      "notes": "Draft from YouTube (BBC News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
+      "approved": true,
+      "id": "hm-0069"
     },
     {
       "id": "hm-0055",
@@ -1840,13 +1840,12 @@
       "id": "hm-0043"
     },
     {
-      "id": "hm-0070",
+      "notes": "Draft from YouTube (Guardian News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500).",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=K4ni72PJtyw",
       "platform": "YouTube",
       "headline": "Elderly woman on mobility scooter appears to damage neighbour's Christmas lights",
-      "source_url": "https://www.youtube.com/watch?v=K4ni72PJtyw",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Some Heroes don't wear Capes",
@@ -1865,7 +1864,8 @@
           "likes": 22
         }
       ],
-      "notes": "Draft from YouTube (Guardian News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
+      "approved": true,
+      "id": "hm-0070"
     },
     {
       "id": "hm-0053",
@@ -1949,13 +1949,12 @@
       ]
     },
     {
-      "id": "hm-0071",
+      "notes": "Draft from YouTube (ABC News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500).",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=dvhSS1XP2O4",
       "platform": "YouTube",
       "headline": "Airport may drop John Wayne's name over past remarks",
-      "source_url": "https://www.youtube.com/watch?v=dvhSS1XP2O4",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "The less that public facilities are named after famous people, especially politicians and bureaucrats, the better.",
@@ -1974,7 +1973,8 @@
           "likes": 15
         }
       ],
-      "notes": "Draft from YouTube (ABC News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
+      "approved": true,
+      "id": "hm-0071"
     }
   ]
 }
