@@ -33,3 +33,8 @@ A plain HTML/CSS/JS site, with no build step and no database.
 - Game: `how-many/`. Questions: `data/how-many/questions.json` (also editable on the admin page).
 - Each day uses the next 5 approved questions, top to bottom, starting 2026-11-30. Add new ones at the bottom.
 - Scoring: up to 100 points a question. Within 2% = 100, 2× off = 50, 4× off or worse = 0.
+
+## Which Came First?
+- Game: `which-came-first/`. Items: `data/which-came-first/items.json` (also editable on the admin page).
+- 10 matchups a day, starting 2026-11-30. The game pairs items automatically (seeded by the day), so items can be added anywhere and content doesn't "run out". More items = more variety.
+- Pairs are kept close enough in time to be a real puzzle, and approximate (circa) dates get extra room so the answer is never in doubt.
