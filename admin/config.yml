@@ -268,3 +268,39 @@ collections:
               - { label: "Source link", name: "source_url", widget: "string", required: false }
               - { label: "Mode", name: "mode", widget: "select", options: ["daily", "practice"], default: "daily" }
               - { label: "Approved (live in the game)", name: "approved", widget: "boolean", default: true }
+
+  - name: which-came-first
+    label: "Which Came First?"
+    editor:
+      preview: false
+    files:
+      - name: items
+        label: "Which Came First? items"
+        file: "data/which-came-first/items.json"
+        description: >
+          Each item is one thing with a year: an invention, event, brand, book and so on.
+          The game pairs items up automatically each day, so just add items anywhere.
+          Use a negative year for BC (e.g. -776). Tick "Circa" if the year is only approximate.
+        fields:
+          - { label: "Note", name: "note", widget: "hidden" }
+          - label: "Items"
+            name: "items"
+            widget: "list"
+            add_to_top: false
+            collapsed: true
+            label_singular: "item"
+            summary: "{{fields.approved | ternary('✅', '⏳')}} {{fields.year}} · {{fields.name}} ({{fields.detail}})"
+            fields:
+              - { label: "ID (any unique code, e.g. wcf-0156)", name: "id", widget: "string" }
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                options: ["Inventions", "Tech", "Science", "Space", "Food", "Brands", "Toys", "Games", "Places", "History", "People", "Art", "Books", "Music", "Movies & TV", "Sports", "Nature"]
+              - { label: "Name (e.g. Sliced bread)", name: "name", widget: "string" }
+              - { label: "Detail (e.g. first sold in a store)", name: "detail", widget: "string", required: false }
+              - { label: "Year (negative for BC)", name: "year", widget: "number", value_type: "int" }
+              - { label: "Circa (year is approximate)", name: "circa", widget: "boolean", default: false, required: false }
+              - { label: "Fun fact shown after guessing", name: "fact", widget: "text", required: false }
+              - { label: "Source name", name: "source", widget: "string", required: false }
+              - { label: "Source link", name: "source_url", widget: "string", required: false }
+              - { label: "Approved (live in the game)", name: "approved", widget: "boolean", default: true }
