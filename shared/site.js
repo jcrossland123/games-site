@@ -17,7 +17,9 @@ window.SITE = {
     { slug: "rent-check", name: "Rent Check", emoji: "🏠", color: "#FF8A65", status: "live",
       blurb: "Two homes from around the world. Which costs more to rent?" },
     { slug: "say-what", name: "Say What?", emoji: "🗣️", color: "#4FC3F7", status: "live",
-      blurb: "Hear a sentence. Can you name the language?" }
+      blurb: "Hear a sentence. Can you name the language?" },
+    { slug: "daily-dash", name: "Daily Dash", emoji: "⚡", color: "#B388FF", status: "live",
+      blurb: "60 seconds of trivia. One run a day. Climb the leaderboard." }
   ]
 };
 
