@@ -21,7 +21,9 @@ window.SITE = {
     { slug: "daily-dash", name: "Daily Dash", emoji: "⚡", color: "#B388FF", status: "live",
       blurb: "60 seconds of trivia. One run a day. Climb the leaderboard." },
     { slug: "how-many", name: "How Many?", emoji: "🔢", color: "#FF6FB5", status: "live",
-      blurb: "Real-world numbers. Guess how many and score points for getting close." }
+      blurb: "Real-world numbers. Guess how many and score points for getting close." },
+    { slug: "which-came-first", name: "Which Came First?", emoji: "⏳", color: "#FFAB40", status: "live",
+      blurb: "Sliced bread or the parachute? Tap the one that came first." }
   ]
 };
 
