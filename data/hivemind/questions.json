@@ -309,6 +309,62 @@
       "id": "hm-0011"
     },
     {
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/sport/2026/nov/28/england-new-zealand-nations-championship-rugby-union-match-report",
+      "platform": "The Guardian",
+      "headline": "Sititi and Roigard ensure All Blacks stop rot against England in Nations Championship",
+      "comments": [
+        {
+          "text": "Oh. I thought this was the worst NZ side ever, England were back, and NH dominance absolute and assured?",
+          "likes": 51
+        },
+        {
+          "text": "NZ worthy winners, England were awful, why Van P and Steward are selected is beyond me, and injuries allowing, more youth at hooker badly needed..",
+          "likes": 32
+        },
+        {
+          "text": "For those that didn't get to watch the game, you can save yourselves some time by simply watching the Smith conversion attempt as a comprehensive summary. :)",
+          "likes": 30
+        },
+        {
+          "text": "The ABs applied pressure and England fell back into bad habits. Our kicking and discipline were poor. A wake up call for England leading into the 6Ns. Hopefully the weather will be better for the final tomorrow.",
+          "likes": 18
+        }
+      ],
+      "approved": true,
+      "id": "hm-0016"
+    },
+    {
+      "id": "hm-0057",
+      "mode": "daily",
+      "platform": "YouTube",
+      "headline": "AI just broke maths. Here’s why you should care",
+      "source_url": "https://www.youtube.com/watch?v=Bk1_7z20vnA",
+      "approved": false,
+      "sample": false,
+      "comments": [
+        {
+          "text": "Get AI to sort out the audio",
+          "likes": 1900
+        },
+        {
+          "text": "For mathematicians the next step will be universal credit.",
+          "likes": 221
+        },
+        {
+          "text": "And that's Numberwang!",
+          "likes": 210
+        },
+        {
+          "text": "So glad i spent 80k doing a math degree. really helps when stacking those shelves.",
+          "likes": 51
+        }
+      ],
+      "notes": "Draft from YouTube (Sky News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
+    },
+    {
       "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
       "mode": "daily",
       "sample": false,
@@ -335,6 +391,34 @@
       ],
       "approved": true,
       "id": "hm-0012"
+    },
+    {
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
+      "platform": "The Guardian",
+      "headline": "I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell",
+      "comments": [
+        {
+          "text": "Absolutely nothing about this article persuades me that it is anything other than complete madness to let agentic AI anywhere near your life (which may have been the point I guess)",
+          "likes": 68
+        },
+        {
+          "text": "It's like letting a stranger rummage through your underwear drawer, and rewarding them with your bank details.",
+          "likes": 47
+        },
+        {
+          "text": "There's always the option of Human Creativity, pre-installed by Evolution, (no subscription required and ad-free) No entity gets to take credit for it, supernatural or otherwise..",
+          "likes": 31
+        },
+        {
+          "text": "The reality is that none of the stuff that Muse has been designed to do for you is remotely difficult. The term for getting a digital slave to do them on your behalf is 'indolence.'",
+          "likes": 28
+        }
+      ],
+      "approved": true,
+      "id": "hm-0017"
     },
     {
       "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
@@ -365,6 +449,62 @@
       "id": "hm-0013"
     },
     {
+      "id": "hm-0058",
+      "mode": "daily",
+      "platform": "YouTube",
+      "headline": "Argentina's bid to stop Falkland Islands oil drilling rejected | BBC News",
+      "source_url": "https://www.youtube.com/watch?v=5UOrZM8FXXI",
+      "approved": false,
+      "sample": false,
+      "comments": [
+        {
+          "text": "As a disinterested outsider, I feel that Argentina has lost all claims on the Falklands in perpetuity at the moment it attacked militarily.",
+          "likes": 305
+        },
+        {
+          "text": "The Falklands belong to the Falkland Islanders not the colonists in Argentina",
+          "likes": 164
+        },
+        {
+          "text": "Argentina has to stop focusing on some tiny islands the British own and more on their own collapsing economy",
+          "likes": 148
+        },
+        {
+          "text": "Don't cry for me Argentina!",
+          "likes": 63
+        }
+      ],
+      "notes": "Draft from YouTube (BBC News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
+    },
+    {
+      "notes": "Draft from NY Post, top-rated comments collected 2026-11-29.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://nypost.com/2026/11/29/sports/crying-alabama-fan-goes-viral-during-gut-wrenching-loss-to-auburn/",
+      "platform": "NY Post",
+      "headline": "Crying Alabama fan goes viral during gut-wrenching loss to Auburn",
+      "comments": [
+        {
+          "text": "Oh, please. Another self-absorbed TikToker probably showing her followers how sad she is about her team losing.",
+          "likes": 20
+        },
+        {
+          "text": "Is this the kind of person you want in a position of power or authority?",
+          "likes": 11
+        },
+        {
+          "text": "I can’t wait to see how she handles real hardship in life.",
+          "likes": 6
+        },
+        {
+          "text": "Draft Kings cleaned her out. Now she has to get a job,....the poor thing.",
+          "likes": 4
+        }
+      ],
+      "approved": true,
+      "id": "hm-0029"
+    },
+    {
       "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
       "mode": "daily",
       "sample": false,
@@ -391,6 +531,62 @@
       ],
       "approved": true,
       "id": "hm-0014"
+    },
+    {
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/29/jd-vance-marco-rubio-battle-lead-maga-world-isolationism-imperialism",
+      "platform": "The Guardian",
+      "headline": "The Vance v Rubio battle to lead Maga 2.0 is hotting up. One will be bad for the world: the other may be worse | Steve Bloomfield",
+      "comments": [
+        {
+          "text": "Surely Americans can’t fall for more Maga nonsense again. Have they not seen enough of their country & livelihoods ruined by Trump and his cronies ?",
+          "likes": 123
+        },
+        {
+          "text": "Christ, these people.",
+          "likes": 71
+        },
+        {
+          "text": "Two dunces fighting over who will wear the conical cap.",
+          "likes": 25
+        },
+        {
+          "text": "Everybody in Trump’s administration is an utter cretin.",
+          "likes": 19
+        }
+      ],
+      "approved": true,
+      "id": "hm-0018"
+    },
+    {
+      "id": "hm-0059",
+      "mode": "daily",
+      "platform": "YouTube",
+      "headline": "Comedian Bob Mortimer doesn't think he is a national treasure | BBC News",
+      "source_url": "https://www.youtube.com/watch?v=isqKv2r2LHQ",
+      "approved": false,
+      "sample": false,
+      "comments": [
+        {
+          "text": "Bob is an international treasure.",
+          "likes": 213
+        },
+        {
+          "text": "\"A small section of people who are quite keen\". Yep, they're called the British public.",
+          "likes": 98
+        },
+        {
+          "text": "I want to see where he play 'Theft and shrubbery'",
+          "likes": 97
+        },
+        {
+          "text": "INTERNATIONAL Treasure. Much love from the States.",
+          "likes": 35
+        }
+      ],
+      "notes": "Draft from YouTube (BBC News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
     },
     {
       "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
@@ -424,90 +620,6 @@
       "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
       "mode": "daily",
       "sample": false,
-      "source_url": "https://www.theguardian.com/sport/2026/nov/28/england-new-zealand-nations-championship-rugby-union-match-report",
-      "platform": "The Guardian",
-      "headline": "Sititi and Roigard ensure All Blacks stop rot against England in Nations Championship",
-      "comments": [
-        {
-          "text": "Oh. I thought this was the worst NZ side ever, England were back, and NH dominance absolute and assured?",
-          "likes": 51
-        },
-        {
-          "text": "NZ worthy winners, England were awful, why Van P and Steward are selected is beyond me, and injuries allowing, more youth at hooker badly needed..",
-          "likes": 32
-        },
-        {
-          "text": "For those that didn't get to watch the game, you can save yourselves some time by simply watching the Smith conversion attempt as a comprehensive summary. :)",
-          "likes": 30
-        },
-        {
-          "text": "The ABs applied pressure and England fell back into bad habits. Our kicking and discipline were poor. A wake up call for England leading into the 6Ns. Hopefully the weather will be better for the final tomorrow.",
-          "likes": 18
-        }
-      ],
-      "approved": true,
-      "id": "hm-0016"
-    },
-    {
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
-      "mode": "daily",
-      "sample": false,
-      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
-      "platform": "The Guardian",
-      "headline": "I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell",
-      "comments": [
-        {
-          "text": "Absolutely nothing about this article persuades me that it is anything other than complete madness to let agentic AI anywhere near your life (which may have been the point I guess)",
-          "likes": 68
-        },
-        {
-          "text": "It's like letting a stranger rummage through your underwear drawer, and rewarding them with your bank details.",
-          "likes": 47
-        },
-        {
-          "text": "There's always the option of Human Creativity, pre-installed by Evolution, (no subscription required and ad-free) No entity gets to take credit for it, supernatural or otherwise..",
-          "likes": 31
-        },
-        {
-          "text": "The reality is that none of the stuff that Muse has been designed to do for you is remotely difficult. The term for getting a digital slave to do them on your behalf is 'indolence.'",
-          "likes": 28
-        }
-      ],
-      "approved": true,
-      "id": "hm-0017"
-    },
-    {
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
-      "mode": "daily",
-      "sample": false,
-      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/29/jd-vance-marco-rubio-battle-lead-maga-world-isolationism-imperialism",
-      "platform": "The Guardian",
-      "headline": "The Vance v Rubio battle to lead Maga 2.0 is hotting up. One will be bad for the world: the other may be worse | Steve Bloomfield",
-      "comments": [
-        {
-          "text": "Surely Americans can’t fall for more Maga nonsense again. Have they not seen enough of their country & livelihoods ruined by Trump and his cronies ?",
-          "likes": 123
-        },
-        {
-          "text": "Christ, these people.",
-          "likes": 71
-        },
-        {
-          "text": "Two dunces fighting over who will wear the conical cap.",
-          "likes": 25
-        },
-        {
-          "text": "Everybody in Trump’s administration is an utter cretin.",
-          "likes": 19
-        }
-      ],
-      "approved": true,
-      "id": "hm-0018"
-    },
-    {
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
-      "mode": "daily",
-      "sample": false,
       "source_url": "https://www.theguardian.com/commentisfree/picture/2026/nov/28/simone-lia-prepping-post-apocalyptic-analogue-world-cartoon",
       "platform": "The Guardian",
       "headline": "Simone Lia on prepping for a post-apocalyptic analogue world – cartoon",
@@ -531,203 +643,6 @@
       ],
       "approved": true,
       "id": "hm-0019"
-    },
-    {
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
-      "mode": "daily",
-      "sample": false,
-      "source_url": "https://www.theguardian.com/lifeandstyle/2026/nov/28/tim-dowling-my-wife-thinks-im-having-an-affair",
-      "platform": "The Guardian",
-      "headline": "Tim Dowling: my wife thinks I’m having an affair",
-      "comments": [
-        {
-          "text": "I quite like those Hi Dad scams, on the basis the scammers usually ask for less money than the actual children.",
-          "likes": 98
-        },
-        {
-          "text": "Morning all. The human spine is proof that the entire concept of intelligent design is a non-starter…",
-          "likes": 58
-        },
-        {
-          "text": "'My wife walks in and surveys the scene.' Wives are good at that, aren't they?",
-          "likes": 38
-        },
-        {
-          "text": "Your cat is talented! Mine only says \"NOW\"!",
-          "likes": 28
-        }
-      ],
-      "approved": true,
-      "id": "hm-0020"
-    },
-    {
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
-      "mode": "daily",
-      "sample": false,
-      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time",
-      "platform": "The Guardian",
-      "headline": "The explosion of extreme wealth is the major problem of our time | Bernie Sanders",
-      "comments": [
-        {
-          "text": "Bernie Sanders writes and speaks a lot of sense. Greed must surely rank as amongst the worst of human traits.",
-          "likes": 90
-        },
-        {
-          "text": "Thank you for your years of invariable service to the truth, Mr Sanders.",
-          "likes": 59
-        },
-        {
-          "text": "When we see how much money the incredibly rich are prepared to gift to the useful idiots so that they become even wealthier why do we ever argue against taxing them until the pip squeaks squeak even louder?",
-          "likes": 38
-        },
-        {
-          "text": "Long ago I think the French had a response to such inequity of power, wealth and control. The question I suppose, is what processes actually have a chance of working in the current day and age ?",
-          "likes": 26
-        }
-      ],
-      "approved": true,
-      "id": "hm-0021"
-    },
-    {
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
-      "mode": "daily",
-      "sample": false,
-      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/27/black-friday-in-real-life",
-      "platform": "The Guardian",
-      "headline": "IRL Black Friday was a horrifying spectacle. I miss it so much | Dave Schilling",
-      "comments": [
-        {
-          "text": "It has been years since I found out that the best deal to be had is to save a whopping 100% by not buying anything at all.",
-          "likes": 55
-        },
-        {
-          "text": "Canadians celebrate Thanksgiving in October, one of the things I was thankful for this year was not being american.",
-          "likes": 15
-        },
-        {
-          "text": "Why, in the UK, have companies and customers bought in to yet more American culture ? We don't have \"thanksgiving\". Therefore no black friday. Who is responsible ?",
-          "likes": 11
-        },
-        {
-          "text": "If I never again hear about the US 'cultural export' known as Black Friday, it will be too soon.",
-          "likes": 9
-        }
-      ],
-      "approved": true,
-      "id": "hm-0022"
-    },
-    {
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
-      "mode": "daily",
-      "sample": false,
-      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/29/labors-wipeout-in-victoria-is-diabolical-for-anthony-albanese-his-job-to-turn-around-voters-begins-today",
-      "platform": "The Guardian",
-      "headline": "Labor’s wipeout in Victoria is diabolical for Anthony Albanese. His job to turn around voters begins today | Michael Rowland",
-      "comments": [
-        {
-          "text": "When Watt approves Woodside's environmental disaster, that will be it. Bye Bye.",
-          "likes": 40
-        },
-        {
-          "text": "That's right, Albo. Full steam ahead with your tech-bro deals. Whiny voters just don't know what's good for them.",
-          "likes": 28
-        },
-        {
-          "text": "Until you realise that the proposals for electricity infrastructure will plunge victoria into darkness. Vic cannot have data centres and cancel VNI west. Or as the song goes ...\"Hello darkness my old friend...\"",
-          "likes": 26
-        },
-        {
-          "text": "The one upside from the forthcoming Federal election disaster is that Richard Marles is likely to be out of a job.",
-          "likes": 22
-        }
-      ],
-      "country": "AU",
-      "approved": true,
-      "id": "hm-0023"
-    },
-    {
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
-      "mode": "daily",
-      "sample": false,
-      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/19/trump-tech-outages",
-      "platform": "The Guardian",
-      "headline": "Trump says the tech outages are ‘fine’. Who believes him? | Margaret Sullivan",
-      "comments": [
-        {
-          "text": "The USA is paying an increasingly heavy price for again electing a government of idiots, zealots and grifters led by a corrupt criminal.",
-          "likes": 55
-        },
-        {
-          "text": "Another idiotic utterance but does anyone really need reminding that Trump can't be trusted? Easy test: Were his lips moving? Then he was lying.",
-          "likes": 31
-        },
-        {
-          "text": "Near as I can tell Don Trump is damn near worthless.",
-          "likes": 14
-        },
-        {
-          "text": "Thank God for Ms. Sullivan. Finally, I see a National News Paper calling Trump a lair! And offering sound advise to everyone who can read",
-          "likes": 13
-        }
-      ],
-      "approved": true,
-      "id": "hm-0024"
-    },
-    {
-      "notes": "Draft from YouTube (Fox News channel), top-rated comments collected 2026-11-29.",
-      "mode": "daily",
-      "sample": false,
-      "source_url": "https://www.youtube.com/watch?v=bGuWz4X6R_k",
-      "platform": "Fox News",
-      "headline": "Pentagon’s SECRET UFO BUNKER plans unearthed",
-      "comments": [
-        {
-          "text": "Distraction from an unpopular war and the lack of transparency with the E files.",
-          "likes": 34
-        },
-        {
-          "text": "The problem is that you can't believe a single word these people say.",
-          "likes": 22
-        },
-        {
-          "text": "Release the files",
-          "likes": 18
-        },
-        {
-          "text": "They already have a UFO bunker in area 51",
-          "likes": 7
-        }
-      ],
-      "approved": true,
-      "id": "hm-0025"
-    },
-    {
-      "notes": "Draft from YouTube (Fox News channel), top-rated comments collected 2026-11-29.",
-      "mode": "daily",
-      "sample": false,
-      "source_url": "https://www.youtube.com/watch?v=KBN3_li-V_A",
-      "platform": "Fox News",
-      "headline": "Lawmakers push for Social Security REFORM as costs continue to rise",
-      "comments": [
-        {
-          "text": "Funny how there’s always billions to send overseas, yet suddenly we're 'broke' when it’s time to pay our own seniors. Make it make sense.",
-          "likes": 166
-        },
-        {
-          "text": "The first thing they need to do is remove it from the General Fund and stop spending all of it.",
-          "likes": 37
-        },
-        {
-          "text": "Just wait ‘til AI replaces all those wage earners.",
-          "likes": 26
-        },
-        {
-          "text": "Robots won't pay taxes",
-          "likes": 17
-        }
-      ],
-      "approved": true,
-      "id": "hm-0026"
     },
     {
       "notes": "Draft from YouTube (CNN channel), top-rated comments collected 2026-11-29.",
@@ -758,144 +673,32 @@
       "id": "hm-0027"
     },
     {
-      "notes": "Draft from YouTube (CNN channel), top-rated comments collected 2026-11-29.",
+      "id": "hm-0060",
       "mode": "daily",
+      "platform": "YouTube",
+      "headline": "“Mind-blowing” | Man Utd relegation crisis dissected after 4-0 defeat to Brentford as Leeds win",
+      "source_url": "https://www.youtube.com/watch?v=LOZETO1lWDA",
+      "approved": false,
       "sample": false,
-      "source_url": "https://www.youtube.com/watch?v=D5U2rgewFng",
-      "platform": "CNN",
-      "headline": "Why Asia treats pageants like the Super Bowl | Meanwhile in Asia",
       "comments": [
         {
-          "text": "Incorrect statement: in the US, we watched it on English language REELZ which is available on all cable network.",
-          "likes": 21
+          "text": "If Leicester can win a prem. United can finish in one of the 3 relegational places",
+          "likes": 1500
         },
         {
-          "text": "It’s a “World Cup “ of beauty. I can see how it’s polarizing. Interesting.",
-          "likes": 16
+          "text": "Man U's big game is Conventry",
+          "likes": 1200
         },
         {
-          "text": "Beauty Pageants are LIFE",
-          "likes": 6
+          "text": "This time last year Spurs had 18 points. Man U have 8",
+          "likes": 561
         },
         {
-          "text": "This is the very reason why non-pageant enthusiasts should not be talking about pageants. They make it sound cringy.",
-          "likes": 2
+          "text": "Too many good players? Who?",
+          "likes": 527
         }
       ],
-      "approved": true,
-      "id": "hm-0028"
-    },
-    {
-      "notes": "Draft from NY Post, top-rated comments collected 2026-11-29.",
-      "mode": "daily",
-      "sample": false,
-      "source_url": "https://nypost.com/2026/11/29/sports/crying-alabama-fan-goes-viral-during-gut-wrenching-loss-to-auburn/",
-      "platform": "NY Post",
-      "headline": "Crying Alabama fan goes viral during gut-wrenching loss to Auburn",
-      "comments": [
-        {
-          "text": "Oh, please. Another self-absorbed TikToker probably showing her followers how sad she is about her team losing.",
-          "likes": 20
-        },
-        {
-          "text": "Is this the kind of person you want in a position of power or authority?",
-          "likes": 11
-        },
-        {
-          "text": "I can’t wait to see how she handles real hardship in life.",
-          "likes": 6
-        },
-        {
-          "text": "Draft Kings cleaned her out. Now she has to get a job,....the poor thing.",
-          "likes": 4
-        }
-      ],
-      "approved": true,
-      "id": "hm-0029"
-    },
-    {
-      "notes": "Draft from NY Post, top-rated comments collected 2026-11-29.",
-      "mode": "daily",
-      "sample": false,
-      "source_url": "https://nypost.com/2026/11/29/sports/aaron-rodgers-made-expose-everything-threat-to-mike-mccarthy/",
-      "platform": "NY Post",
-      "headline": "The Aaron Rodgers ‘expose everything’ threat that was the last straw for Mike McCarthy: ‘Tired of your bulls–t’",
-      "comments": [
-        {
-          "text": "First this, then three great games on Thanksgiving - all ending in the last five seconds or less - and then the Steelers win 27-5. Best 72 hours in football.",
-          "likes": 71
-        },
-        {
-          "text": "Rodgers sealed his long overdue fate. No NFL team will sign him and I don't see him having much of a career on television as he's not likeable.",
-          "likes": 28
-        },
-        {
-          "text": "I'm sitting here listening to Rex Reed talk on ESPN. I did this, I did that, I made sure to, I went in early, I left late, the only thing he forgot to do was win?",
-          "likes": 24
-        },
-        {
-          "text": "Steeler fan here; I’m elated Rodgers was shown the door, and left acting the fool.",
-          "likes": 12
-        }
-      ],
-      "approved": true,
-      "id": "hm-0030"
-    },
-    {
-      "notes": "Draft from NY Post, top-rated comments collected 2026-11-29.",
-      "mode": "daily",
-      "sample": false,
-      "source_url": "https://nypost.com/2026/11/29/us-news/rep-ro-khanna-posts-bizarre-ai-pic-of-michigan-osu-game-including-a-horrifically-distorted-family-photo/",
-      "platform": "NY Post",
-      "headline": "Rep. Ro Khanna posts bizarre AI pic of Michigan-OSU game — including a horrifically distorted family photo",
-      "comments": [
-        {
-          "text": "They can’t even be honest when posting a photo about watching a football game. I doubt he even watched it. Just another photo-op to make himself look human.",
-          "likes": 76
-        },
-        {
-          "text": "FAKED -- two dudes sitting together on the same side sofa with the worst TV view?",
-          "likes": 56
-        },
-        {
-          "text": "A politician deceiving the public? No way! Lol!!!!",
-          "likes": 40
-        },
-        {
-          "text": "aside from khanna's AI nonsense, wouldn't they be more comfortable sitting IN FRONT of the tv?",
-          "likes": 28
-        }
-      ],
-      "approved": true,
-      "id": "hm-0031"
-    },
-    {
-      "notes": "Draft from The Independent, top-rated comments collected 2026-11-29.",
-      "mode": "daily",
-      "sample": false,
-      "source_url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-mar-a-lago-thanksgiving-b3093301.html",
-      "platform": "The Independent",
-      "headline": "Trump shredded for lavish Thanksgiving at Mar-a-Lago as Americans struggle with everyday costs",
-      "comments": [
-        {
-          "text": "At this stage I think he's really enjoying showing all his supporters over the years how easily he conned them all.",
-          "likes": 17
-        },
-        {
-          "text": "POTUS has no real regard for non-millionaire Americans. If he did he wouldn't have filmed the Thanksgiving beano and then rubbed everybody's face in it.",
-          "likes": 13
-        },
-        {
-          "text": "The writing was on the wall in 2016. How on earth was a whole nation taken in by this charlatan.",
-          "likes": 8
-        },
-        {
-          "text": "The 🍊 🤡 is an agent of ‘chaos, cruelty and greed’. Everything he does is for the Cash!!!",
-          "likes": 4
-        }
-      ],
-      "approved": true,
-      "id": "hm-0032"
+      "notes": "Draft from YouTube (Sky Sports News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
     },
     {
       "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
@@ -926,6 +729,34 @@
       "id": "hm-0033"
     },
     {
+      "notes": "Draft from YouTube (Fox News channel), top-rated comments collected 2026-11-29.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=bGuWz4X6R_k",
+      "platform": "Fox News",
+      "headline": "Pentagon’s SECRET UFO BUNKER plans unearthed",
+      "comments": [
+        {
+          "text": "Distraction from an unpopular war and the lack of transparency with the E files.",
+          "likes": 34
+        },
+        {
+          "text": "The problem is that you can't believe a single word these people say.",
+          "likes": 22
+        },
+        {
+          "text": "Release the files",
+          "likes": 18
+        },
+        {
+          "text": "They already have a UFO bunker in area 51",
+          "likes": 7
+        }
+      ],
+      "approved": true,
+      "id": "hm-0025"
+    },
+    {
       "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
       "mode": "daily",
       "sample": false,
@@ -954,6 +785,62 @@
       "id": "hm-0034"
     },
     {
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/lifeandstyle/2026/nov/28/tim-dowling-my-wife-thinks-im-having-an-affair",
+      "platform": "The Guardian",
+      "headline": "Tim Dowling: my wife thinks I’m having an affair",
+      "comments": [
+        {
+          "text": "I quite like those Hi Dad scams, on the basis the scammers usually ask for less money than the actual children.",
+          "likes": 98
+        },
+        {
+          "text": "Morning all. The human spine is proof that the entire concept of intelligent design is a non-starter…",
+          "likes": 58
+        },
+        {
+          "text": "'My wife walks in and surveys the scene.' Wives are good at that, aren't they?",
+          "likes": 38
+        },
+        {
+          "text": "Your cat is talented! Mine only says \"NOW\"!",
+          "likes": 28
+        }
+      ],
+      "approved": true,
+      "id": "hm-0020"
+    },
+    {
+      "id": "hm-0061",
+      "mode": "daily",
+      "platform": "YouTube",
+      "headline": "Why GTA 6 Broke the Internet.",
+      "source_url": "https://www.youtube.com/watch?v=NrF4mkTmuTU",
+      "approved": false,
+      "sample": false,
+      "comments": [
+        {
+          "text": "Bro had this ready in the vault",
+          "likes": 16000
+        },
+        {
+          "text": "We have Mrwhosetheboss playing GTA6 before- wait....",
+          "likes": 11000
+        },
+        {
+          "text": "Bro over half of my school is “sick” tomorrow just to play GTA 6",
+          "likes": 7000
+        },
+        {
+          "text": "The PS2 had 5 GTAs. GTA V had 3 PlayStations!",
+          "likes": 2800
+        }
+      ],
+      "notes": "Draft from YouTube (Mrwhosetheboss channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
+    },
+    {
       "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
       "mode": "daily",
       "sample": false,
@@ -980,6 +867,90 @@
       ],
       "approved": true,
       "id": "hm-0035"
+    },
+    {
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time",
+      "platform": "The Guardian",
+      "headline": "The explosion of extreme wealth is the major problem of our time | Bernie Sanders",
+      "comments": [
+        {
+          "text": "Bernie Sanders writes and speaks a lot of sense. Greed must surely rank as amongst the worst of human traits.",
+          "likes": 90
+        },
+        {
+          "text": "Thank you for your years of invariable service to the truth, Mr Sanders.",
+          "likes": 59
+        },
+        {
+          "text": "When we see how much money the incredibly rich are prepared to gift to the useful idiots so that they become even wealthier why do we ever argue against taxing them until the pip squeaks squeak even louder?",
+          "likes": 38
+        },
+        {
+          "text": "Long ago I think the French had a response to such inequity of power, wealth and control. The question I suppose, is what processes actually have a chance of working in the current day and age ?",
+          "likes": 26
+        }
+      ],
+      "approved": true,
+      "id": "hm-0021"
+    },
+    {
+      "notes": "Draft from NY Post, top-rated comments collected 2026-11-29.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://nypost.com/2026/11/29/sports/aaron-rodgers-made-expose-everything-threat-to-mike-mccarthy/",
+      "platform": "NY Post",
+      "headline": "The Aaron Rodgers ‘expose everything’ threat that was the last straw for Mike McCarthy: ‘Tired of your bulls–t’",
+      "comments": [
+        {
+          "text": "First this, then three great games on Thanksgiving - all ending in the last five seconds or less - and then the Steelers win 27-5. Best 72 hours in football.",
+          "likes": 71
+        },
+        {
+          "text": "Rodgers sealed his long overdue fate. No NFL team will sign him and I don't see him having much of a career on television as he's not likeable.",
+          "likes": 28
+        },
+        {
+          "text": "I'm sitting here listening to Rex Reed talk on ESPN. I did this, I did that, I made sure to, I went in early, I left late, the only thing he forgot to do was win?",
+          "likes": 24
+        },
+        {
+          "text": "Steeler fan here; I’m elated Rodgers was shown the door, and left acting the fool.",
+          "likes": 12
+        }
+      ],
+      "approved": true,
+      "id": "hm-0030"
+    },
+    {
+      "id": "hm-0062",
+      "mode": "daily",
+      "platform": "YouTube",
+      "headline": "The Dark Side of China’s Perfect Cars",
+      "source_url": "https://www.youtube.com/watch?v=awjlMCCdqXw",
+      "approved": false,
+      "sample": false,
+      "comments": [
+        {
+          "text": "A car that doubles as a smart home, a spa, and a fridge - only to be blocked at the border by 100% tariffs.",
+          "likes": 34000
+        },
+        {
+          "text": "Never been so overwhelmingly impressed by a car before",
+          "likes": 27000
+        },
+        {
+          "text": "If this was built by Rolls Royce/Mansory, that screen itself would be $67,000/- as option",
+          "likes": 22000
+        },
+        {
+          "text": "first time a big tech reviewer reviewed a car without going fast in a school zone.",
+          "likes": 13000
+        }
+      ],
+      "notes": "Draft from YouTube (Mrwhosetheboss channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
     },
     {
       "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
@@ -1038,6 +1009,62 @@
       "id": "hm-0037"
     },
     {
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/27/black-friday-in-real-life",
+      "platform": "The Guardian",
+      "headline": "IRL Black Friday was a horrifying spectacle. I miss it so much | Dave Schilling",
+      "comments": [
+        {
+          "text": "It has been years since I found out that the best deal to be had is to save a whopping 100% by not buying anything at all.",
+          "likes": 55
+        },
+        {
+          "text": "Canadians celebrate Thanksgiving in October, one of the things I was thankful for this year was not being american.",
+          "likes": 15
+        },
+        {
+          "text": "Why, in the UK, have companies and customers bought in to yet more American culture ? We don't have \"thanksgiving\". Therefore no black friday. Who is responsible ?",
+          "likes": 11
+        },
+        {
+          "text": "If I never again hear about the US 'cultural export' known as Black Friday, it will be too soon.",
+          "likes": 9
+        }
+      ],
+      "approved": true,
+      "id": "hm-0022"
+    },
+    {
+      "id": "hm-0063",
+      "mode": "daily",
+      "platform": "YouTube",
+      "headline": "I Tested 42 Years of Phones. Everyone Was Wrong.",
+      "source_url": "https://www.youtube.com/watch?v=HVLUtJWlcJY",
+      "approved": false,
+      "sample": false,
+      "comments": [
+        {
+          "text": "Its CRAZY how everytime we think we are at the limit of technology but it just keeps improving",
+          "likes": 5300
+        },
+        {
+          "text": "the ultimate \"should you upgrade\" video",
+          "likes": 5000
+        },
+        {
+          "text": "Arun dropped the Nokia , poor floor.",
+          "likes": 4700
+        },
+        {
+          "text": "Put this video in the youtube archives. People from 2060 will be blown away",
+          "likes": 2600
+        }
+      ],
+      "notes": "Draft from YouTube (Mrwhosetheboss channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
+    },
+    {
       "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
       "mode": "daily",
       "sample": false,
@@ -1069,141 +1096,86 @@
       "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
       "mode": "daily",
       "sample": false,
-      "source_url": "https://www.theguardian.com/lifeandstyle/2026/nov/29/i-watch-youtube-for-six-hours-then-go-home-the-quiet-quitters-skiving-off-work-but-still-getting-paid",
+      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/29/labors-wipeout-in-victoria-is-diabolical-for-anthony-albanese-his-job-to-turn-around-voters-begins-today",
       "platform": "The Guardian",
-      "headline": "‘I watch YouTube for six hours then go home’: the ‘quiet quitters’ skiving off work – but still getting paid",
+      "headline": "Labor’s wipeout in Victoria is diabolical for Anthony Albanese. His job to turn around voters begins today | Michael Rowland",
       "comments": [
         {
-          "text": "But what should we do if we are unfairly saddled with someone else’s workload?Take it up with the union. You did join one, didn't you?",
-          "likes": 31
+          "text": "When Watt approves Woodside's environmental disaster, that will be it. Bye Bye.",
+          "likes": 40
         },
         {
-          "text": "Reading this, its not hard to understand why many companies may feel they don’t have much to lose by introducing AI to take over tasks its capable of, which are often some of the more boring and demotivating.",
+          "text": "That's right, Albo. Full steam ahead with your tech-bro deals. Whiny voters just don't know what's good for them.",
+          "likes": 28
+        },
+        {
+          "text": "Until you realise that the proposals for electricity infrastructure will plunge victoria into darkness. Vic cannot have data centres and cancel VNI west. Or as the song goes ...\"Hello darkness my old friend...\"",
+          "likes": 26
+        },
+        {
+          "text": "The one upside from the forthcoming Federal election disaster is that Richard Marles is likely to be out of a job.",
+          "likes": 22
+        }
+      ],
+      "country": "AU",
+      "approved": true,
+      "id": "hm-0023"
+    },
+    {
+      "notes": "Draft from The Independent, top-rated comments collected 2026-11-29.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-mar-a-lago-thanksgiving-b3093301.html",
+      "platform": "The Independent",
+      "headline": "Trump shredded for lavish Thanksgiving at Mar-a-Lago as Americans struggle with everyday costs",
+      "comments": [
+        {
+          "text": "At this stage I think he's really enjoying showing all his supporters over the years how easily he conned them all.",
+          "likes": 17
+        },
+        {
+          "text": "POTUS has no real regard for non-millionaire Americans. If he did he wouldn't have filmed the Thanksgiving beano and then rubbed everybody's face in it.",
           "likes": 13
         },
         {
-          "text": "It's pretty shameful to do this if it affects other workers. I would hate to have that attitude to my work. It's lazy and disrespectful.",
-          "likes": 9
+          "text": "The writing was on the wall in 2016. How on earth was a whole nation taken in by this charlatan.",
+          "likes": 8
         },
         {
-          "text": "I dont buy this idea that WFH is always more productive. We all know people who exploit it, and having always worked hard at jobs, it feels like they are cheating the system.",
+          "text": "The 🍊 🤡 is an agent of ‘chaos, cruelty and greed’. Everything he does is for the Cash!!!",
           "likes": 4
         }
       ],
       "approved": true,
-      "id": "hm-0039"
+      "id": "hm-0032"
     },
     {
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
+      "id": "hm-0064",
       "mode": "daily",
+      "platform": "YouTube",
+      "headline": "Why Is Everyone Leaving New Zealand?",
+      "source_url": "https://www.youtube.com/watch?v=zIxTKc67tHU",
+      "approved": false,
       "sample": false,
-      "source_url": "https://www.theguardian.com/food/2026/nov/26/best-red-white-california-wine",
-      "platform": "The Guardian",
-      "headline": "The best reds and whites from the golden state: our pick of Californian wines",
       "comments": [
         {
-          "text": "Nope. Never again says this Canadian",
-          "likes": 30
+          "text": "Don’t bother watching, I’ll save your time. A. Low wages.",
+          "likes": 5800
         },
         {
-          "text": "However good it is, I'm not buying any till trump has gone. Anyway, Italy, Spain and Portugal make great wines closer to home.",
-          "likes": 15
+          "text": "Reason is very simple. Home prices up, rent up, wages not keeping up.",
+          "likes": 3100
         },
         {
-          "text": "Certainly won't be drinking any of these until the US drops all its tariffs on Canadian imports",
-          "likes": 11
+          "text": "if your previous PM leaves country , you know it is time to pack your things",
+          "likes": 3000
         },
         {
-          "text": "You can’t go wrong with Au Bon Climat. Either the white (which I absolutely love) or the red",
-          "likes": 1
+          "text": "One big problem with NZ is it focuses too much on graduate creation and not enough job creation.",
+          "likes": 2200
         }
       ],
-      "approved": true,
-      "id": "hm-0040"
-    },
-    {
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
-      "mode": "daily",
-      "sample": false,
-      "source_url": "https://www.theguardian.com/tv-and-radio/2026/nov/27/tighten-your-corsets-pass-the-smelling-salts-its-the-greatest-period-dramas-ever-made",
-      "platform": "The Guardian",
-      "headline": "Tighten your corsets! Pass the smelling salts! It’s the greatest period dramas ever made",
-      "comments": [
-        {
-          "text": "Oh cmon! To mention I Claudius but then not include it -really? Amazing series with a fabulous cast, superb acting, epic storylines and Patrick Stewart with hair!",
-          "likes": 102
-        },
-        {
-          "text": "I would have included Jane Eyre in this. Ruth Wilson and Toby Stephens were superb.",
-          "likes": 83
-        },
-        {
-          "text": "The Dennis Potter series 'Pennies from Heaven' and 'The Singing Detective' are astonishing. Greatest period dramas ever.",
-          "likes": 77
-        },
-        {
-          "text": "No North and South? What were you thinking?",
-          "likes": 70
-        }
-      ],
-      "approved": true,
-      "id": "hm-0041"
-    },
-    {
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
-      "mode": "daily",
-      "sample": false,
-      "source_url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-brentford-premier-league-match-report",
-      "platform": "The Guardian",
-      "headline": "Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut",
-      "comments": [
-        {
-          "text": "At least when we play City in the Championship next season we will have got there on merit. Whilst they had to cheat.",
-          "likes": 423
-        },
-        {
-          "text": "Maybe, just maybe, Carrick wasn't the issue after all...",
-          "likes": 347
-        },
-        {
-          "text": "Maybe United would've been better off if they'd applied to have Yoro's one match ban extended?",
-          "likes": 310
-        },
-        {
-          "text": "I will never get bored of this.",
-          "likes": 224
-        }
-      ],
-      "approved": true,
-      "id": "hm-0042"
-    },
-    {
-      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
-      "mode": "daily",
-      "sample": false,
-      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/26/ai-leader-tech-giant-trust-safeguarding-privacy-profit",
-      "platform": "The Guardian",
-      "headline": "I’m an AI leader at a tech giant. Our industry has stopped taking safety seriously | Anonymous",
-      "comments": [
-        {
-          "text": "You can tell a society is sick when billions are poured into something no one needs, while others sleep on the streets or freeze in their homes",
-          "likes": 77
-        },
-        {
-          "text": "Yes, we know. So, do something, why don't you?",
-          "likes": 50
-        },
-        {
-          "text": "\"People are becoming paranoid about colleagues stealing their work\" - given the entire foundation upon which these models are trained, this must be the best example of appalling hypocrisy *ever written*!!",
-          "likes": 44
-        },
-        {
-          "text": "Most people have also stopped taking AI leaders or tech giants seriously. We are all looking at Plan B. And we are saying no to your datacentres.",
-          "likes": 30
-        }
-      ],
-      "approved": true,
-      "id": "hm-0043"
+      "notes": "Draft from YouTube (Bloomberg Originals channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
     },
     {
       "id": "hm-0044",
@@ -1260,6 +1232,62 @@
       ]
     },
     {
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/19/trump-tech-outages",
+      "platform": "The Guardian",
+      "headline": "Trump says the tech outages are ‘fine’. Who believes him? | Margaret Sullivan",
+      "comments": [
+        {
+          "text": "The USA is paying an increasingly heavy price for again electing a government of idiots, zealots and grifters led by a corrupt criminal.",
+          "likes": 55
+        },
+        {
+          "text": "Another idiotic utterance but does anyone really need reminding that Trump can't be trusted? Easy test: Were his lips moving? Then he was lying.",
+          "likes": 31
+        },
+        {
+          "text": "Near as I can tell Don Trump is damn near worthless.",
+          "likes": 14
+        },
+        {
+          "text": "Thank God for Ms. Sullivan. Finally, I see a National News Paper calling Trump a lair! And offering sound advise to everyone who can read",
+          "likes": 13
+        }
+      ],
+      "approved": true,
+      "id": "hm-0024"
+    },
+    {
+      "id": "hm-0065",
+      "mode": "daily",
+      "platform": "YouTube",
+      "headline": "What North Korean life is actually like beyond Pyongyang",
+      "source_url": "https://www.youtube.com/watch?v=vM_tz35WUCM",
+      "approved": false,
+      "sample": false,
+      "comments": [
+        {
+          "text": "This is what journalism was meant for, well done.",
+          "likes": 13000
+        },
+        {
+          "text": "lmagine a world full of peoples like Kathy",
+          "likes": 12000
+        },
+        {
+          "text": "Kathi deserves the Nobel Peace prize",
+          "likes": 10000
+        },
+        {
+          "text": "Every time I think I'm having a bad day, I think of these people",
+          "likes": 8500
+        }
+      ],
+      "notes": "Draft from YouTube (CNN channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
+    },
+    {
       "id": "hm-0046",
       "mode": "daily",
       "platform": "Daily Mail",
@@ -1285,6 +1313,90 @@
           "likes": 339
         }
       ]
+    },
+    {
+      "notes": "Draft from NY Post, top-rated comments collected 2026-11-29.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://nypost.com/2026/11/29/us-news/rep-ro-khanna-posts-bizarre-ai-pic-of-michigan-osu-game-including-a-horrifically-distorted-family-photo/",
+      "platform": "NY Post",
+      "headline": "Rep. Ro Khanna posts bizarre AI pic of Michigan-OSU game — including a horrifically distorted family photo",
+      "comments": [
+        {
+          "text": "They can’t even be honest when posting a photo about watching a football game. I doubt he even watched it. Just another photo-op to make himself look human.",
+          "likes": 76
+        },
+        {
+          "text": "FAKED -- two dudes sitting together on the same side sofa with the worst TV view?",
+          "likes": 56
+        },
+        {
+          "text": "A politician deceiving the public? No way! Lol!!!!",
+          "likes": 40
+        },
+        {
+          "text": "aside from khanna's AI nonsense, wouldn't they be more comfortable sitting IN FRONT of the tv?",
+          "likes": 28
+        }
+      ],
+      "approved": true,
+      "id": "hm-0031"
+    },
+    {
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/lifeandstyle/2026/nov/29/i-watch-youtube-for-six-hours-then-go-home-the-quiet-quitters-skiving-off-work-but-still-getting-paid",
+      "platform": "The Guardian",
+      "headline": "‘I watch YouTube for six hours then go home’: the ‘quiet quitters’ skiving off work – but still getting paid",
+      "comments": [
+        {
+          "text": "But what should we do if we are unfairly saddled with someone else’s workload?Take it up with the union. You did join one, didn't you?",
+          "likes": 31
+        },
+        {
+          "text": "Reading this, its not hard to understand why many companies may feel they don’t have much to lose by introducing AI to take over tasks its capable of, which are often some of the more boring and demotivating.",
+          "likes": 13
+        },
+        {
+          "text": "It's pretty shameful to do this if it affects other workers. I would hate to have that attitude to my work. It's lazy and disrespectful.",
+          "likes": 9
+        },
+        {
+          "text": "I dont buy this idea that WFH is always more productive. We all know people who exploit it, and having always worked hard at jobs, it feels like they are cheating the system.",
+          "likes": 4
+        }
+      ],
+      "approved": true,
+      "id": "hm-0039"
+    },
+    {
+      "id": "hm-0066",
+      "mode": "daily",
+      "platform": "YouTube",
+      "headline": "It’s Not As Simple As Putting Data Centers in Space",
+      "source_url": "https://www.youtube.com/watch?v=Xom0I1iQXHM",
+      "approved": false,
+      "sample": false,
+      "comments": [
+        {
+          "text": "\"If you are less dense, you ascend\", wow. This quote has alot of potential!",
+          "likes": 1000
+        },
+        {
+          "text": "Worth pointing out that a convection oven does in fact convect. It's just forced convection. The currents don't need to be natural, gravity-driven to be 'convection'.",
+          "likes": 782
+        },
+        {
+          "text": "Chuck is so smart! The way he bounces off Neil and follows and adds his personality is amazing.",
+          "likes": 644
+        },
+        {
+          "text": "These guys make science so fun! Love watching",
+          "likes": 478
+        }
+      ],
+      "notes": "Draft from YouTube (StarTalk channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
     },
     {
       "id": "hm-0047",
@@ -1341,6 +1453,90 @@
       ]
     },
     {
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/food/2026/nov/26/best-red-white-california-wine",
+      "platform": "The Guardian",
+      "headline": "The best reds and whites from the golden state: our pick of Californian wines",
+      "comments": [
+        {
+          "text": "Nope. Never again says this Canadian",
+          "likes": 30
+        },
+        {
+          "text": "However good it is, I'm not buying any till trump has gone. Anyway, Italy, Spain and Portugal make great wines closer to home.",
+          "likes": 15
+        },
+        {
+          "text": "Certainly won't be drinking any of these until the US drops all its tariffs on Canadian imports",
+          "likes": 11
+        },
+        {
+          "text": "You can’t go wrong with Au Bon Climat. Either the white (which I absolutely love) or the red",
+          "likes": 1
+        }
+      ],
+      "approved": true,
+      "id": "hm-0040"
+    },
+    {
+      "id": "hm-0067",
+      "mode": "daily",
+      "platform": "YouTube",
+      "headline": "7.4 magnitude earthquake ROCKS Alaska coast",
+      "source_url": "https://www.youtube.com/watch?v=5xweQhqOb5c",
+      "approved": false,
+      "sample": false,
+      "comments": [
+        {
+          "text": "I came to hear from the Alaska quake, because that was the headline and they only speak of CA quake.",
+          "likes": 134
+        },
+        {
+          "text": "Earth is on the move. Constantly moving. Shifting. Changing.",
+          "likes": 70
+        },
+        {
+          "text": "There has been Earthquakev in Chiapas, Mexico 6.8 on richter scale today.",
+          "likes": 50
+        },
+        {
+          "text": "These are the birthing pains",
+          "likes": 29
+        }
+      ],
+      "notes": "Draft from YouTube (Fox News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
+    },
+    {
+      "notes": "Draft from YouTube (CNN channel), top-rated comments collected 2026-11-29.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=D5U2rgewFng",
+      "platform": "CNN",
+      "headline": "Why Asia treats pageants like the Super Bowl | Meanwhile in Asia",
+      "comments": [
+        {
+          "text": "Incorrect statement: in the US, we watched it on English language REELZ which is available on all cable network.",
+          "likes": 21
+        },
+        {
+          "text": "It’s a “World Cup “ of beauty. I can see how it’s polarizing. Interesting.",
+          "likes": 16
+        },
+        {
+          "text": "Beauty Pageants are LIFE",
+          "likes": 6
+        },
+        {
+          "text": "This is the very reason why non-pageant enthusiasts should not be talking about pageants. They make it sound cringy.",
+          "likes": 2
+        }
+      ],
+      "approved": true,
+      "id": "hm-0028"
+    },
+    {
       "id": "hm-0049",
       "mode": "daily",
       "platform": "Daily Mail",
@@ -1366,6 +1562,90 @@
           "likes": 87
         }
       ]
+    },
+    {
+      "notes": "Draft from YouTube (Fox News channel), top-rated comments collected 2026-11-29.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=KBN3_li-V_A",
+      "platform": "Fox News",
+      "headline": "Lawmakers push for Social Security REFORM as costs continue to rise",
+      "comments": [
+        {
+          "text": "Funny how there’s always billions to send overseas, yet suddenly we're 'broke' when it’s time to pay our own seniors. Make it make sense.",
+          "likes": 166
+        },
+        {
+          "text": "The first thing they need to do is remove it from the General Fund and stop spending all of it.",
+          "likes": 37
+        },
+        {
+          "text": "Just wait ‘til AI replaces all those wage earners.",
+          "likes": 26
+        },
+        {
+          "text": "Robots won't pay taxes",
+          "likes": 17
+        }
+      ],
+      "approved": true,
+      "id": "hm-0026"
+    },
+    {
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/tv-and-radio/2026/nov/27/tighten-your-corsets-pass-the-smelling-salts-its-the-greatest-period-dramas-ever-made",
+      "platform": "The Guardian",
+      "headline": "Tighten your corsets! Pass the smelling salts! It’s the greatest period dramas ever made",
+      "comments": [
+        {
+          "text": "Oh cmon! To mention I Claudius but then not include it -really? Amazing series with a fabulous cast, superb acting, epic storylines and Patrick Stewart with hair!",
+          "likes": 102
+        },
+        {
+          "text": "I would have included Jane Eyre in this. Ruth Wilson and Toby Stephens were superb.",
+          "likes": 83
+        },
+        {
+          "text": "The Dennis Potter series 'Pennies from Heaven' and 'The Singing Detective' are astonishing. Greatest period dramas ever.",
+          "likes": 77
+        },
+        {
+          "text": "No North and South? What were you thinking?",
+          "likes": 70
+        }
+      ],
+      "approved": true,
+      "id": "hm-0041"
+    },
+    {
+      "id": "hm-0068",
+      "mode": "daily",
+      "platform": "YouTube",
+      "headline": "James Acaster Tribute Act Craig Simons Talks Being Mistaken for the Real James Acaster (Extended)",
+      "source_url": "https://www.youtube.com/watch?v=29n12lidtSo",
+      "approved": false,
+      "sample": false,
+      "comments": [
+        {
+          "text": "I love that the clip makes absolutely no sense if you don't know who James Acaster is",
+          "likes": 2200
+        },
+        {
+          "text": "James Acaster has out-Acastered himself here, and I love it.",
+          "likes": 1600
+        },
+        {
+          "text": "This man knows absurd inside out... and he's not afraid of it. Respect.",
+          "likes": 977
+        },
+        {
+          "text": "'You probably don't want to know what his act is' is a very nice callback.",
+          "likes": 763
+        }
+      ],
+      "notes": "Draft from YouTube (Late Night with Seth Meyers channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
     },
     {
       "id": "hm-0050",
@@ -1422,6 +1702,89 @@
       ]
     },
     {
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-brentford-premier-league-match-report",
+      "platform": "The Guardian",
+      "headline": "Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut",
+      "comments": [
+        {
+          "text": "At least when we play City in the Championship next season we will have got there on merit. Whilst they had to cheat.",
+          "likes": 423
+        },
+        {
+          "text": "Maybe, just maybe, Carrick wasn't the issue after all...",
+          "likes": 347
+        },
+        {
+          "text": "Maybe United would've been better off if they'd applied to have Yoro's one match ban extended?",
+          "likes": 310
+        },
+        {
+          "text": "I will never get bored of this.",
+          "likes": 224
+        }
+      ],
+      "approved": true,
+      "id": "hm-0042"
+    },
+    {
+      "id": "hm-0069",
+      "mode": "daily",
+      "platform": "YouTube",
+      "headline": "How AI could be coming for your bank account | BBC News",
+      "source_url": "https://www.youtube.com/watch?v=bgONnPA8QU8",
+      "approved": false,
+      "sample": false,
+      "comments": [
+        {
+          "text": "Everything gets hacked, except for, student loans, debt, mortages and taxes.",
+          "likes": 1100
+        },
+        {
+          "text": "When are we holding AI companies accountable for all this mess?????",
+          "likes": 418
+        },
+        {
+          "text": "These Hackers never wipe out credit card debt or bank loans.",
+          "likes": 400
+        },
+        {
+          "text": "Jokes on AI, i dont have any money.",
+          "likes": 209
+        }
+      ],
+      "notes": "Draft from YouTube (BBC News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
+    },
+    {
+      "id": "hm-0055",
+      "mode": "daily",
+      "platform": "NY Post",
+      "headline": "William Shatner and John Carpenter’s foul-mouthed public feud is absolutely hilarious",
+      "source_url": "https://nypost.com/2026/11/28/entertainment/william-shatner-and-john-carpenters-foul-mouthed-public-feud-is-absolutely-hilarious/",
+      "sample": false,
+      "approved": true,
+      "comments": [
+        {
+          "text": "I'm on team shatner, one of my all-time favorite people",
+          "likes": 89
+        },
+        {
+          "text": "Carpenter ossified in the mid-Eighties… Shatner has reinvented himself, successfully, dozens of times in the last HALF CENTURY!",
+          "likes": 53
+        },
+        {
+          "text": "Geez Carpenter looks 20 yrs older than Shatner.",
+          "likes": 25
+        },
+        {
+          "text": "Don’t be so presumptuous to presume that interrupting someone who is clearly engaged in a task would warrant that individual to stop what they are doing to give you their undivided attention.",
+          "likes": 21
+        }
+      ]
+    },
+    {
       "id": "hm-0052",
       "mode": "daily",
       "platform": "Daily Mail",
@@ -1449,6 +1812,62 @@
       ]
     },
     {
+      "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/commentisfree/2026/nov/26/ai-leader-tech-giant-trust-safeguarding-privacy-profit",
+      "platform": "The Guardian",
+      "headline": "I’m an AI leader at a tech giant. Our industry has stopped taking safety seriously | Anonymous",
+      "comments": [
+        {
+          "text": "You can tell a society is sick when billions are poured into something no one needs, while others sleep on the streets or freeze in their homes",
+          "likes": 77
+        },
+        {
+          "text": "Yes, we know. So, do something, why don't you?",
+          "likes": 50
+        },
+        {
+          "text": "\"People are becoming paranoid about colleagues stealing their work\" - given the entire foundation upon which these models are trained, this must be the best example of appalling hypocrisy *ever written*!!",
+          "likes": 44
+        },
+        {
+          "text": "Most people have also stopped taking AI leaders or tech giants seriously. We are all looking at Plan B. And we are saying no to your datacentres.",
+          "likes": 30
+        }
+      ],
+      "approved": true,
+      "id": "hm-0043"
+    },
+    {
+      "id": "hm-0070",
+      "mode": "daily",
+      "platform": "YouTube",
+      "headline": "Elderly woman on mobility scooter appears to damage neighbour's Christmas lights",
+      "source_url": "https://www.youtube.com/watch?v=K4ni72PJtyw",
+      "approved": false,
+      "sample": false,
+      "comments": [
+        {
+          "text": "Some Heroes don't wear Capes",
+          "likes": 34
+        },
+        {
+          "text": "Crikey! the Grinch has a mobility scooter!",
+          "likes": 32
+        },
+        {
+          "text": "Fair play, that strobing would drive me nuts.",
+          "likes": 26
+        },
+        {
+          "text": "I thought this was a clip from GTA 6",
+          "likes": 22
+        }
+      ],
+      "notes": "Draft from YouTube (Guardian News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
+    },
+    {
       "id": "hm-0053",
       "mode": "daily",
       "platform": "Daily Mail",
@@ -1472,6 +1891,33 @@
         {
           "text": "And they took a photographer along to record the merry scene.",
           "likes": 384
+        }
+      ]
+    },
+    {
+      "id": "hm-0056",
+      "mode": "daily",
+      "platform": "The Guardian",
+      "headline": "Do you want to waste 15 minutes of your life reading the Reformer by Nigel Farage?",
+      "source_url": "https://www.theguardian.com/politics/2026/nov/26/reformer-nigel-farage-burnham-eu",
+      "sample": false,
+      "approved": true,
+      "comments": [
+        {
+          "text": "I hate what this man has done to this country, and its political and social fabric.",
+          "likes": 421
+        },
+        {
+          "text": "Before our very eyes Farage is crumbling. A crumpled blue blazer and a pile of fag ash and leaflets will be all that remains. Let’s keep it that way.",
+          "likes": 309
+        },
+        {
+          "text": "If we are to rejoin the EU, I want it to be in Nigel's lifetime. The idea of him seeing out his final years with his life's work a failure would be a pleasure to behold.",
+          "likes": 196
+        },
+        {
+          "text": "There is another way of disposing of the Reform rag: Reform UK, FREEPOST RTLT-ZXHY-KSDC, 83 Victoria Street, London, SW1H 0HW. and why limit it to just one envelope?",
+          "likes": 124
         }
       ]
     },
@@ -1503,58 +1949,32 @@
       ]
     },
     {
-      "id": "hm-0055",
+      "id": "hm-0071",
       "mode": "daily",
-      "platform": "NY Post",
-      "headline": "William Shatner and John Carpenter’s foul-mouthed public feud is absolutely hilarious",
-      "source_url": "https://nypost.com/2026/11/28/entertainment/william-shatner-and-john-carpenters-foul-mouthed-public-feud-is-absolutely-hilarious/",
+      "platform": "YouTube",
+      "headline": "Airport may drop John Wayne's name over past remarks",
+      "source_url": "https://www.youtube.com/watch?v=dvhSS1XP2O4",
+      "approved": false,
       "sample": false,
-      "approved": true,
       "comments": [
         {
-          "text": "I'm on team shatner, one of my all-time favorite people",
-          "likes": 89
+          "text": "The less that public facilities are named after famous people, especially politicians and bureaucrats, the better.",
+          "likes": 40
         },
         {
-          "text": "Carpenter ossified in the mid-Eighties… Shatner has reinvented himself, successfully, dozens of times in the last HALF CENTURY!",
-          "likes": 53
+          "text": "They should have known this 50 years ago",
+          "likes": 26
         },
         {
-          "text": "Geez Carpenter looks 20 yrs older than Shatner.",
-          "likes": 25
+          "text": "No one I know calls it John Wayne Airport anyway. We all just call it orange county airport.",
+          "likes": 16
         },
         {
-          "text": "Don’t be so presumptuous to presume that interrupting someone who is clearly engaged in a task would warrant that individual to stop what they are doing to give you their undivided attention.",
-          "likes": 21
+          "text": "ABC News: 'beared' is not past tense of bear. Use borne. You're a national news channel.",
+          "likes": 15
         }
-      ]
-    },
-    {
-      "id": "hm-0056",
-      "mode": "daily",
-      "platform": "The Guardian",
-      "headline": "Do you want to waste 15 minutes of your life reading the Reformer by Nigel Farage?",
-      "source_url": "https://www.theguardian.com/politics/2026/nov/26/reformer-nigel-farage-burnham-eu",
-      "sample": false,
-      "approved": true,
-      "comments": [
-        {
-          "text": "I hate what this man has done to this country, and its political and social fabric.",
-          "likes": 421
-        },
-        {
-          "text": "Before our very eyes Farage is crumbling. A crumpled blue blazer and a pile of fag ash and leaflets will be all that remains. Let’s keep it that way.",
-          "likes": 309
-        },
-        {
-          "text": "If we are to rejoin the EU, I want it to be in Nigel's lifetime. The idea of him seeing out his final years with his life's work a failure would be a pleasure to behold.",
-          "likes": 196
-        },
-        {
-          "text": "There is another way of disposing of the Reform rag: Reform UK, FREEPOST RTLT-ZXHY-KSDC, 83 Victoria Street, London, SW1H 0HW. and why limit it to just one envelope?",
-          "likes": 124
-        }
-      ]
+      ],
+      "notes": "Draft from YouTube (ABC News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500)."
     }
   ]
 }
