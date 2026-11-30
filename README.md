@@ -22,3 +22,9 @@ A plain HTML/CSS/JS site, with no build step and no database.
 - Daily puzzle #1 is on `launchDate` (in `shared/site.js`). Each day uses the next 5 approved "daily" questions, top to bottom.
 - Endless mode uses "practice" questions plus dailies from past days, so it never spoils upcoming puzzles.
 - If you run out of daily questions it loops back to the start, so keep adding at the bottom (5 per day).
+
+## Daily Dash and its leaderboard
+- Game: `daily-dash/`. Questions: `data/daily-dash/questions.json` (also editable on the admin page). Each day uses the next 30 approved questions.
+- Leaderboard: `functions/api/dash.js` runs on Cloudflare Pages Functions and stores scores in a Cloudflare D1 database.
+  In Cloudflare: Pages project → Settings → Bindings → add a **D1 database** binding named `DB`. The table is created automatically.
+- Scores are re-checked on the server against the real answers; nicknames are filtered; one score per player per day.
