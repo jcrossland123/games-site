@@ -231,3 +231,40 @@ collections:
                 max: 3
                 field: { label: "Wrong answer", name: "text", widget: "string" }
               - { label: "Approved (live in the game)", name: "approved", widget: "boolean", default: true }
+
+  - name: how-many
+    label: "How Many?"
+    editor:
+      preview: false
+    files:
+      - name: questions
+        label: "How Many? questions"
+        file: "data/how-many/questions.json"
+        description: >
+          Each day uses the next 5 approved questions, top to bottom, so add new ones at the BOTTOM.
+          The answer must be a plain number (no commas). Put the unit (steps, feet, people…) in "Unit".
+          Tick "About" if the answer is an estimate, and the game will say "about".
+        fields:
+          - { label: "Note", name: "note", widget: "hidden" }
+          - label: "Questions"
+            name: "questions"
+            widget: "list"
+            add_to_top: false
+            collapsed: true
+            label_singular: "question"
+            summary: "{{fields.approved | ternary('✅', '⏳')}} {{fields.question}} → {{fields.answer}} {{fields.unit}}"
+            fields:
+              - { label: "ID (any unique code, e.g. hmy-0086)", name: "id", widget: "string" }
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                options: ["Places", "Space", "Science", "Nature", "Body", "History", "Sports", "Games", "Food", "Music", "Words", "Pop culture"]
+              - { label: "Question (start with How many…)", name: "question", widget: "string" }
+              - { label: "Answer (number only)", name: "answer", widget: "number", value_type: "float" }
+              - { label: "Unit (e.g. steps, feet, people)", name: "unit", widget: "string", required: false }
+              - { label: "About (answer is an estimate)", name: "approx", widget: "boolean", default: false, required: false }
+              - { label: "Fun fact shown after guessing", name: "fact", widget: "text", required: false }
+              - { label: "Source name", name: "source", widget: "string", required: false }
+              - { label: "Source link", name: "source_url", widget: "string", required: false }
+              - { label: "Mode", name: "mode", widget: "select", options: ["daily", "practice"], default: "daily" }
+              - { label: "Approved (live in the game)", name: "approved", widget: "boolean", default: true }
