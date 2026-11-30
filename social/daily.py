@@ -1,7 +1,7 @@
 """Make today's Good Guess Games social video + caption.
 Usage: python3 social/daily.py [YYYY-MM-DD]   (default: today, New York time)
 Writes /tmp/ggg/out/<date>.mp4 and <date>.txt, prints a JSON summary.
-Schedule: Mon/Thu Say What?, Tue/Fri Rent Check, Wed/Sat Where in the World, Sun off.
+Schedule: Mon/Fri Say What?, Tue/Sun Daily Dash, Wed/Sat Where in the World, Thu Rent Check.
 Nothing here needs state: what to post is worked out from the date.
 """
 import os, sys, json, random, subprocess, datetime
@@ -10,7 +10,7 @@ from zoneinfo import ZoneInfo
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 CACHE = os.environ.get("GGG_CACHE", "/tmp/ggg"); OUT = CACHE + "/out"
 START = datetime.date(2026, 11, 30)          # first post (a Monday)
-GAME = {0: "sw", 3: "sw", 1: "rc", 4: "rc", 2: "wiw", 5: "wiw"}   # weekday -> game
+GAME = {0: "sw", 1: "dd", 2: "wiw", 3: "rc", 4: "sw", 5: "wiw", 6: "dd"}   # weekday -> game (Mon=0)
 SW_LANGS = ["es", "pt", "fr", "it", "hi"]    # languages with a good offline voice
 UA = "GoodGuessGames/1.0 (hello@goodguessgames.com)"
 
@@ -34,7 +34,7 @@ def main():
     day = datetime.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else datetime.datetime.now(tz).date()
     game = GAME.get(day.weekday())
     if day < START or not game:
-        print(json.dumps({"date": str(day), "game": None, "note": "No post today (Sunday or before start)."})); return
+        print(json.dumps({"date": str(day), "game": None, "note": "No post today (before start)."})); return
     days = [START + datetime.timedelta(d) for d in range((day - START).days)]
     post_no = 1 + sum(1 for d in days if d.weekday() in GAME)
     n = sum(1 for d in days if GAME.get(d.weekday()) == game)       # how many of this game posted before
@@ -51,6 +51,23 @@ def main():
         caption = ("Can you guess the language? 🗣️ Comment A, B, C or D before the answer pops up!" + tags_end +
                    "\n\n#guessthelanguage #languages #languagelearning #quiz #polyglot #trivia")
         detail = f"Say What? — {info['lang']}: \"{s['text']}\""
+    elif game == "dd":
+        # 3 questions from YESTERDAY's Daily Dash, so we never spoil today's leaderboard.
+        Qd = load("data/daily-dash/questions.json"); per = Qd.get("per_day", 30)
+        pool = [q for q in Qd["questions"] if q.get("approved", True) and len(q.get("wrong", [])) == 3]
+        dash_day = (day - datetime.date(2026, 11, 30)).days            # 0 = Daily Dash #1
+        prev = max(0, dash_day - 1)
+        cand = [pool[(prev * per + k) % len(pool)] for k in range(per)]
+        rnd = random.Random(f"dd-social-{day}"); rnd.shuffle(cand); pick, cats = [], set()
+        for q in cand:
+            if q["category"] not in cats and len(q["question"]) <= 90 and max(len(o) for o in [q["answer"]] + q["wrong"]) <= 26:
+                pick.append(q); cats.add(q["category"])
+            if len(pick) == 3: break
+        r = subprocess.run(["python3", HERE + "/make_dd.py", ",".join(q["id"] for q in pick), out, str(post_no)], env=env, capture_output=True, text=True, check=True)
+        caption = (f"3 questions from yesterday's Daily Dash ⚡ How many did you get? Comment your score!" + tags_end +
+                   "\n\nThe real game: 60 seconds, +2 right, −1 wrong, one try a day, and a leaderboard." +
+                   "\n\n#trivia #quiz #generalknowledge #triviachallenge #brainteaser #dailygame")
+        detail = f"Daily Dash — 3 questions from Dash #{prev + 1}: " + " / ".join(q["question"] for q in pick)
     elif game == "rc":
         H = [h for h in load("data/rent-check/homes.json")["homes"] if h.get("approved")]
         pairs = [(a, b) for i, a in enumerate(H) for b in H[i + 1:]
