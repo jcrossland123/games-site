@@ -11,6 +11,7 @@ from PIL import Image, ImageDraw, ImageFont
 from kokoro_onnx import Kokoro
 
 W, H, FPS = 1080, 1920, 30
+REVEAL = _os.environ.get("GGG_REVEAL") == "1"   # show the answer at the end (old style)
 BG1, BG2 = (42, 31, 143), (27, 20, 100)
 ACCENT = (79, 195, 247)
 TILE = [(255, 201, 60), (61, 220, 151), (255, 138, 101), (79, 195, 247)]
@@ -78,7 +79,7 @@ def main(sid, out, ep=None):
     t_play1 = 2.4; t_play2 = t_play1 + dur + 0.9
     t_count = t_play2 + dur + 0.6           # 3-2-1 countdown
     t_reveal = t_count + 3.0
-    t_end = t_reveal + 4.0
+    t_end = t_reveal + (4.0 if REVEAL else 3.0)
     total = t_end + 3.0
     audio = np.zeros(int(total * sr), dtype=np.float32)
     for t0 in (t_play1, t_play2):
@@ -89,7 +90,8 @@ def main(sid, out, ep=None):
         w = np.sin(2 * np.pi * f * tt) * np.exp(-tt * 18) * v
         i = int(t0 * sr); audio[i:i + n] += w.astype(np.float32)
     for j in range(3): tone(t_count + j, 880, .25, .25)
-    tone(t_reveal, 1320, .6, .3); tone(t_reveal + .08, 1760, .6, .2)
+    if REVEAL: tone(t_reveal, 1320, .6, .3); tone(t_reveal + .08, 1760, .6, .2)
+    else: tone(t_reveal, 660, .5, .25)
     tmp = tempfile.mkdtemp(); wav = os.path.join(tmp, "a.wav"); sf.write(wav, audio, sr)
 
     bg = background()
@@ -136,12 +138,12 @@ def main(sid, out, ep=None):
             show = t >= 0.6 + i * 0.15
             if not show: continue
             col, txtc = WHITE, INK
-            if t >= t_reveal:
+            if t >= t_reveal and REVEAL:
                 col = GREEN if i == correct else (90, 84, 160)
                 txtc = INK if i == correct else (190, 186, 230)
             rr(d, [110, y + 8, W - 110, y + 128], 34, (10, 8, 50))
             rr(d, [110, y, W - 110, y + 120], 34, col)
-            rr(d, [135, y + 18, 219, y + 102], 24, TILE[i] if t < t_reveal or i == correct else (120, 114, 185))
+            rr(d, [135, y + 18, 219, y + 102], 24, TILE[i] if t < t_reveal or i == correct or not REVEAL else (120, 114, 185))
             d.text((177, y + 60), letters[i], font=fC, fill=INK, anchor="mm")
             d.text((250, y + 60), c, font=fC, fill=txtc, anchor="lm")
         # countdown / prompt
@@ -151,6 +153,10 @@ def main(sid, out, ep=None):
         elif t < t_reveal:
             n = 3 - int(t - t_count)
             ctext(d, yb - 30, str(n), font(HEAD, 130), (255, 201, 60))
+        elif not REVEAL:
+            ctext(d, yb - 20, "Time's up!", fQ, (255, 201, 60))
+            ctext(d, yb + 90, "Comment your answer", fS, WHITE, False)
+            ctext(d, yb + 160, "Answer in our next post", fSm, (217, 214, 245), False)
         else:
             ctext(d, yb - 20, f"It's {name}!", fQ, GREEN)
             lines = wrap(d, s["text"], fT, W - 220)

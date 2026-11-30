@@ -1,6 +1,7 @@
 """Make today's Good Guess Games social video + caption.
 Usage: python3 social/daily.py [YYYY-MM-DD]   (default: today, New York time)
 Writes /tmp/ggg/out/<date>.mp4 and <date>.txt, prints a JSON summary.
+Say What?, Rent Check and Where in the World videos don't show the answer; the next day's caption does.
 Schedule: Mon/Fri Say What?, Tue/Sun Daily Dash, Wed/Sat Where in the World, Thu Rent Check.
 Nothing here needs state: what to post is worked out from the date.
 """
@@ -29,26 +30,60 @@ def spread(items, key, seed):
         out.append(items.pop(i))
     return out
 
-def main():
-    tz = ZoneInfo("America/New_York")
-    day = datetime.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else datetime.datetime.now(tz).date()
+SW_NAMES = {"es": "Spanish", "pt": "Portuguese", "fr": "French", "it": "Italian", "hi": "Hindi", "ja": "Japanese", "zh": "Mandarin"}
+NO_REVEAL_FROM = datetime.date(2026, 12, 1)   # SW/RC/WIW videos from here on don't show the answer; the next post's caption does
+                                              # (Daily Dash still reveals its answers on screen.) Set GGG_REVEAL=1 for the old style.
+
+def plan(day):
+    """What to post on `day` (no rendering). None before START. `answer` is None for Daily Dash."""
     game = GAME.get(day.weekday())
-    if day < START or not game:
-        print(json.dumps({"date": str(day), "game": None, "note": "No post today (before start)."})); return
+    if day < START or not game: return None
     days = [START + datetime.timedelta(d) for d in range((day - START).days)]
     post_no = 1 + sum(1 for d in days if d.weekday() in GAME)
     n = sum(1 for d in days if GAME.get(d.weekday()) == game)       # how many of this game posted before
-    os.makedirs(OUT, exist_ok=True); out = f"{OUT}/{day}.mp4"
-    env = dict(os.environ, GGG_ROOT=ROOT, GGG_CACHE=CACHE)
-    tags_end = "\n\nPlay free every day at goodguessgames.com (link in bio)"
-
+    r = {"game": game, "post": post_no, "answer": None}
     if game == "sw":
         S = [s for s in load("data/say-what/sentences.json")["sentences"] if s.get("approved") and s["lang"] in SW_LANGS]
-        S = spread(S, lambda s: s["lang"], "sw-social")
-        s = S[n % len(S)]
+        s = spread(S, lambda s: s["lang"], "sw-social")[n % len(S)]
+        r.update(s=s, answer=f"Say What? — it was {SW_NAMES[s['lang']]} (\"{s['english']}\")")
+    elif game == "rc":
+        H = [h for h in load("data/rent-check/homes.json")["homes"] if h.get("approved")]
+        pairs = [(a, b) for i, a in enumerate(H) for b in H[i + 1:]
+                 if a["city"] != b["city"] and max(a["rent_usd"], b["rent_usd"]) / min(a["rent_usd"], b["rent_usd"]) <= 1.6]
+        pairs = spread(pairs, lambda p: p[0]["id"], "rc-social")
+        a, b = pairs[n % len(pairs)]
+        if random.Random(f"{a['id']}{b['id']}").random() < .5: a, b = b, a
+        w = "A" if a["rent_usd"] > b["rent_usd"] else "B"
+        r.update(a=a, b=b, answer=f"Rent Check — {w} costs more! {a['city']} ${a['rent_usd']:,}/mo vs {b['city']} ${b['rent_usd']:,}/mo")
+    elif game == "wiw":
+        P = [p for p in load("data/where-in-the-world/photos.json")["photos"] if p.get("approved") and not p.get("sample")]
+        p = spread(P, lambda p: p["country"], "wiw-social")[n % len(P)]
+        place = f"{p['place']}, {p['country']}" if p["place"] != p["country"] else p["country"]
+        r.update(p=p, answer=f"Where in the World — it was {place}")
+    return r
+
+def main():
+    tz = ZoneInfo("America/New_York")
+    day = datetime.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else datetime.datetime.now(tz).date()
+    pk = plan(day)
+    if not pk:
+        print(json.dumps({"date": str(day), "game": None, "note": "No post today (before start)."})); return
+    game, post_no = pk["game"], pk["post"]
+    prev_day = day - datetime.timedelta(1)
+    while prev_day >= START and not plan(prev_day): prev_day -= datetime.timedelta(1)
+    last = plan(prev_day) if prev_day >= NO_REVEAL_FROM else None
+    os.makedirs(OUT, exist_ok=True); out = f"{OUT}/{day}.mp4"
+    env = dict(os.environ, GGG_ROOT=ROOT, GGG_CACHE=CACHE)
+    if day < NO_REVEAL_FROM: env["GGG_REVEAL"] = "1"
+    tags_end = "\n\nPlay free every day at goodguessgames.com (link in bio)"
+    if last and last["answer"]: tags_end = f"\n\n✅ Yesterday's answer: {last['answer']}" + tags_end
+    tease = "" if env.get("GGG_REVEAL") == "1" else " — answer in the next post!"
+
+    if game == "sw":
+        s = pk["s"]
         r = subprocess.run(["python3", HERE + "/make_sw.py", s["id"], out, str(post_no)], env=env, capture_output=True, text=True, check=True)
         info = json.loads(r.stdout.strip().splitlines()[-1])
-        caption = ("Can you guess the language? 🗣️ Comment A, B, C or D before the answer pops up!" + tags_end +
+        caption = ("Can you guess the language? 🗣️ Comment A, B, C or D" + (tease or " before the answer pops up!") + tags_end +
                    "\n\n#guessthelanguage #languages #languagelearning #quiz #polyglot #trivia")
         detail = f"Say What? — {info['lang']}: \"{s['text']}\""
     elif game == "dd":
@@ -69,25 +104,18 @@ def main():
                    "\n\n#trivia #quiz #generalknowledge #triviachallenge #brainteaser #dailygame")
         detail = f"Daily Dash — 3 questions from Dash #{prev + 1}: " + " / ".join(q["question"] for q in pick)
     elif game == "rc":
-        H = [h for h in load("data/rent-check/homes.json")["homes"] if h.get("approved")]
-        pairs = [(a, b) for i, a in enumerate(H) for b in H[i + 1:]
-                 if a["city"] != b["city"] and max(a["rent_usd"], b["rent_usd"]) / min(a["rent_usd"], b["rent_usd"]) <= 1.6]
-        pairs = spread(pairs, lambda p: p[0]["id"], "rc-social")
-        a, b = pairs[n % len(pairs)]
-        if random.Random(f"{a['id']}{b['id']}").random() < .5: a, b = b, a
+        a, b = pk["a"], pk["b"]
         for h in (a, b): fetch(h["image_url"], f"{CACHE}/rc/{h['id']}.jpg")
         r = subprocess.run(["python3", HERE + "/make_rc.py", a["id"], b["id"], out, str(post_no)], env=env, capture_output=True, text=True, check=True)
-        caption = ("Which costs more to rent? 🏠 Comment A or B!" + tags_end +
+        caption = ("Which costs more to rent? 🏠 Comment A or B" + (tease or "!") + tags_end +
                    f"\n\nRent data: {a['source']}; {b['source']}.\n{a['credit']} / {b['credit']}" +
                    "\n\n#rent #realestate #housing #quiz #guessthecost #trivia")
         detail = f"Rent Check — {a['city']} vs {b['city']}"
     else:
-        P = [p for p in load("data/where-in-the-world/photos.json")["photos"] if p.get("approved") and not p.get("sample")]
-        P = spread(P, lambda p: p["country"], "wiw-social")
-        p = P[n % len(P)]
+        p = pk["p"]
         fetch(p["image_url"], f"{CACHE}/wiw/{p['id']}.jpg")
         r = subprocess.run(["python3", HERE + "/make_wiw.py", p["id"], out, str(post_no)], env=env, capture_output=True, text=True, check=True)
-        caption = ("Where in the world was this photo taken? 🌍 Comment your guess!" + tags_end +
+        caption = ("Where in the world was this photo taken? 🌍 Comment your guess" + (tease or "!") + tags_end +
                    f"\n\n{p['credit']}\n\n#geography #travel #geoguessr #guessthecountry #quiz #trivia")
         detail = f"Where in the World — {p['place']}, {p['country']}"
 

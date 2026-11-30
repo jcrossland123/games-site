@@ -11,6 +11,7 @@ import numpy as np, soundfile as sf
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 W, H, FPS = 1080, 1920, 30
+REVEAL = _os.environ.get("GGG_REVEAL") == "1"   # show the answer at the end (old style)
 BG1, BG2 = (42, 31, 143), (27, 20, 100)
 ORANGE, GREEN, YELLOW = (255, 138, 101), (61, 220, 151), (255, 201, 60)
 INK, WHITE, SOFT = (26, 26, 46), (255, 255, 255), (217, 214, 245)
@@ -43,13 +44,17 @@ def main(ida, idb, out, day=None):
     gap = abs(A["rent_usd"] - B["rent_usd"])
 
     t_cd, t_rev, t_win, t_end, total = 4.5, 7.5, 8.8, 13.0, 16.0
+    if not REVEAL: t_end, total = t_rev + 3.0, t_rev + 6.0
     sr = 24000; audio = np.zeros(int(total * sr), np.float32)
     def tone(t0, f, d, v):
         n = int(d * sr); tt = np.arange(n) / sr
         i = int(t0 * sr); audio[i:i + n] += (np.sin(2 * np.pi * f * tt) * np.exp(-tt * 14) * v).astype(np.float32)
     for j in range(3): tone(t_cd + j, 880, .25, .25)
-    for k in range(8): tone(t_rev + k * .12, 600 + k * 60, .08, .08)   # price count-up blips
-    tone(t_win, 1320, .7, .3); tone(t_win + .09, 1760, .7, .2)
+    if REVEAL:
+        for k in range(8): tone(t_rev + k * .12, 600 + k * 60, .08, .08)   # price count-up blips
+        tone(t_win, 1320, .7, .3); tone(t_win + .09, 1760, .7, .2)
+    else:
+        tone(t_rev, 660, .5, .25)
     tmp = tempfile.mkdtemp(); wav = os.path.join(tmp, "a.wav"); sf.write(wav, audio, sr)
 
     PW, PH, X0 = 960, 470, 60
@@ -82,8 +87,8 @@ def main(ida, idb, out, day=None):
             if k <= 0: continue
             off = int((1 - k) * (W if i == 0 else -W))
             x = X0 + off
-            winner = t >= t_win and i == win
-            loser = t >= t_win and i != win
+            winner = REVEAL and t >= t_win and i == win
+            loser = REVEAL and t >= t_win and i != win
             if winner: d.rounded_rectangle([x - 12, y - 12, x + PW + 12, y + PH + 12], 46, fill=GREEN)
             p = ph if not loser else Image.blend(ph, Image.new("RGB", ph.size, (27, 20, 100)), .45)
             im.paste(p, (x, y), mask)
@@ -97,7 +102,7 @@ def main(ida, idb, out, day=None):
             d.text((x + 34, y + PH - 92), city, font=fit(d, city, HEAD, 52, PW - 68), fill=WHITE, anchor="lm")
             d.text((x + 34, y + PH - 38), h["type"][:44], font=fSm, fill=SOFT, anchor="lm")
             # price reveal
-            if t >= t_rev:
+            if t >= t_rev and REVEAL:
                 v = int(h["rent_usd"] * ease((t - t_rev) / 1.0))
                 tag = f"${v:,}/mo"
                 tw = d.textlength(tag, font=fPrice)
@@ -112,6 +117,10 @@ def main(ida, idb, out, day=None):
             if t > 1.4: ctext(d, W / 2, yb, "Comment A or B!", font(HEAD, 64), YELLOW)
         elif t < t_rev:
             ctext(d, W / 2, yb, str(3 - int(t - t_cd)), font(HEAD, 130), YELLOW)
+        elif not REVEAL:
+            ctext(d, W / 2, yb - 20, "Time's up!", font(HEAD, 66), YELLOW)
+            ctext(d, W / 2, yb + 60, "Comment your answer", font(BOLD, 48), WHITE, False)
+            ctext(d, W / 2, yb + 120, "Answer in our next post", fSm, SOFT, False)
         elif t >= t_win:
             ctext(d, W / 2, yb - 20, f"{'AB'[win]} costs more!", font(HEAD, 66), GREEN)
             msg = f"Only ${gap:,} apart" if gap < 400 else f"${gap:,} more a month"

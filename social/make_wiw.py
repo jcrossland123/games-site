@@ -11,6 +11,7 @@ import numpy as np, soundfile as sf
 from PIL import Image, ImageDraw, ImageFont
 
 W, H, FPS = 1080, 1920, 30
+REVEAL = _os.environ.get("GGG_REVEAL") == "1"   # show the answer at the end (old style)
 BG1, BG2 = (42, 31, 143), (27, 20, 100)
 GREEN, YELLOW, INK, WHITE, SOFT = (61, 220, 151), (255, 201, 60), (26, 26, 46), (255, 255, 255), (217, 214, 245)
 TILE = [(255, 201, 60), (61, 220, 151), (255, 138, 101), (79, 195, 247)]
@@ -47,12 +48,14 @@ def main(pid, out, day=None):
     correct = choices.index(p["country"])
 
     t_cd, t_rev, t_end, total = 5.0, 8.0, 13.5, 16.5
+    if not REVEAL: t_end, total = t_rev + 3.0, t_rev + 6.0
     sr = 24000; audio = np.zeros(int(total * sr), np.float32)
     def tone(t0, f, d, v):
         n = int(d * sr); tt = np.arange(n) / sr; i = int(t0 * sr)
         audio[i:i + n] += (np.sin(2 * np.pi * f * tt) * np.exp(-tt * 14) * v).astype(np.float32)
     for j in range(3): tone(t_cd + j, 880, .25, .25)
-    tone(t_rev, 1320, .7, .3); tone(t_rev + .09, 1760, .7, .2)
+    if REVEAL: tone(t_rev, 1320, .7, .3); tone(t_rev + .09, 1760, .7, .2)
+    else: tone(t_rev, 660, .5, .25)
     tmp = tempfile.mkdtemp(); wav = os.path.join(tmp, "a.wav"); sf.write(wav, audio, sr)
 
     PW, PH, PX, PY = 960, 760, 60, 290
@@ -84,7 +87,7 @@ def main(pid, out, day=None):
         ox, oy = (big.width - cw) // 2, (big.height - ch) // 2
         frame = big.crop((ox, oy, ox + cw, oy + ch)).resize((PW, PH), Image.BILINEAR)
         im.paste(frame, (PX, PY), mask)
-        if t >= t_rev:  # place label on photo
+        if t >= t_rev and REVEAL:  # place label on photo
             k = ease((t - t_rev) / .4)
             lab = f"{p['place']}, {p['country']}" if p["place"] != p["country"] else p["country"]
             f = fit(d, lab, HEAD, 54, PW - 80)
@@ -96,7 +99,7 @@ def main(pid, out, day=None):
             if t < 0.8 + i * .15: continue
             bx = 60 + (i % 2) * 490; by = 1090 + (i // 2) * 150
             col, txtc, tile = WHITE, INK, TILE[i]
-            if t >= t_rev:
+            if t >= t_rev and REVEAL:
                 if i == correct: col = GREEN
                 else: col, txtc, tile = (90, 84, 160), (190, 186, 230), (120, 114, 185)
             d.rounded_rectangle([bx, by + 8, bx + 470, by + 128], 30, fill=(10, 8, 50))
@@ -109,6 +112,10 @@ def main(pid, out, day=None):
             if t > 1.6: ctext(d, W / 2, yb, "Comment your guess!", font(HEAD, 56), YELLOW)
         elif t < t_rev:
             ctext(d, W / 2, yb, str(3 - int(t - t_cd)), font(HEAD, 120), YELLOW)
+        elif not REVEAL:
+            ctext(d, W / 2, yb - 20, "Time's up!", font(HEAD, 66), YELLOW)
+            ctext(d, W / 2, yb + 60, "Comment your answer", font(BOLD, 48), WHITE, False)
+            ctext(d, W / 2, yb + 120, "Answer in our next post", fSm, SOFT, False)
         else:
             lines = textwrap.wrap(p["clue"], 40)[:3]
             for j, ln in enumerate(lines):
