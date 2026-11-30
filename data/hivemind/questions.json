@@ -561,13 +561,12 @@
       "id": "hm-0018"
     },
     {
-      "id": "hm-0072",
+      "notes": "Draft from NY Post, top-liked comments collected 2026-11-30.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://nypost.com/2026/11/30/lifestyle/iconic-nyc-bistro-known-for-its-green-sign-and-pancakes-shuts-down-for-good/",
       "platform": "NY Post",
       "headline": "Iconic NYC bistro known for its green sign and pancakes shuts down for good",
-      "source_url": "https://nypost.com/2026/11/30/lifestyle/iconic-nyc-bistro-known-for-its-green-sign-and-pancakes-shuts-down-for-good/",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Not shocked. Nobody wants to pay $22 for 2 pancakes, $30 cobb Salad, and a $30 Lobster Roll. And that's cheap for NYC. they would have to double those prices to survive there. Don't blame the owners for throwing in the towel.",
@@ -586,7 +585,8 @@
           "likes": 10
         }
       ],
-      "notes": "Draft from NY Post, top-liked comments collected 2026-11-30."
+      "approved": true,
+      "id": "hm-0072"
     },
     {
       "notes": "Draft from YouTube (BBC News channel), top comments collected 2026-11-30. Like counts as YouTube shows them (1.5K = 1,500).",
@@ -757,13 +757,12 @@
       "id": "hm-0033"
     },
     {
-      "id": "hm-0073",
+      "notes": "Draft from NY Post, top-liked comments collected 2026-11-30.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://nypost.com/2026/11/30/sports/colorado-makes-25m-deion-sanders-decision-after-another-losing-season/",
       "platform": "NY Post",
       "headline": "Colorado makes $25 million Deion Sanders decision after another losing season",
-      "source_url": "https://nypost.com/2026/11/30/sports/colorado-makes-25m-deion-sanders-decision-after-another-losing-season/",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "Not much to be happy about with Deion. Great player. Not a great coach.",
@@ -782,7 +781,8 @@
           "likes": 8
         }
       ],
-      "notes": "Draft from NY Post, top-liked comments collected 2026-11-30."
+      "approved": true,
+      "id": "hm-0073"
     },
     {
       "notes": "Draft from YouTube (Fox News channel), top-rated comments collected 2026-11-29.",
@@ -953,13 +953,12 @@
       "id": "hm-0021"
     },
     {
-      "id": "hm-0074",
+      "notes": "Draft from NY Post, top-liked comments collected 2026-11-30.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://nypost.com/2026/11/30/us-news/ai-could-soon-lock-pick-much-of-the-internet-and-some-fear-its-already-happening/",
       "platform": "NY Post",
       "headline": "AI could soon lock-pick much of the internet in ‘holy s–t’ moment — and some fear it’s already happening",
-      "source_url": "https://nypost.com/2026/11/30/us-news/ai-could-soon-lock-pick-much-of-the-internet-and-some-fear-its-already-happening/",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "It would be very easy for programmers to program moral safeguards into AI but as you can see, they are not doing that….",
@@ -978,7 +977,8 @@
           "likes": 26
         }
       ],
-      "notes": "Draft from NY Post, top-liked comments collected 2026-11-30."
+      "approved": true,
+      "id": "hm-0074"
     },
     {
       "notes": "Draft from NY Post, top-rated comments collected 2026-11-29.",
@@ -1149,13 +1149,12 @@
       "id": "hm-0063"
     },
     {
-      "id": "hm-0075",
+      "notes": "Draft from NY Post, top-liked comments collected 2026-11-30.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://nypost.com/2026/11/28/entertainment/william-shatner-and-john-carpenters-foul-mouthed-public-feud-is-absolutely-hilarious/",
       "platform": "NY Post",
       "headline": "William Shatner and John Carpenter’s foul-mouthed public feud is absolutely hilarious",
-      "source_url": "https://nypost.com/2026/11/28/entertainment/william-shatner-and-john-carpenters-foul-mouthed-public-feud-is-absolutely-hilarious/",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "I'm on team shatner, one of my all-time favorite people",
@@ -1174,7 +1173,8 @@
           "likes": 23
         }
       ],
-      "notes": "Draft from NY Post, top-liked comments collected 2026-11-30."
+      "approved": true,
+      "id": "hm-0075"
     },
     {
       "notes": "Draft from Daily Mail, top-rated comments collected 2026-11-29.",
@@ -1344,13 +1344,12 @@
       ]
     },
     {
-      "id": "hm-0076",
+      "notes": "Draft from NY Post, top-liked comments collected 2026-11-30.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://nypost.com/2026/11/29/entertainment/guilt-ridden-adult-gta-6-gamers-losing-sleep-as-they-try-to-shield-kids-from-violent-storylines/",
       "platform": "NY Post",
       "headline": "Guilt-ridden adult GTA 6 gamers losing sleep as they try to shield kids from violent storylines: ‘Emotionally scarred him’",
-      "source_url": "https://nypost.com/2026/11/29/entertainment/guilt-ridden-adult-gta-6-gamers-losing-sleep-as-they-try-to-shield-kids-from-violent-storylines/",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "And the cat's in the cradle and the silver spoon...",
@@ -1369,7 +1368,8 @@
           "likes": 9
         }
       ],
-      "notes": "Draft from NY Post, top-liked comments collected 2026-11-30."
+      "approved": true,
+      "id": "hm-0076"
     },
     {
       "notes": "Draft from The Guardian, top-rated comments collected 2026-11-29.",
@@ -1539,13 +1539,12 @@
       "id": "hm-0066"
     },
     {
-      "id": "hm-0077",
+      "notes": "Draft from NY Post, top-liked comments collected 2026-11-30.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://nypost.com/2026/11/29/sports/wizards-fire-head-coach-brian-keefe-hours-after-ugly-loss/",
       "platform": "NY Post",
       "headline": "Wizards fire head coach Brian Keefe hours after ugly loss",
-      "source_url": "https://nypost.com/2026/11/29/sports/wizards-fire-head-coach-brian-keefe-hours-after-ugly-loss/",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "There’s a reason this team never gets any better",
@@ -1564,7 +1563,8 @@
           "likes": 2
         }
       ],
-      "notes": "Draft from NY Post, top-liked comments collected 2026-11-30."
+      "approved": true,
+      "id": "hm-0077"
     },
     {
       "id": "hm-0047",
@@ -1732,13 +1732,12 @@
       ]
     },
     {
-      "id": "hm-0078",
+      "notes": "Draft from NY Post, top-liked comments collected 2026-11-30.",
       "mode": "daily",
+      "sample": false,
+      "source_url": "https://nypost.com/2026/11/28/entertainment/vince-vaughn-swaps-social-media-for-family-book-club/",
       "platform": "NY Post",
       "headline": "Old-school Vince Vaughn swaps social media for family book club",
-      "source_url": "https://nypost.com/2026/11/28/entertainment/vince-vaughn-swaps-social-media-for-family-book-club/",
-      "approved": false,
-      "sample": false,
       "comments": [
         {
           "text": "I always liked him. Seems like a nice down to earth guy.",
@@ -1757,7 +1756,8 @@
           "likes": 1
         }
       ],
-      "notes": "Draft from NY Post, top-liked comments collected 2026-11-30."
+      "approved": true,
+      "id": "hm-0078"
     },
     {
       "notes": "Draft from YouTube (Fox News channel), top-rated comments collected 2026-11-29.",
