@@ -2,7 +2,9 @@
 Usage: python3 social/daily.py [YYYY-MM-DD]   (default: today, New York time)
 Writes /tmp/ggg/out/<date>.mp4 and <date>.txt, prints a JSON summary.
 Say What?, Rent Check and Where in the World videos don't show the answer; the next day's caption does.
-Schedule: Mon/Fri Say What?, Tue/Sun Daily Dash, Wed/Sat Where in the World, Thu Rent Check.
+Schedule up to 2026-12-06: Mon/Fri Say What?, Tue/Sun Daily Dash, Wed/Sat Where in the World, Thu Rent Check.
+From 2026-12-07, one game a day: Mon Say What?, Tue Daily Dash, Wed Where in the World, Thu Rent Check,
+Fri How Many?, Sat Which Came First?, Sun Hivemind.
 Nothing here needs state: what to post is worked out from the date.
 """
 import os, sys, json, random, subprocess, datetime
@@ -11,7 +13,10 @@ from zoneinfo import ZoneInfo
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 CACHE = os.environ.get("GGG_CACHE", "/tmp/ggg"); OUT = CACHE + "/out"
 START = datetime.date(2026, 11, 30)          # first post (a Monday)
-GAME = {0: "sw", 1: "dd", 2: "wiw", 3: "rc", 4: "sw", 5: "wiw", 6: "dd"}   # weekday -> game (Mon=0)
+OLD_GAME = {0: "sw", 1: "dd", 2: "wiw", 3: "rc", 4: "sw", 5: "wiw", 6: "dd"}   # weekday -> game (Mon=0)
+NEW_GAME = {0: "sw", 1: "dd", 2: "wiw", 3: "rc", 4: "hmy", 5: "wcf", 6: "hv"}  # one of each game, from SWITCH
+SWITCH = datetime.date(2026, 12, 7)
+def game_for(d): return (NEW_GAME if d >= SWITCH else OLD_GAME).get(d.weekday())
 SW_LANGS = ["es", "pt", "fr", "it", "hi"]    # languages with a good offline voice
 UA = "GoodGuessGames/1.0 (hello@goodguessgames.com)"
 
@@ -36,11 +41,11 @@ NO_REVEAL_FROM = datetime.date(2026, 12, 1)   # SW/RC/WIW videos from here on do
 
 def plan(day):
     """What to post on `day` (no rendering). None before START. `answer` is None for Daily Dash."""
-    game = GAME.get(day.weekday())
+    game = game_for(day)
     if day < START or not game: return None
     days = [START + datetime.timedelta(d) for d in range((day - START).days)]
-    post_no = 1 + sum(1 for d in days if d.weekday() in GAME)
-    n = sum(1 for d in days if GAME.get(d.weekday()) == game)       # how many of this game posted before
+    post_no = 1 + sum(1 for d in days if game_for(d))
+    n = sum(1 for d in days if game_for(d) == game)       # how many of this game posted before
     r = {"game": game, "post": post_no, "answer": None}
     if game == "sw":
         S = [s for s in load("data/say-what/sentences.json")["sentences"] if s.get("approved") and s["lang"] in SW_LANGS]
@@ -60,6 +65,41 @@ def plan(day):
         p = spread(P, lambda p: p["country"], "wiw-social")[n % len(P)]
         place = f"{p['place']}, {p['country']}" if p["place"] != p["country"] else p["country"]
         r.update(p=p, answer=f"Where in the World — it was {place}")
+    elif game == "hv":
+        # One question from YESTERDAY's Hivemind (never today's), so the video can't spoil the game.
+        def ok(q):
+            c = q.get("comments") or []
+            if q.get("approved") is False or not q.get("headline") or len(c) != 4: return False
+            lk = sorted((x["likes"] for x in c), reverse=True); return lk[0] > lk[1]
+        D = [q for q in load("data/hivemind/questions.json")["questions"] if ok(q) and q.get("mode") != "practice"]
+        prev = max(0, (day - datetime.date(2026, 11, 29)).days - 1)
+        cand = [D[(prev * 5 + i) % len(D)] for i in range(5)]
+        cand.sort(key=lambda q: (sum(len(c["text"]) for c in q["comments"]) > 420, random.Random(f"hv-{day}-{q['id']}").random()))
+        q = cand[0]; cs = q["comments"][:]; random.Random(q["id"] + "-video").shuffle(cs)
+        w = max(range(4), key=lambda i: cs[i]["likes"]); top = cs[w]["text"]
+        top = top if len(top) <= 70 else top[:67].rsplit(" ", 1)[0] + "…"
+        r.update(q=q, answer=f"Hivemind — it was {'ABCD'[w]}: \"{top}\" ({cs[w]['likes']:,} likes)")
+    elif game == "hmy":
+        # One question from YESTERDAY's How Many?.
+        Q = [q for q in load("data/how-many/questions.json")["questions"] if q.get("approved") is not False and q.get("mode") != "practice"]
+        prev = max(0, (day - datetime.date(2026, 11, 30)).days - 1)
+        cand = [Q[(prev * 5 + i) % len(Q)] for i in range(5)]
+        q = random.Random(f"hmy-{day}").choice(cand)
+        a = float(q["answer"]); txt = f"{a:,.0f}" if a == int(a) else f"{a:,.1f}"
+        r.update(q=q, answer=f"How Many? — {'about ' if q.get('approx') else ''}{txt}{' ' + q['unit'] if q.get('unit') else ''}")
+    elif game == "wcf":
+        I = [x for x in load("data/which-came-first/items.json")["items"] if x.get("approved") is not False]
+        def okp(a, b):
+            if a["year"] == b["year"]: return False
+            gap = abs(a["year"] - b["year"]); age = 2026 - min(a["year"], b["year"])
+            if (a.get("circa") or b.get("circa")) and gap < max(15, .1 * age): return False
+            return gap <= max(30, .3 * age)
+        pairs = spread([(a, b) for i, a in enumerate(I) for b in I[i + 1:] if okp(a, b)], lambda p: p[0]["category"], "wcf-social")
+        a, b = pairs[n % len(pairs)]
+        if random.Random(f"{a['id']}{b['id']}").random() < .5: a, b = b, a
+        def yr(x): y = x["year"]; return ("c. " if x.get("circa") else "") + (f"{-y} BC" if y < 0 else str(y))
+        w, l = (a, b) if a["year"] < b["year"] else (b, a)
+        r.update(a=a, b=b, answer=f"Which Came First? — {'A' if w is a else 'B'}! {w['name']} ({yr(w)}) came before {l['name']} ({yr(l)})")
     return r
 
 def main():
@@ -111,6 +151,25 @@ def main():
                    f"\n\nRent data: {a['source']}; {b['source']}.\n{a['credit']} / {b['credit']}" +
                    "\n\n#rent #realestate #housing #quiz #guessthecost #trivia")
         detail = f"Rent Check — {a['city']} vs {b['city']}"
+    elif game == "hv":
+        q = pk["q"]
+        r = subprocess.run(["python3", HERE + "/make_hv.py", q["id"], out, str(post_no)], env=env, capture_output=True, text=True, check=True)
+        caption = ("Which comment got the most likes? 🐝 Comment A, B, C or D" + (tease or "!") + tags_end +
+                   f"\n\nReal headline, real comments ({q.get('platform', 'news')})." +
+                   "\n\n#hivemind #comments #guess #quiz #trivia #internet")
+        detail = f"Hivemind — {q['headline']}"
+    elif game == "hmy":
+        q = pk["q"]
+        r = subprocess.run(["python3", HERE + "/make_hmy.py", q["id"], out, str(post_no)], env=env, capture_output=True, text=True, check=True)
+        caption = (f"{q['question']} 🔢 Comment your guess" + (tease or "!") + tags_end +
+                   "\n\n#howmany #guess #estimation #quiz #trivia #funfacts")
+        detail = f"How Many? — {q['question']}"
+    elif game == "wcf":
+        a, b = pk["a"], pk["b"]
+        r = subprocess.run(["python3", HERE + "/make_wcf.py", a["id"], b["id"], out, str(post_no)], env=env, capture_output=True, text=True, check=True)
+        caption = (f"Which came first? ⏳ A: {a['name']} or B: {b['name']}? Comment A or B" + (tease or "!") + tags_end +
+                   "\n\n#history #whichcamefirst #quiz #trivia #funfacts #didyouknow")
+        detail = f"Which Came First? — {a['name']} vs {b['name']}"
     else:
         p = pk["p"]
         fetch(p["image_url"], f"{CACHE}/wiw/{p['id']}.jpg")
