@@ -7,7 +7,7 @@ Answers are shown after every round (people stay to see them). Only past puzzles
 import os, sys, json, random, subprocess, datetime
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
-from daily import load, spread, CACHE, OUT
+from daily import load, spread, CACHE, OUT, wcf_pairs
 
 FIRST = datetime.date(2026, 12, 9)   # first long video (a Wednesday)
 ROTA = ["wcf", "hmy", "dd"]
@@ -20,13 +20,7 @@ def main():
     env = dict(os.environ, GGG_ROOT=ROOT, GGG_CACHE=CACHE)
     end = "\n\nPlay a new round free every day at goodguessgames.com (link in bio)"
     if game == "wcf":
-        I = [x for x in load("data/which-came-first/items.json")["items"] if x.get("approved") is not False]
-        def okp(a, b):
-            if a["year"] == b["year"]: return False
-            gap = abs(a["year"] - b["year"]); age = 2026 - min(a["year"], b["year"])
-            if (a.get("circa") or b.get("circa")) and gap < max(15, .1 * age): return False
-            return gap <= max(30, .3 * age)
-        pairs = spread([(a, b) for i, a in enumerate(I) for b in I[i + 1:] if okp(a, b)], lambda p: p[0]["category"], "wcf-long")
+        pairs = wcf_pairs("wcf-long", allit_only=True)        # alliterative matchups only (Play-Doh vs Pluto)
         pick, used, j = [], set(), n * 40
         while len(pick) < 8:
             a, b = pairs[j % len(pairs)]; j += 1
