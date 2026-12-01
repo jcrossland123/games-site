@@ -2171,6 +2171,146 @@
       ],
       "approved": true,
       "id": "hm-0071"
+    },
+    {
+      "notes": "Draft from YouTube (CNN channel), top comments collected 2026-12-01. Like counts as shown.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=zvyhE9IJUAI",
+      "platform": "CNN",
+      "headline": "Ivy League school rocked by ‘messy’ AI scandal",
+      "comments": [
+        {
+          "text": "I wonder how many Anthropic shares that the Dartmouth president has",
+          "likes": 669
+        },
+        {
+          "text": "Bring back ORAL EXAMS. Problem solved.",
+          "likes": 495
+        },
+        {
+          "text": "You should clarify when reporting on this that AI detectors are known to be unreliable.",
+          "likes": 285
+        },
+        {
+          "text": "Doesn’t the use of AI just devalue a Dartmouth degree? The competitive edge for graduates comes from their ability to think, which sets them apart in a world where anyone can use AI tools",
+          "likes": 76
+        }
+      ],
+      "approved": false,
+      "id": "hm-0079"
+    },
+    {
+      "notes": "Draft from YouTube (ABC News), top comments collected 2026-12-01. Like counts as shown.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=Qy8vXIQe79g",
+      "platform": "YouTube",
+      "headline": "Real-life 'Truman Show' sparks uproar",
+      "comments": [
+        {
+          "text": "With friends and family like this who needs enemies.",
+          "likes": 43
+        },
+        {
+          "text": "This is bullying to the extreme.",
+          "likes": 18
+        },
+        {
+          "text": "Just give the poor guy the movie deal",
+          "likes": 14
+        },
+        {
+          "text": "If ever there was cause for a lawsuit.",
+          "likes": 11
+        }
+      ],
+      "approved": false,
+      "id": "hm-0080"
+    },
+    {
+      "notes": "Draft from YouTube (Good Morning America), top comments collected 2026-12-01. Like counts as shown.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=Q3FnqzNVlHE",
+      "platform": "YouTube",
+      "headline": "New details in Aaron Rodgers saga, future in the NFL",
+      "comments": [
+        {
+          "text": "I wouldn’t believe a word Rodgers says. He thinks it’s all about him. Glad to see him go. Too toxic.",
+          "likes": 8
+        },
+        {
+          "text": "I'll take this NFL controversy over all that Taylor Swift coverage over last couple of years with KC!",
+          "likes": 6
+        },
+        {
+          "text": "What a sad ending for him to go out",
+          "likes": 5
+        },
+        {
+          "text": "This to shall pass said the aging Quarterback on fourth and long…",
+          "likes": 4
+        }
+      ],
+      "approved": false,
+      "id": "hm-0081"
+    },
+    {
+      "notes": "Draft from YouTube (Fox News channel), top comments collected 2026-12-01. Like counts as shown.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=bGuWz4X6R_k",
+      "platform": "Fox News",
+      "headline": "Pentagon’s SECRET UFO BUNKER plans unearthed",
+      "comments": [
+        {
+          "text": "You don’t plan a project like that unless you have a need for it.",
+          "likes": 73
+        },
+        {
+          "text": "Lockheed Martin literally has 12 craft",
+          "likes": 55
+        },
+        {
+          "text": "I guess its not a Secret anymore",
+          "likes": 27
+        },
+        {
+          "text": "Why not place it on display so all can see it? Perhaps a UFO building at the Smithsonian",
+          "likes": 14
+        }
+      ],
+      "approved": false,
+      "id": "hm-0082"
+    },
+    {
+      "notes": "Draft from The Guardian, top comments collected 2026-12-01. Recommend counts as shown.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/commentisfree/2026/dec/01/men-women-hobbies-attractive-relationships",
+      "platform": "The Guardian",
+      "headline": "Yes, reading books makes you attractive – but what about strumming the harp?",
+      "comments": [
+        {
+          "text": "The important thing is having some interests and hobbies, and preferably something that your partner doesn't find especially annoying or problematic. If you have ever had a relationship with someone who hasn't learned to entertain themselves, it is a bloody nightmare.",
+          "likes": 23
+        },
+        {
+          "text": "My powerful book reading ability was never enough to overcome my many other social and physical deficits.",
+          "likes": 15
+        },
+        {
+          "text": "As a bass player I have often wondered whether a blanket exemption was put on us without us knowing about it.",
+          "likes": 10
+        },
+        {
+          "text": "Isn't playing the harp associated with being highly strung?",
+          "likes": 7
+        }
+      ],
+      "approved": false,
+      "id": "hm-0083"
     }
   ]
 }
