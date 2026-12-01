@@ -39,6 +39,23 @@ SW_NAMES = {"es": "Spanish", "pt": "Portuguese", "fr": "French", "it": "Italian"
 NO_REVEAL_FROM = datetime.date(2026, 12, 1)   # SW/RC/WIW videos from here on don't show the answer; the next post's caption does
                                               # (Daily Dash still reveals its answers on screen.) Set GGG_REVEAL=1 for the old style.
 
+def wcf_lead(name):
+    """First letter for alliteration (Play-Doh vs Pluto). Skips 'The', 'first', 'modern'... like the game does."""
+    import re
+    n = re.sub(r"^(the|a|an)\s+", "", name, flags=re.I); n = re.sub(r"^(first|modern|original|oldest)\s+", "", n, flags=re.I)
+    m = re.search(r"[A-Za-z]", n); return m.group(0).upper() if m else ""
+
+def wcf_pairs(seed, allit_only=False):
+    I = [x for x in load("data/which-came-first/items.json")["items"] if x.get("approved") is not False]
+    def okp(a, b):
+        if a["year"] == b["year"]: return False
+        gap = abs(a["year"] - b["year"]); age = 2026 - min(a["year"], b["year"])
+        if (a.get("circa") or b.get("circa")) and gap < max(15, .1 * age): return False
+        return gap <= max(30, .3 * age)
+    P = [(a, b) for i, a in enumerate(I) for b in I[i + 1:] if okp(a, b)]
+    if allit_only: P = [p for p in P if wcf_lead(p[0]["name"]) == wcf_lead(p[1]["name"])] or P
+    return spread(P, lambda p: p[0]["category"], seed)
+
 def plan(day):
     """What to post on `day` (no rendering). None before START. `answer` is None for Daily Dash."""
     game = game_for(day)
@@ -88,13 +105,7 @@ def plan(day):
         a = float(q["answer"]); txt = f"{a:,.0f}" if a == int(a) else f"{a:,.1f}"
         r.update(q=q, answer=f"How Many? — {'about ' if q.get('approx') else ''}{txt}{' ' + q['unit'] if q.get('unit') else ''}")
     elif game == "wcf":
-        I = [x for x in load("data/which-came-first/items.json")["items"] if x.get("approved") is not False]
-        def okp(a, b):
-            if a["year"] == b["year"]: return False
-            gap = abs(a["year"] - b["year"]); age = 2026 - min(a["year"], b["year"])
-            if (a.get("circa") or b.get("circa")) and gap < max(15, .1 * age): return False
-            return gap <= max(30, .3 * age)
-        pairs = spread([(a, b) for i, a in enumerate(I) for b in I[i + 1:] if okp(a, b)], lambda p: p[0]["category"], "wcf-social")
+        pairs = wcf_pairs("wcf-social", allit_only=True)      # alliterative matchups only (Jeremy loves them)
         a, b = pairs[n % len(pairs)]
         if random.Random(f"{a['id']}{b['id']}").random() < .5: a, b = b, a
         def yr(x): y = x["year"]; return ("c. " if x.get("circa") else "") + (f"{-y} BC" if y < 0 else str(y))
