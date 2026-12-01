@@ -27,6 +27,12 @@
   for (let i = 0; i < items.length; i++) for (let j = i + 1; j < items.length; j++)
     if (okPair(items[i], items[j])) allPairs.push([items[i], items[j]]);
 
+  // Alliteration: pairs whose names start with the same letter (Play-Doh vs Pluto) are extra fun,
+  // so from day 2 on each day's 10 includes up to ALLIT of them.
+  const ALLIT = 4;
+  const lead = n => { const m = String(n).replace(/^(the|a|an)\s+/i, "").replace(/^(first|modern|original|oldest)\s+/i, "").match(/[a-z]/i); return m ? m[0].toUpperCase() : ""; };
+  const allitPairs = allPairs.filter(([a, b]) => lead(a.name) && lead(a.name) === lead(b.name));
+
   const day = (function () {
     const now = new Date(), [y, m, d] = WCF_LAUNCH.split("-").map(Number);
     return Math.max(0, Math.floor((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(y, m - 1, d)) / 864e5));
@@ -37,10 +43,14 @@
   function todays() {
     if (allPairs.length < ROUNDS) return [];
     const rand = S.rng(S.hash("wcf-" + day));
-    const pool = S.shuffle(allPairs, rand), used = new Set(), picks = [];
-    for (const p of pool) { if (picks.length < ROUNDS && !used.has(p[0].id) && !used.has(p[1].id)) { picks.push(p); used.add(p[0].id); used.add(p[1].id); } }
+    const used = new Set(), picks = [];
+    const take = (list, max) => { for (const p of list) { if (picks.length < max && !used.has(p[0].id) && !used.has(p[1].id)) { picks.push(p); used.add(p[0].id); used.add(p[1].id); } } };
+    if (day >= 1) take(S.shuffle(allitPairs, S.rng(S.hash("wcf-allit-" + day))), ALLIT);   // day 0 (#1) stays as it was
+    const pool = S.shuffle(allPairs, rand);
+    take(pool, ROUNDS);
     for (const p of pool) { if (picks.length < ROUNDS && !picks.includes(p)) picks.push(p); }
-    return picks.map((p, i) => (S.rng(S.hash(`wcf-${day}-${i}`))() < .5 ? [p[1], p[0]] : p));
+    const order = day >= 1 ? S.shuffle(picks, S.rng(S.hash("wcf-order-" + day))) : picks;
+    return order.map((p, i) => (S.rng(S.hash(`wcf-${day}-${i}`))() < .5 ? [p[1], p[0]] : p));
   }
 
   const STATS = "wcf:stats", DAILY = "wcf:daily:" + day, BEST = "wcf:endless:best";
@@ -162,7 +172,8 @@
 
   let run = 0, last = null;
   function playEndless() {
-    let options = allPairs.filter(p => p !== last);
+    const src = allitPairs.length && Math.random() < .4 ? allitPairs : allPairs;
+    let options = src.filter(p => p !== last);
     if (!options.length) options = allPairs;
     const p = options[Math.floor(Math.random() * options.length)]; last = p;
     const pair = Math.random() < .5 ? [p[1], p[0]] : p;
