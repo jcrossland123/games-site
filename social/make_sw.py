@@ -111,7 +111,7 @@ def main(sid, out, ep=None):
             ctext(d, 560, "Play a new one", fQ, WHITE)
             ctext(d, 660, "every day at", fQ, WHITE)
             ctext(d, 820, "goodguessgames.com", font(HEAD, 74), ACCENT)
-            ctext(d, 980, "Say What? + 3 more daily games", fSm, (217, 214, 245), False)
+            ctext(d, 980, "Say What? + 6 more daily games", fSm, (217, 214, 245), False)
             ctext(d, 1080, "Free. No app. No sign-up.", fSm, (217, 214, 245), False)
             proc.stdin.write(im.tobytes()); continue
         # header
