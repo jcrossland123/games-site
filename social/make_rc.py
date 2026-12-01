@@ -77,7 +77,7 @@ def main(ida, idb, out, day=None):
             ctext(d, W / 2, 640, "How well do you", font(HEAD, 70), WHITE)
             ctext(d, W / 2, 740, "know rent prices?", font(HEAD, 70), WHITE)
             ctext(d, W / 2, 900, "goodguessgames.com", font(HEAD, 74), ORANGE)
-            ctext(d, W / 2, 1030, "Rent Check + 3 more daily games", fSm, SOFT, False)
+            ctext(d, W / 2, 1030, "Rent Check + 6 more daily games", fSm, SOFT, False)
             ctext(d, W / 2, 1100, "Free. No app. No sign-up.", fSm, SOFT, False)
             proc.stdin.write(im.tobytes()); continue
         ctext(d, W / 2, 130, "WHICH COSTS MORE?", fTitle, WHITE)
