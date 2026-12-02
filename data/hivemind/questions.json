@@ -2225,7 +2225,7 @@
           "likes": 11
         }
       ],
-      "approved": false,
+      "approved": true,
       "id": "hm-0080"
     },
     {
@@ -2253,7 +2253,7 @@
           "likes": 4
         }
       ],
-      "approved": false,
+      "approved": true,
       "id": "hm-0081"
     },
     {
@@ -2281,7 +2281,7 @@
           "likes": 14
         }
       ],
-      "approved": false,
+      "approved": true,
       "id": "hm-0082"
     },
     {
@@ -2309,7 +2309,7 @@
           "likes": 7
         }
       ],
-      "approved": false,
+      "approved": true,
       "id": "hm-0083"
     },
     {
@@ -2337,7 +2337,7 @@
           "likes": 4
         }
       ],
-      "approved": false,
+      "approved": true,
       "id": "hm-0084"
     },
     {
@@ -2365,7 +2365,7 @@
           "likes": 5
         }
       ],
-      "approved": false,
+      "approved": true,
       "id": "hm-0085"
     },
     {
@@ -2393,7 +2393,7 @@
           "likes": 25
         }
       ],
-      "approved": false,
+      "approved": true,
       "id": "hm-0086"
     },
     {
@@ -2421,7 +2421,7 @@
           "likes": 2
         }
       ],
-      "approved": false,
+      "approved": true,
       "id": "hm-0087"
     },
     {
@@ -2449,7 +2449,7 @@
           "likes": 8
         }
       ],
-      "approved": false,
+      "approved": true,
       "id": "hm-0088"
     }
   ]
