@@ -3,8 +3,9 @@ Usage: python3 social/daily.py [YYYY-MM-DD]   (default: today, New York time)
 Writes /tmp/ggg/out/<date>.mp4 and <date>.txt, prints a JSON summary.
 Say What?, Rent Check and Where in the World videos don't show the answer; the next day's caption does.
 Schedule up to 2026-12-06: Mon/Fri Say What?, Tue/Sun Daily Dash, Wed/Sat Where in the World, Thu Rent Check.
-From 2026-12-07, one game a day: Mon Say What?, Tue Daily Dash, Wed Where in the World, Thu Rent Check,
-Fri How Many?, Sat Which Came First?, Sun Hivemind.
+From 2026-12-07, PER_DAY videos a day (slot 1 ~8am, slot 2 ~5pm), cycling through all 7 games in ROTATION order.
+Usage from then: python3 social/daily.py YYYY-MM-DD SLOT   -> /tmp/ggg/out/<date>-<slot>.mp4 / .txt
+Each caption gives the answer to the post just before it ("answer in the next post").
 Nothing here needs state: what to post is worked out from the date.
 """
 import os, sys, json, random, subprocess, datetime
@@ -14,9 +15,24 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 CACHE = os.environ.get("GGG_CACHE", "/tmp/ggg"); OUT = CACHE + "/out"
 START = datetime.date(2026, 11, 30)          # first post (a Monday)
 OLD_GAME = {0: "sw", 1: "dd", 2: "wiw", 3: "rc", 4: "sw", 5: "wiw", 6: "dd"}   # weekday -> game (Mon=0)
-NEW_GAME = {0: "sw", 1: "dd", 2: "wiw", 3: "rc", 4: "hmy", 5: "wcf", 6: "hv"}  # one of each game, from SWITCH
 SWITCH = datetime.date(2026, 12, 7)
-def game_for(d): return (NEW_GAME if d >= SWITCH else OLD_GAME).get(d.weekday())
+ROTATION = ["sw", "dd", "wiw", "rc", "hmy", "wcf", "hv"]   # from SWITCH, posts cycle through these in order
+PER_DAY = 2                                               # videos a day from SWITCH
+def games_on(d):
+    """Games posted on day d, in slot order."""
+    if d < START: return []
+    if d < SWITCH: g = OLD_GAME.get(d.weekday()); return [g] if g else []
+    k0 = (d - SWITCH).days * PER_DAY
+    return [ROTATION[(k0 + i) % len(ROTATION)] for i in range(PER_DAY)]
+def posts_before(day, slot):
+    """All (day, slot, game) posted before this one, oldest first."""
+    out, d = [], START
+    while d <= day:
+        for i, g in enumerate(games_on(d), 1):
+            if (d, i) < (day, slot): out.append((d, i, g))
+        d += datetime.timedelta(1)
+    return out
+def out_name(day, slot): return f"{day}" if day < SWITCH else f"{day}-{slot}"
 SW_LANGS = ["es", "pt", "fr", "it", "hi"]    # languages with a good offline voice
 UA = "GoodGuessGames/1.0 (hello@goodguessgames.com)"
 
@@ -56,13 +72,14 @@ def wcf_pairs(seed, allit_only=False):
     if allit_only: P = [p for p in P if wcf_lead(p[0]["name"]) == wcf_lead(p[1]["name"])] or P
     return spread(P, lambda p: p[0]["category"], seed)
 
-def plan(day):
-    """What to post on `day` (no rendering). None before START. `answer` is None for Daily Dash."""
-    game = game_for(day)
-    if day < START or not game: return None
-    days = [START + datetime.timedelta(d) for d in range((day - START).days)]
-    post_no = 1 + sum(1 for d in days if game_for(d))
-    n = sum(1 for d in days if game_for(d) == game)       # how many of this game posted before
+def plan(day, slot=1):
+    """What to post on `day` in `slot` (no rendering). None if nothing then. `answer` is None for Daily Dash."""
+    gs = games_on(day)
+    if slot < 1 or slot > len(gs): return None
+    game = gs[slot - 1]
+    prior = posts_before(day, slot)
+    post_no = 1 + len(prior)
+    n = sum(1 for p in prior if p[2] == game)          # how many of this game posted before
     r = {"game": game, "post": post_no, "answer": None}
     if game == "sw":
         S = [s for s in load("data/say-what/sentences.json")["sentences"] if s.get("approved") and s["lang"] in SW_LANGS]
@@ -116,18 +133,19 @@ def plan(day):
 def main():
     tz = ZoneInfo("America/New_York")
     day = datetime.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else datetime.datetime.now(tz).date()
-    pk = plan(day)
+    slot = int(sys.argv[2]) if len(sys.argv) > 2 else 1
+    pk = plan(day, slot)
     if not pk:
-        print(json.dumps({"date": str(day), "game": None, "note": "No post today (before start)."})); return
+        print(json.dumps({"date": str(day), "slot": slot, "game": None, "note": "No post in this slot."})); return
     game, post_no = pk["game"], pk["post"]
-    prev_day = day - datetime.timedelta(1)
-    while prev_day >= START and not plan(prev_day): prev_day -= datetime.timedelta(1)
-    last = plan(prev_day) if prev_day >= NO_REVEAL_FROM else None
-    os.makedirs(OUT, exist_ok=True); out = f"{OUT}/{day}.mp4"
+    prior = posts_before(day, slot)
+    last = plan(prior[-1][0], prior[-1][1]) if prior and prior[-1][0] >= NO_REVEAL_FROM else None
+    name = out_name(day, slot)
+    os.makedirs(OUT, exist_ok=True); out = f"{OUT}/{name}.mp4"
     env = dict(os.environ, GGG_ROOT=ROOT, GGG_CACHE=CACHE)
     if day < NO_REVEAL_FROM: env["GGG_REVEAL"] = "1"
     tags_end = "\n\nPlay free every day at goodguessgames.com (link in bio)"
-    if last and last["answer"]: tags_end = f"\n\n✅ Yesterday's answer: {last['answer']}" + tags_end
+    if last and last["answer"]: tags_end = f"\n\n✅ {'Yesterday' if day < SWITCH else 'Last post'}'s answer: {last['answer']}" + tags_end
     tease = "" if env.get("GGG_REVEAL") == "1" else " — answer in the next post!"
 
     if game == "sw":
@@ -189,8 +207,8 @@ def main():
                    f"\n\n{p['credit']}\n\n#geography #travel #geoguessr #guessthecountry #quiz #trivia")
         detail = f"Where in the World — {p['place']}, {p['country']}"
 
-    open(f"{OUT}/{day}.txt", "w").write(caption)
-    print(json.dumps({"date": str(day), "game": game, "post": post_no, "video": out, "caption_file": f"{OUT}/{day}.txt", "detail": detail}))
+    open(f"{OUT}/{name}.txt", "w").write(caption)
+    print(json.dumps({"date": str(day), "slot": slot, "game": game, "post": post_no, "video": out, "caption_file": f"{OUT}/{name}.txt", "detail": detail}))
 
 if __name__ == "__main__":
     main()
