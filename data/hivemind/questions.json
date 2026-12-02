@@ -2311,6 +2311,146 @@
       ],
       "approved": false,
       "id": "hm-0083"
+    },
+    {
+      "notes": "Draft from YouTube (Sky News), top comments collected 2026-12-02. Like counts as shown.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=XEE4cc586Xw",
+      "platform": "YouTube",
+      "headline": "AI-powered androids are coming: Should we be worried?",
+      "comments": [
+        {
+          "text": "Building things that are smarter and stronger than us. What could go wrong",
+          "likes": 49
+        },
+        {
+          "text": "Did people miss the terminator movies?",
+          "likes": 33
+        },
+        {
+          "text": "Making human beings even lazier than they already are",
+          "likes": 20
+        },
+        {
+          "text": "We've only got three years to train, guys!",
+          "likes": 4
+        }
+      ],
+      "approved": false,
+      "id": "hm-0084"
+    },
+    {
+      "notes": "Draft from YouTube (NBC News), top comments collected 2026-12-02. Like counts as shown.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=I7Wyw31Oeh8",
+      "platform": "YouTube",
+      "headline": "MLB owners lock out players",
+      "comments": [
+        {
+          "text": "Millions of dollars for baseball, meanwhile the fans are starving. This is stupidly Romanesque. And boring!",
+          "likes": 20
+        },
+        {
+          "text": "I wish the fans would walk away. Send a message. See what these billionaires do when the fans stop paying.",
+          "likes": 15
+        },
+        {
+          "text": "Wow so devastating what will they ever do for money",
+          "likes": 12
+        },
+        {
+          "text": "The players make enough money in one season to retire and leave a fortune to their children. My job is way more dangerous and difficult. I can't afford to retire.",
+          "likes": 5
+        }
+      ],
+      "approved": false,
+      "id": "hm-0085"
+    },
+    {
+      "notes": "Draft from The Guardian (Life and style), top comments collected 2026-12-02. Like counts as shown.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/lifeandstyle/2026/dec/01/how-to-survive-party-season-17-expert-tips-for-socialising-with-confidence",
+      "platform": "The Guardian",
+      "headline": "How to survive party season – 17 expert tips for socialising with confidence",
+      "comments": [
+        {
+          "text": "I never get invited to parties, so I'm all right.",
+          "likes": 59
+        },
+        {
+          "text": "I’m a big fan of the French exit from these type of events.",
+          "likes": 39
+        },
+        {
+          "text": "Party season? I reckon most people go to one or two parties and that’s it.",
+          "likes": 34
+        },
+        {
+          "text": "I hate parties. End of.",
+          "likes": 25
+        }
+      ],
+      "approved": false,
+      "id": "hm-0086"
+    },
+    {
+      "notes": "Draft from Daily Mail (TV&Showbiz), top comments collected 2026-12-02. Like counts as shown.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.dailymail.com/tvshowbiz/article-16338947/Hot-sauce-salesman-Brooklyn-Beckham-flogs-frozen-fish-chips.html",
+      "platform": "Daily Mail",
+      "headline": "Hot sauce salesman Brooklyn Beckham flogs $28 frozen fish and chips and jumbo sausage rolls",
+      "comments": [
+        {
+          "text": "You do wonder what his billionaire Father-in-law really thinks of him?!",
+          "likes": 30
+        },
+        {
+          "text": "He's been carving out a career for the past 5 years, and it's been a long, tedious and often hilarious journey.",
+          "likes": 20
+        },
+        {
+          "text": "Get a proper job.",
+          "likes": 17
+        },
+        {
+          "text": "Leave him alone. He is happy.",
+          "likes": 2
+        }
+      ],
+      "approved": false,
+      "id": "hm-0087"
+    },
+    {
+      "notes": "Draft from The Guardian (Music), top comments collected 2026-12-02. Like counts as shown.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/music/ng-interactive/2026/dec/02/the-20-best-songs-of-2026",
+      "platform": "The Guardian",
+      "headline": "The 20 best songs of 2026",
+      "comments": [
+        {
+          "text": "You can't have a list of top 20 songs then feature multiple songs from the same artist as a single entry. The best song of the year is... 3 different songs! Listen to all three at the same time!",
+          "likes": 32
+        },
+        {
+          "text": "Oh dear me, at age 65 I don't know a single one of these and I was an avid reader of NME, Sounds etc back in the day, looks like I've become my Father bemoaning that music isn't as good these days.",
+          "likes": 17
+        },
+        {
+          "text": "More than 20 songs is a format of top 20 songs that absolutely no one needed.",
+          "likes": 16
+        },
+        {
+          "text": "I gave Stupid Song a chance. Sounds like something you hear in H&M.",
+          "likes": 8
+        }
+      ],
+      "approved": false,
+      "id": "hm-0088"
     }
   ]
 }
