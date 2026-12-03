@@ -16,7 +16,7 @@ F = "/usr/share/fonts/truetype/google-fonts/ofl/"
 HEAD, BOLD = F + "archivoblack/ArchivoBlack-Regular.ttf", F + "firasans/FiraSans-Bold.ttf"
 DATA = ROOT + "/data/daily-dash/questions.json"
 
-T_INTRO, T_Q, T_END = 1.8, 6.4, 4.0          # seconds
+T_INTRO, T_Q, T_END = 0.0, 6.4, 4.0   # no title card: question 1 is on screen from the first frame          # seconds
 Q_CD, Q_REV = 2.2, 5.2                       # countdown starts / answer revealed (within a question)
 
 _fc = {}
@@ -92,7 +92,7 @@ def main(ids, out, post=None):
             ctext(d, W / 2, 120, "DAILY DASH", font(HEAD, 64), LAV)
             ctext(d, W / 2, 200, f"Question {k + 1} of {len(qs)}", font(BOLD, 44), SOFT, False)
             # question card
-            cy = 300; a = ease(lt / .35)
+            cy = 300; a = 1 if k == 0 else ease(lt / .35)
             x0 = 60 + int((1 - a) * W)
             d.rounded_rectangle([x0, cy, x0 + W - 120, cy + 430], 44, fill=WHITE)
             d.rounded_rectangle([x0 + 40, cy + 36, x0 + 40 + d.textlength(q["category"].upper(), font=font(BOLD, 34)) + 44, cy + 92], 28, fill=(239, 231, 255))
@@ -102,7 +102,7 @@ def main(ids, out, post=None):
             for ln in lines: d.text((x0 + 50, y), ln, font=fq, fill=INK, anchor="lm"); y += lh
             # options
             for i, o in enumerate(opts):
-                b = ease((lt - .35 - i * .15) / .3)
+                b = 1 if k == 0 else ease((lt - .35 - i * .15) / .3)
                 if b <= 0: continue
                 oy = 790 + i * 160; ox = 60 + int((1 - b) * -W)
                 revealed = lt >= Q_REV
@@ -119,7 +119,7 @@ def main(ids, out, post=None):
             # bottom: prompt / countdown / result
             yb = 1520
             if lt < Q_CD:
-                if lt > 1.0: ctext(d, W / 2, yb, "Comment A, B, C or D!", font(HEAD, 60), YELLOW)
+                ctext(d, W / 2, yb, "Comment A, B, C or D!", font(HEAD, 60), YELLOW)
             elif lt < Q_REV:
                 n = 3 - int(lt - Q_CD); p = 1 - ((lt - Q_CD) % 1)
                 r = 110; cx, cyy = W / 2, yb + 20

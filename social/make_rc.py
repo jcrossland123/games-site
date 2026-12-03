@@ -81,9 +81,8 @@ def main(ida, idb, out, day=None):
             ctext(d, W / 2, 1100, "Free. No app. No sign-up.", fSm, SOFT, False)
             proc.stdin.write(im.tobytes()); continue
         ctext(d, W / 2, 130, "WHICH COSTS MORE?", fTitle, WHITE)
-        if day: ctext(d, W / 2, 222, f"Rent Check · Day {day}", fSm, SOFT, False)
         for i, (h, y, ph, mask) in enumerate(cards):
-            k = ease((t - 0.3 - i * 0.35) / 0.5)
+            k = 1
             if k <= 0: continue
             off = int((1 - k) * (W if i == 0 else -W))
             x = X0 + off
@@ -114,7 +113,7 @@ def main(ida, idb, out, day=None):
                            stroke_width=3, stroke_fill=(10, 8, 50))
         yb = 1460
         if t < t_cd:
-            if t > 1.4: ctext(d, W / 2, yb, "Comment A or B!", font(HEAD, 64), YELLOW)
+            ctext(d, W / 2, yb, "Comment A or B!", font(HEAD, 64), YELLOW)
         elif t < t_rev:
             ctext(d, W / 2, yb, str(3 - int(t - t_cd)), font(HEAD, 130), YELLOW)
         elif not REVEAL:

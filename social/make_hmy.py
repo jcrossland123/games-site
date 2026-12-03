@@ -36,7 +36,7 @@ def main(qid, out, post=None):
             proc.stdin.write(im.tobytes()); continue
         ctext(d, W / 2, 150, "HOW MANY?", font(HEAD, 110), ACC)
         ctext(d, W / 2, 250, "Guess the number", font(BOLD, 50), WHITE, False)
-        a = ease((t - .2) / .45); x0 = 60 + int((1 - a) * W); top = 380
+        a = 1; x0 = 60 + int((1 - a) * W); top = 380
         d.rounded_rectangle([x0, top, x0 + W - 120, top + card_h], 44, fill=WHITE)
         cat = (q.get("category") or "").upper()
         if cat:
@@ -47,8 +47,8 @@ def main(qid, out, post=None):
         for ln in ql: d.text((x0 + (W - 120) / 2, y), ln, font=fq, fill=INK, anchor="mm"); y += fq.size * 1.2
         yb = top + card_h + 260
         if t < t_cd:
-            if t > 1.5: ctext(d, W / 2, yb, "Comment your guess!", font(HEAD, 64), YELLOW)
-            if t > 2.5: ctext(d, W / 2, yb + 90, "Closest guess wins bragging rights", font(BOLD, 42), SOFT, False)
+            ctext(d, W / 2, yb, "Comment your guess!", font(HEAD, 64), YELLOW)
+            ctext(d, W / 2, yb + 90, "Closest guess wins bragging rights", font(BOLD, 42), SOFT, False)
         elif t < t_up:
             countdown(d, 3 - int(t - t_cd), 1 - ((t - t_cd) % 1), yb + 40, ACC)
         elif REVEAL:

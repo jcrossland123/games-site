@@ -32,7 +32,7 @@ def main(ida, idb, out, post=None):
         ctext(d, W / 2, 150, "WHICH CAME", font(HEAD, 100), ACC)
         ctext(d, W / 2, 255, "FIRST?", font(HEAD, 100), ACC)
         for i, (x, y) in enumerate(((A, 400), (B, 880))):
-            b = ease((t - .3 - i * .35) / .45)
+            b = 1
             if b <= 0: continue
             ox = 60 + int((1 - b) * (W if i == 0 else -W)); h = 400
             won = REVEAL and t >= t_up and i == win; lost = REVEAL and t >= t_up and i != win
@@ -51,7 +51,7 @@ def main(ida, idb, out, post=None):
                 d.text((ox + W - 160, y + 80), year(x), font=font(HEAD, 54), fill=WHITE, anchor="rm")
         yb = 1470
         if t < t_cd:
-            if t > 1.5: ctext(d, W / 2, yb, "Comment A or B!", font(HEAD, 66), YELLOW)
+            ctext(d, W / 2, yb, "Comment A or B!", font(HEAD, 66), YELLOW)
         elif t < t_up:
             countdown(d, 3 - int(t - t_cd), 1 - ((t - t_cd) % 1), yb + 30, ACC)
         elif REVEAL:

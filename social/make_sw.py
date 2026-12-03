@@ -76,7 +76,7 @@ def main(sid, out, ep=None):
     k = Kokoro(TTS + "kokoro.onnx", TTS + "voices.bin")
     clip, sr = k.create(s["text"], voice=voice, speed=0.9, lang=klang)
     dur = len(clip) / sr
-    t_play1 = 2.4; t_play2 = t_play1 + dur + 0.9
+    t_play1 = 0.4; t_play2 = t_play1 + dur + 0.9
     t_count = t_play2 + dur + 0.6           # 3-2-1 countdown
     t_reveal = t_count + 3.0
     t_end = t_reveal + (4.0 if REVEAL else 3.0)
@@ -117,7 +117,6 @@ def main(sid, out, ep=None):
         # header
         ctext(d, 110, "GUESS THE", fH, WHITE)
         ctext(d, 220, "LANGUAGE", fH, ACCENT)
-        if ep: ctext(d, 350, f"Day {ep}", fSm, (217, 214, 245), False)
         # speaker badge (pulses while speaking)
         speaking = (t_play1 <= t < t_play1 + dur) or (t_play2 <= t < t_play2 + dur)
         cx, cy = W // 2, 540
@@ -135,7 +134,7 @@ def main(sid, out, ep=None):
         y0 = 730
         for i, c in enumerate(choices):
             y = y0 + i * 140
-            show = t >= 0.6 + i * 0.15
+            show = True
             if not show: continue
             col, txtc = WHITE, INK
             if t >= t_reveal and REVEAL:

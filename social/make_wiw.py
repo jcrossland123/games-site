@@ -80,7 +80,6 @@ def main(pid, out, day=None):
             ctext(d, W / 2, 1100, "Free. No app. No sign-up.", fSm, SOFT, False)
             proc.stdin.write(im.tobytes()); continue
         ctext(d, W / 2, 130, "WHERE IN THE WORLD?", font(HEAD, 70), WHITE)
-        if day: ctext(d, W / 2, 222, f"Day {day}", fSm, SOFT, False)
         # slow Ken Burns zoom-out
         z = 1.0 + 0.45 * (1 - (1 - min(t / t_rev, 1)) ** 2)
         cw, ch = int(PW * z), int(PH * z)
@@ -96,7 +95,7 @@ def main(pid, out, day=None):
             d.text((W / 2, y - 5), lab, font=f, fill=INK, anchor="mm")
         # 2x2 choices
         for i, c in enumerate(choices):
-            if t < 0.8 + i * .15: continue
+            pass
             bx = 60 + (i % 2) * 490; by = 1090 + (i // 2) * 150
             col, txtc, tile = WHITE, INK, TILE[i]
             if t >= t_rev and REVEAL:
@@ -109,7 +108,7 @@ def main(pid, out, day=None):
             d.text((bx + 120, by + 60), c, font=fit(d, c, HEAD, 44, 330), fill=txtc, anchor="lm")
         yb = 1440
         if t < t_cd:
-            if t > 1.6: ctext(d, W / 2, yb, "Comment your guess!", font(HEAD, 56), YELLOW)
+            ctext(d, W / 2, yb, "Comment your guess!", font(HEAD, 56), YELLOW)
         elif t < t_rev:
             ctext(d, W / 2, yb, str(3 - int(t - t_cd)), font(HEAD, 120), YELLOW)
         elif not REVEAL:

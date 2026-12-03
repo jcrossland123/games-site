@@ -43,7 +43,7 @@ def main(qid, out, post=None):
         ctext(d, W / 2, 110, "HIVEMIND", font(HEAD, 92), ACC)
         ctext(d, W / 2, 200, "Which comment got the most likes?", font(BOLD, 46), WHITE, False)
         # headline card
-        a = ease(t / .4); x0 = 60 + int((1 - a) * W)
+        a = 1; x0 = 60 + int((1 - a) * W)
         d.rounded_rectangle([x0, top, x0 + W - 120, top + head_h], 40, fill=WHITE)
         chip = (q.get("platform") or "News").upper()
         cw = d.textlength(chip, font=font(BOLD, 30)) + 40
@@ -54,7 +54,7 @@ def main(qid, out, post=None):
         # comments
         y = top + head_h + 30
         for i, ((ls, f), h) in enumerate(zip(blocks, hs)):
-            b = ease((t - .6 - i * .35) / .4)
+            b = 1
             if b > 0:
                 ox = 60 + int((1 - b) * (-W if i % 2 else W))
                 won = REVEAL and t >= t_up and i == win; lost = REVEAL and t >= t_up and i != win
@@ -69,7 +69,7 @@ def main(qid, out, post=None):
             y += h + 18
         yb = 1660
         if t < t_cd:
-            if t > 2.0: ctext(d, W / 2, yb, "Comment A, B, C or D!", font(HEAD, 60), ACC)
+            ctext(d, W / 2, yb, "Comment A, B, C or D!", font(HEAD, 60), ACC)
         elif t < t_up:
             countdown(d, 3 - int(t - t_cd), 1 - ((t - t_cd) % 1), yb, ACC)
         elif REVEAL:
