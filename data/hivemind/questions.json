@@ -2451,6 +2451,146 @@
       ],
       "approved": true,
       "id": "hm-0088"
+    },
+    {
+      "notes": "Draft from YouTube (Sky News), top comments collected 2026-12-04. Like counts as shown.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=c25G8w-c8iA",
+      "platform": "YouTube",
+      "headline": "US hits out at plans to make Netflix users pay BBC licence fee",
+      "comments": [
+        {
+          "text": "The fact that the BBC needs extortion to fund its content is testament to its quality.",
+          "likes": 208
+        },
+        {
+          "text": "Imagine if the government made me pay McDonald's if I wanted to eat at PizzaHut.",
+          "likes": 157
+        },
+        {
+          "text": "I'm not interested in fake news, dancing and baking! R.I.P BBC",
+          "likes": 124
+        },
+        {
+          "text": "BBC solution? Wind it up and shut it down unless it can generate its own money the way all others have to.",
+          "likes": 68
+        }
+      ],
+      "approved": false,
+      "id": "hm-0089"
+    },
+    {
+      "notes": "Draft from The Guardian (Opinion), top comments collected 2026-12-04. Like counts as shown.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/commentisfree/2026/dec/04/pride-and-prejudice-mr-darcy-dolly-alderton-jane-austen",
+      "platform": "The Guardian",
+      "headline": "Why do we still yearn for Pride and Prejudice's Mr Darcy? Because he can't swipe left",
+      "comments": [
+        {
+          "text": "Mr Darcy is emotionally unavailable, fabulously wealthy, socially awkward and lives in a vast country house. Apparently, two centuries of progress in gender politics have done remarkably little to diminish the romantic appeal of a man with a substantial property portfolio and poor communication skills. Apparently, a red flag looks considerably less red when viewed across 10,000 acres of Derbyshire.",
+          "likes": 31
+        },
+        {
+          "text": "How long have you loved Darcy? \"It has been coming on so gradually, that I hardly know when it began. But I believe I must date it from my first seeing his beautiful grounds at Pemberley.\"",
+          "likes": 13
+        },
+        {
+          "text": "Haven't watched yet, but from trailers and reviews this new version - while \"tolerable\" - doesn't look like it's going to replace the Jennifer Ehle/Colin Firth version as the definitive adaptation.",
+          "likes": 10
+        },
+        {
+          "text": "I have to say, against majority opinion, that I didn't like the Macfadyen version. The director seemed to be trying to turn an Austen film into a Bronte, and Darcy into Heathcliff. She would have hated it.",
+          "likes": 7
+        }
+      ],
+      "approved": false,
+      "id": "hm-0090"
+    },
+    {
+      "notes": "Draft from Daily Mail (Femail), top comments collected 2026-12-04. Like counts as shown.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.dailymail.com/lifestyle/article-16344461/Man-proposed-seconds-partners-C-section-operating-table-receives-furious-backlash.html",
+      "platform": "Daily Mail",
+      "headline": "Man who proposed seconds after his partner's C-section while she was still on the operating table receives furious backlash",
+      "comments": [
+        {
+          "text": "She's mid major surgery and he's made it about himself… good luck to her.",
+          "likes": 1019
+        },
+        {
+          "text": "I think it's a bit tacky. She has just had baby surgery and he is sticking a ring in her face. No not nice",
+          "likes": 728
+        },
+        {
+          "text": "I don't mean to sound old fashioned but maybe they should have got married before the c section. Just saying",
+          "likes": 493
+        },
+        {
+          "text": "What a romantic setting to ask that .......NOT",
+          "likes": 364
+        }
+      ],
+      "approved": false,
+      "id": "hm-0091"
+    },
+    {
+      "notes": "Draft from YouTube (NBC News), top comments collected 2026-12-04. Like counts as shown.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.youtube.com/watch?v=0YpvhiWoWWc",
+      "platform": "YouTube",
+      "headline": "Troy Aikman to leave ESPN after season, breaking up NFL's longest-tenured broadcast crew",
+      "comments": [
+        {
+          "text": "Aikman made sure Joe Buck got a deal. Buck didn't do the same.",
+          "likes": 30
+        },
+        {
+          "text": "Aikman gonna end up calling the next two Super Bowls, CBS is scheduled for 2028 and remember they just fired Tony romo",
+          "likes": 9
+        },
+        {
+          "text": "Oh no, two multimillionaires are mad at each other over an $18M TV contract?! How will the game of football ever survive this tragedy? Thoughts and prayers to ESPN during this difficult time",
+          "likes": 7
+        },
+        {
+          "text": "Greg Olsen would be a great replacement, enjoyed his calls with Kevin Burkhardt on Fox. And he's decent with dodgers announcer, Joe Davis.",
+          "likes": 5
+        }
+      ],
+      "approved": false,
+      "id": "hm-0092"
+    },
+    {
+      "notes": "Draft from The Guardian (Life and style), top comments collected 2026-12-04. Like counts as shown.",
+      "mode": "daily",
+      "sample": false,
+      "source_url": "https://www.theguardian.com/lifeandstyle/2026/dec/04/experience-tumbled-600ft-down-mountain-lake-district",
+      "platform": "The Guardian",
+      "headline": "Experience: I tumbled 600ft down a mountain in the Lake District",
+      "comments": [
+        {
+          "text": "It would have been nice to have named the Mountain Rescue Team that came to his aid. These volunteers are held in high regard",
+          "likes": 48
+        },
+        {
+          "text": "I'm shocked about how matter of fact someone can be about something so monumental. Happy to hear they are enjoying the mountains still!",
+          "likes": 31
+        },
+        {
+          "text": "Impressed that he kept it together on the way down. Recommendation for a helmet.",
+          "likes": 14
+        },
+        {
+          "text": "O my, that sounds like quite a lucky escape. I can't believe that your wife agreed to you climbing again. I mean, it must have cost her so much time, supporting you back to health. Anyhow, I hope you'll be safe from now on.",
+          "likes": 12
+        }
+      ],
+      "approved": false,
+      "id": "hm-0093"
     }
   ]
 }
