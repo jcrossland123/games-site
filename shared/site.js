@@ -98,12 +98,22 @@ window.Shared = (function () {
     clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), 2200);
   }
 
+  // Quietly counts a share (no personal data) so the weekly report can see which games get shared.
+  function countShare(how) {
+    try {
+      const game = location.pathname.split("/").filter(Boolean)[0] || "";
+      const body = JSON.stringify({ game, how });
+      if (!(navigator.sendBeacon && navigator.sendBeacon("/api/share", new Blob([body], { type: "text/plain" }))))
+        fetch("/api/share", { method: "POST", body, keepalive: true }).catch(() => {});
+    } catch (e) {}
+  }
+
   async function share(text) {
     if (navigator.share && /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent)) {
-      try { await navigator.share({ text }); return; } catch (e) { if (e && e.name === "AbortError") return; }
+      try { await navigator.share({ text }); countShare("shared"); return; } catch (e) { if (e && e.name === "AbortError") return; }
     }
-    try { await navigator.clipboard.writeText(text); toast("Copied! Paste it anywhere."); }
-    catch (e) { window.prompt("Copy your result:", text); }
+    try { await navigator.clipboard.writeText(text); toast("Copied! Paste it anywhere."); countShare("copied"); }
+    catch (e) { window.prompt("Copy your result:", text); countShare("copied"); }
   }
 
   function untilMidnight() {
